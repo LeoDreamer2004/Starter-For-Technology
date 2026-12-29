@@ -40,14 +40,3 @@ git status --short
 git diff
 python3 tools/pack.py build
 ```
-
-## 发布
-
-普通分支推送和 Pull Request 只运行检查，不导出 ZIP。确定需要发布时，从准备好的提交推送一个以 `v` 和数字开头的版本标签，例如：
-
-```sh
-git tag -a v1.0.0 -m "Starter For Technology 1.0.0"
-git push origin v1.0.0
-```
-
-标签通过检查后，GitHub Actions 用去掉 `v` 的版本号写入 ZIP 文件名和 `manifest.json`，再创建 [GitHub Release](https://github.com/LeoDreamer2004/Starter-For-Technology/releases)。含连字符的标签（如 `v1.0.0-beta.1`）发布为预发布版。每次仅上传一个整合包 ZIP。
