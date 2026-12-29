@@ -10,9 +10,10 @@ import subprocess
 import tempfile
 import tomllib
 from pathlib import Path
-from zipfile import ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
+PRISM_PATCH = Path("patches/net.neoforged.json")
 
 
 def require(condition, message):
@@ -22,6 +23,41 @@ def require(condition, message):
 
 def toml(path):
     return tomllib.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def check_prism_patch(versions):
+    patch = json.loads(PRISM_PATCH.read_text(encoding="utf-8"))
+    require(
+        patch["uid"] == PRISM_PATCH.stem and PRISM_PATCH.resolve() == ROOT / PRISM_PATCH,
+        "Invalid Prism patch",
+    )
+    require(
+        patch["version"] == versions["neoforge"], "Refresh the Prism patch for this NeoForge version"
+    )
+    require(
+        {"uid": "net.minecraft", "equals": versions["minecraft"]} in patch["requires"],
+        "Prism patch targets a different Minecraft version",
+    )
+
+    # Prism uses both the launch classpath and the installer's Maven files.
+    def mixin(section):
+        entries = [
+            lib for lib in patch[section] if lib["name"].startswith("net.fabricmc:sponge-mixin:")
+        ]
+        require(len(entries) == 1, f"Expected exactly one Mixin entry in {section}")
+        return entries[0]
+
+    entry = mixin("libraries")
+    require(entry == mixin("mavenFiles"), "Prism's Mixin records disagree")
+    version = "0.16.5+mixin.0.8.7"
+    path = f"net/fabricmc/sponge-mixin/{version}/sponge-mixin-{version}.jar"
+    artifact = entry["downloads"]["artifact"]
+    require(
+        entry["name"] == f"net.fabricmc:sponge-mixin:{version}"
+        and artifact["path"] == path
+        and artifact["url"] == f"https://maven.fabricmc.net/{path}",
+        "Wrong Mixin dependency in the Prism patch",
+    )
 
 
 def check_sources(pack):
@@ -136,7 +172,9 @@ def inspect_zip(output, versions, version, projects, files, jars):
         mods = manifest["files"]
         actual = {mod["projectID"]: mod["fileID"] for mod in mods if mod["required"]}
         require(actual == projects and len(mods) == len(projects), "Wrong CurseForge file list")
-        expected = {"manifest.json", "modlist.html"} | {"overrides/" + name for name in overrides}
+        require(archive.read(PRISM_PATCH.as_posix()) == PRISM_PATCH.read_bytes(), "Wrong Prism patch")
+        expected = {"manifest.json", "modlist.html", PRISM_PATCH.as_posix()}
+        expected.update("overrides/" + name for name in overrides)
         paths = [entry.filename for entry in archive.infolist() if not entry.is_dir()]
         require(
             set(paths) == expected and len(paths) == len(expected),
@@ -170,6 +208,9 @@ def build(version, pack, files, projects, jars):
             cwd=stage,
             check=True,
         )
+        # Prism keeps the archive root as the instance root; overrides/ becomes minecraft/.
+        with ZipFile(zipped, "a", compression=ZIP_DEFLATED) as archive:
+            archive.write(PRISM_PATCH, PRISM_PATCH.as_posix())
         inspect_zip(zipped, pack["versions"], version, projects, files, jars)
         shutil.move(zipped, output)
     print(f"Ready: {output}")
@@ -183,6 +224,7 @@ def main():
     args = parser.parse_args()
     os.chdir(ROOT)
     pack = toml("pack.toml")
+    check_prism_patch(pack["versions"])
     files = check_sources(pack)
     projects, jars = check_mods(files)
     if args.command == "build":

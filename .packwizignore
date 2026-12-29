@@ -4,6 +4,7 @@
 /.gitignore
 /.packwizignore
 /tools/
+/patches/
 /dist/
 /docs/
 /README.md

@@ -10,10 +10,13 @@
 !/pack.toml
 !/index.toml
 !/options.txt
+!/patches/
 !/config/
 !/resourcepacks/
 !/mods/
 
+/patches/*
+!/patches/net.neoforged.json
 /mods/*
 !/mods/*.pw.toml
 !/mods/sftcore-*.jar

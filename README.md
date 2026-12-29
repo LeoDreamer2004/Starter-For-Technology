@@ -18,7 +18,7 @@
 ## 开始游戏
 
 1. 到 [Releases](https://github.com/LeoDreamer2004/Starter-For-Technology/releases) 下载附件 `Starter-For-Technology-版本号.zip`。不要下载 GitHub 自动生成的 **Source code**。首个版本发布前，可按[本地构建说明](CONTRIBUTING.md)生成导入包。
-2. 推荐使用 Prism Launcher 启动器，有专项优化，同时兼容 PCL/HMCL。请使用 **Java 21/25** 启动。
+2. 推荐使用 Prism Launcher。直接导入 ZIP 即可应用 Mixin 0.16.5 启动优化，无需手动替换依赖。PCL/HMCL 仍使用原有的 CurseForge 清单。请使用 **Java 21/25** 启动。
 
 ## 仓库导航
 
