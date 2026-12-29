@@ -1,0 +1,12 @@
+name = "PackagedExCrafting"
+filename = "PackagedExCrafting-1.21.1-4.0.0.12.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "85ff8278e5dbee687b43aa0fee93c6a8cd22983e"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9776515
+project-id = 322861

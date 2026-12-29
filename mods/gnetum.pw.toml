@@ -1,0 +1,12 @@
+name = "Gnetum"
+filename = "gnetum-3.3.7.jar"
+side = "client"
+
+[download]
+hash-format = "sha512"
+hash = "15b8007782283b429662e0b4397b6827da5ffde536ab83efbf1fa578bf087968fef6bd0174c76468d955f8782b164f5c04e1becc22dd6012db52c9ce9f376d43"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 9643902
+project-id = 1220460

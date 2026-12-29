@@ -1,0 +1,32 @@
+name: 问题反馈
+description: 崩溃、任务卡住、配方冲突或其他游戏问题
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 整合包版本
+      placeholder: 发布版本号或开发提交号
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行环境
+      options:
+        - 单人游戏
+        - 多人服务器
+        - 导入或启动时
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 发生了什么？
+      description: 写明复现步骤、预期结果和实际现象。若涉及任务或机器，请附名称和截图。
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 日志与环境改动
+      description: 请说明是否增删过模组。崩溃时可附崩溃报告或日志链接，先移除个人信息、地址及令牌。

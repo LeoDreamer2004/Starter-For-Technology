@@ -1,0 +1,735 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 300
+	default_quest_shape: "hexagon"
+	filename: "lv_age"
+	group: "61EDD3C43D8B90FF"
+	id: "2786124F461C02BC"
+	images: [ ]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"43BE1EF907EC757B"
+				"2D9AC6CAD38E496D"
+			]
+			id: "435FDC0A28A0D250"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5148A8BD1230B365"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B8DE533210BEECE"
+				item: { count: 1, id: "gtceu:lv_wiremill" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"7FFAC1F287768EF2"
+				"2D9AC6CAD38E496D"
+			]
+			id: "5C596A4E47505283"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "404F80BBC10A82AE"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "746025BC8DF29E11"
+				item: { count: 1, id: "gtceu:lv_assembler" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"5C596A4E47505283"
+				"47073FD8486F82C8"
+				"50E43B61500AF21D"
+			]
+			id: "055AB5DB06B34A92"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CB4B5125CDBE40A"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			size: 1.5d
+			tasks: [
+				{
+					id: "1B3BCCC416D809BA"
+					item: { count: 1, id: "gtceu:electric_blast_furnace" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "561ACA7071323BC0"
+					item: { count: 1, id: "gtceu:cupronickel_coil_block" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "7DA5EEEAE94B002D"
+					item: { count: 1, id: "gtceu:heatproof_machine_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "49C1D94286A0EBD7"
+					item: { count: 1, id: "gtceu:lv_energy_input_hatch" }
+					type: "item"
+				}
+				{
+					id: "317E148D9A9E1244"
+					item: { count: 1, id: "gtceu:lv_input_bus" }
+					type: "item"
+				}
+				{
+					id: "0A52F68347E6ABE5"
+					item: { count: 1, id: "gtceu:lv_output_bus" }
+					type: "item"
+				}
+				{
+					id: "05542533C9AC52E9"
+					item: { count: 1, id: "gtceu:lv_input_hatch" }
+					type: "item"
+				}
+				{
+					id: "48200977167DBF2D"
+					item: { count: 1, id: "gtceu:lv_output_hatch" }
+					type: "item"
+				}
+				{
+					id: "05020C701EF6E221"
+					item: { count: 1, id: "gtceu:maintenance_hatch" }
+					type: "item"
+				}
+				{
+					id: "7B79E0119F57B81E"
+					item: { count: 1, id: "gtceu:lv_muffler_hatch" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["055AB5DB06B34A92"]
+			id: "2D5F4D4F39DF2C43"
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "492C18378A8ADE96"
+					table_id: 8922341895479940012L
+					type: "random"
+				}
+				{
+					count: 64
+					id: "34E8987E26D2FEDD"
+					item: {
+						count: 1
+						id: "gtceu:aluminium_ingot"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "5869824E12A04255"
+				item: { count: 1, id: "gtceu:aluminium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"43BE1EF907EC757B"
+				"2D9AC6CAD38E496D"
+			]
+			id: "5DD8B43BB62D4878"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6890D133277C47DE"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7AD787A8DE2D4BB0"
+				item: { count: 1, id: "gtceu:lv_lathe" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"43BE1EF907EC757B"
+				"2D9AC6CAD38E496D"
+			]
+			id: "1AC41AF66CD9D22D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3CAF2EF0D4A90972"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "741502FC7850116A"
+				item: { count: 1, id: "gtceu:lv_mixer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"43BE1EF907EC757B"
+				"2D9AC6CAD38E496D"
+			]
+			id: "1F5B540E64CD03A5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DB7369F2941B5A8"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67AB06E2C5592A8F"
+				item: { count: 1, id: "gtceu:lv_electrolyzer" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"43BE1EF907EC757B"
+				"2D9AC6CAD38E496D"
+			]
+			id: "208C5D2253FE0AD8"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BC00089EFBB0982"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5FC9D39030812985"
+				item: { count: 1, id: "gtceu:lv_chemical_reactor" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"43BE1EF907EC757B"
+				"055AB5DB06B34A92"
+			]
+			id: "1C29BB6AE5EC9F9A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2874F2DCB2397DDF"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			shape: "circle"
+			size: 1.5d
+			tasks: [{
+				id: "5379291F6387A25E"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2AD0DA7B8666BFC6"
+				"435FDC0A28A0D250"
+				"43BE1EF907EC757B"
+			]
+			id: "1DAB9657C50B80DA"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F6DFAEDAB6A3C1D"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "320470E320418B50"
+				item: { count: 1, id: "gtceu:manganese_phosphide_single_wire" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"055AB5DB06B34A92"
+				"4982A9D1F30DEFAB"
+				"43BE1EF907EC757B"
+			]
+			id: "2AD0DA7B8666BFC6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "49A905E09CC63B6E"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CD42B9C3ACBAA6B"
+				item: { count: 1, id: "gtceu:manganese_phosphide_ingot" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1AC41AF66CD9D22D"
+				"1F5B540E64CD03A5"
+				"43BE1EF907EC757B"
+			]
+			id: "4982A9D1F30DEFAB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52FB3220F6355570"
+				table_id: 8922341895479940012L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B9305F0E94F41C1"
+				item: { count: 1, id: "gtceu:manganese_phosphide_dust" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2D5F4D4F39DF2C43"]
+			id: "0C473BA50314C8E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "564FF823FA95D331"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "32D0316B53922066"
+				item: { count: 1, id: "sftcore:greenhouse" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["43BE1EF907EC757B"]
+			id: "06350AD90AA0DC8C"
+			tasks: [{
+				id: "19845E1BB430DF83"
+				item: { count: 1, id: "sftcore:lv_universal_circuit" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 5.0d
+		}
+		{
+			id: "50E389C63B38FDD5"
+			rewards: [{
+				count: 64
+				id: "4EB9A456E336353D"
+				item: {
+					count: 1
+					id: "gtceu:sticky_resin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1FA1C608618B04A4"
+				item: { count: 1, id: "gtceu:sticky_resin" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1A9644A5C5C65785"
+				"50E389C63B38FDD5"
+			]
+			id: "50548209E6210959"
+			rewards: [{
+				count: 64
+				id: "66B4D5E8C10F1DE3"
+				item: {
+					count: 1
+					id: "gtceu:sticky_resin"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "63937421EA484C07"
+				item: { count: 1, id: "gtceu:raw_rubber_dust" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4CBFE8C23524AC28"]
+			id: "1A9644A5C5C65785"
+			tasks: [{
+				id: "660A47A6DDEB77B5"
+				item: { count: 1, id: "gtceu:lp_steam_extractor" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["67E604344FF5D673"]
+			id: "5726459F949C7142"
+			tasks: [{
+				id: "78C724D2162A5946"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(c:ingots/bronze)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5726459F949C7142"]
+			id: "4CBFE8C23524AC28"
+			rewards: [{
+				id: "29592B7C3C875540"
+				item: {
+					components: {
+						"mekanism:fluids": {
+							fluid_tanks: [{
+								amount: 256000
+								id: "mekanism:steam"
+							}]
+						}
+					}
+					count: 1
+					id: "mekanism:ultimate_fluid_tank"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7E8D8AFB9F8C6F45"
+				item: { count: 1, id: "gtceu:bronze_machine_casing" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"50548209E6210959"
+				"4D39CFAFB226534F"
+			]
+			id: "1487B31C716C1F93"
+			tasks: [{
+				id: "108080C649DE96AC"
+				item: { count: 1, id: "gtceu:rubber_ingot" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["4CBFE8C23524AC28"]
+			id: "4D39CFAFB226534F"
+			tasks: [{
+				id: "65F21D84AF416110"
+				item: { count: 1, id: "gtceu:lp_steam_alloy_smelter" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1487B31C716C1F93"]
+			id: "2A3F3F2FB260A1F2"
+			tasks: [{
+				id: "1B8016546590D562"
+				item: { count: 1, id: "gtceu:rubber_plate" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2A3F3F2FB260A1F2"]
+			id: "25A15E2B90D543F5"
+			tasks: [{
+				id: "004D59F9BEDC13D7"
+				item: { count: 1, id: "gtceu:tin_single_cable" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["25A15E2B90D543F5"]
+			id: "5A3D27E39027C574"
+			tasks: [{
+				id: "732B516320D25B0B"
+				item: { count: 1, id: "gtceu:lv_electric_motor" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"5A3D27E39027C574"
+				"2A3F3F2FB260A1F2"
+			]
+			id: "7887A9B2F7168A52"
+			tasks: [{
+				id: "6801AA407626AE69"
+				item: { count: 1, id: "gtceu:lv_conveyor_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["5A3D27E39027C574"]
+			id: "5587AAEB2A7D6E87"
+			tasks: [{
+				id: "6BA3E33482DCE8DD"
+				item: { count: 1, id: "gtceu:lv_electric_piston" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"5A3D27E39027C574"
+				"5587AAEB2A7D6E87"
+			]
+			id: "7FFAC1F287768EF2"
+			tasks: [{
+				id: "40B20A65FD6F9308"
+				item: { count: 1, id: "gtceu:lv_robot_arm" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["633D2C1004759901"]
+			id: "2D9AC6CAD38E496D"
+			rewards: [{
+				count: 4
+				id: "5BB7DB8795AADC9D"
+				item: {
+					count: 1
+					id: "gtceu:lv_machine_hull"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E73455907DFF37D"
+				item: { count: 1, id: "gtceu:lv_machine_hull" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["055AB5DB06B34A92"]
+			id: "7FCC3BF0D0611CE6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1BEE3DA537736323"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "5E9700C15A377E92"
+				item: { count: 1, id: "sftcore:large_mekanism_nuclear_reactor" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["7FCC3BF0D0611CE6"]
+			id: "53233C0C5AEE9646"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "294C22A221FD8C84"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "52C06AF3185FF168"
+				item: { count: 1, id: "sftcore:common_mekanism_process_factory" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4D39CFAFB226534F"]
+			id: "1F7A4844055062D6"
+			tasks: [{
+				id: "166B856F8D3BCB4A"
+				item: { count: 1, id: "gtceu:red_alloy_ingot" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["055AB5DB06B34A92"]
+			id: "33913FF40E625A95"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A8E0A79154E64DE"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [
+				{
+					id: "0A208A459C7AC212"
+					item: { count: 1, id: "sftcore:lv_dual_input_hatch" }
+					type: "item"
+				}
+				{
+					id: "0E894B8B114A21F2"
+					item: { count: 1, id: "sftcore:lv_dual_output_hatch" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["055AB5DB06B34A92"]
+			id: "4415EB87DEF5CCAC"
+			rewards: [{
+				command: "/ae2 channelmode x2"
+				id: "6483287E449C4A18"
+				type: "command"
+			}]
+			tasks: [{
+				id: "21384C3978A8D0CF"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2D9AC6CAD38E496D"]
+			id: "737435DCD6B2FF48"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D8A8E4C61FD1277"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "1FEBB071D09D1F32"
+				item: { count: 1, id: "gtceu:lv_bender" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2D9AC6CAD38E496D"]
+			id: "74CE18C6EA039C62"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "060FF61BADD5FA0A"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "0299C7F3D7672361"
+				item: { count: 1, id: "gtceu:lv_fluid_solidifier" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2D9AC6CAD38E496D"]
+			id: "47073FD8486F82C8"
+			tasks: [{
+				id: "74FD822675606556"
+				item: { count: 1, id: "gtceu:lv_alloy_smelter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2D9AC6CAD38E496D"]
+			id: "50E43B61500AF21D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "150CC03742B563F5"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "679126D7F0851B6D"
+				item: { count: 1, id: "gtceu:lv_extractor" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["2D5F4D4F39DF2C43"]
+			id: "3BC8C4F55DFDC04F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CAD07599BF31BF0"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "5A643074018E579B"
+				item: { count: 1, id: "sftcore:order" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["2D5F4D4F39DF2C43"]
+			id: "3CD0D47FA71D3296"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "125D1C9A97E4D1C6"
+				table_id: 8922341895479940012L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "3D5720D8E20807A7"
+				item: { count: 1, id: "sftcore:lv_accelerate_cover" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: 12.0d
+		}
+	]
+}

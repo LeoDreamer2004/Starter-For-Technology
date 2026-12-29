@@ -1,0 +1,1251 @@
+{
+	chapter.090738B5A63D29EE.chapter_subtitle: ["铑镀钯！"]
+	chapter.090738B5A63D29EE.title: "LuV时代"
+	chapter.16F574A05E906A14.title: "准备工作"
+	chapter.19CFA1CB0B11BDF9.title: "神化"
+	chapter.1C977DCF54D80043.chapter_subtitle: ["铝！"]
+	chapter.1C977DCF54D80043.title: "MV时代"
+	chapter.20110746F9254CD0.chapter_subtitle: ["不锈钢！"]
+	chapter.20110746F9254CD0.title: "HV时代"
+	chapter.23ED118590307EC6.chapter_subtitle: ["中子！"]
+	chapter.23ED118590307EC6.title: "UHV时代"
+	chapter.2725BA1D64B01F6F.title: "合成扩展"
+	chapter.2786124F461C02BC.chapter_subtitle: ["钢！"]
+	chapter.2786124F461C02BC.title: "LV时代"
+	chapter.2D2174FE9DC53D8D.title: "实用物品"
+	chapter.2F7512F59887B99B.chapter_subtitle: ["硅岩合金！"]
+	chapter.2F7512F59887B99B.title: "ZPM时代"
+	chapter.499B2601C73387C3.chapter_subtitle: ["𫟼！"]
+	chapter.499B2601C73387C3.title: "UV时代"
+	chapter.4BFCECF4B4D5A3CA.title: "[工业时代]通用机械"
+	chapter.55C1ED56FE3E4E92.title: "[机械时代]机械动力"
+	chapter.5B195FC87B4D5FF3.chapter_subtitle: ["钛！"]
+	chapter.5B195FC87B4D5FF3.title: "EV时代"
+	chapter.682E94A0F6105382.chapter_subtitle: ["钨钢！"]
+	chapter.682E94A0F6105382.title: "IV时代"
+	chapter.710E29C343FFF7FF.title: "欢迎"
+	chapter.7EECCF60336D533B.title: "应用能源"
+	chapter_group.4AE501D47DBDC6BB.title: "支线"
+	chapter_group.61EDD3C43D8B90FF.title: "[未来时代]格雷科技"
+	quest.00AC4C486E99ADC2.quest_subtitle: "我的私货"
+	quest.017734055CD127B3.title: "炽热的下界"
+	quest.01A3EB516A884B7C.quest_desc: ["想必你现在已经了解了电路的工作原理"]
+	quest.01A3EB516A884B7C.quest_subtitle: "EV电路！"
+	quest.0210DF08D081EC1C.quest_subtitle: "传输流体"
+	quest.022CEDE97EE9876D.quest_desc: ["这个宝石应该成为你第一个完美宝石!"]
+	quest.025271508CADDA61.quest_desc: ["已经能飞了，这东西作用如有。"]
+	quest.025C17F44664DBDC.quest_desc: ["有了 LuV 装配机，就可以生产&a计算机外壳&r了。数据库、研究站和高性能计算阵列都要用，值得写张样板。"]
+	quest.025C17F44664DBDC.quest_subtitle: "计算机的机箱"
+	quest.02653EC4CFA1FBCE.quest_desc: [
+		"我删除了原本的配方，这意味着你必须使用封包合成进行自动化。&e在做这个之前可以先做核聚变&r。"
+		""
+		"特点是无论其内无论有多少钋，都会以相同的速率持续大功耗耗电，由于太阳能中子活化器只会在白天源源不断产生钋，我的策略是利用阳光传感器控制线缆，晚上开机，白天关机。"
+	]
+	quest.02653EC4CFA1FBCE.quest_subtitle: "吃电大户"
+	quest.02653EC4CFA1FBCE.title: "超临界移相器"
+	quest.02B376FC0DDB781D.quest_subtitle: "传输电力"
+	quest.02D679B3A74DBEE8.quest_desc: [
+		"就像铝是MV时代的主要材料一样，&a不锈钢&f是HV时代的主要材料。"
+		"不锈钢的需求量远大于铝，请做好充分的准备。"
+	]
+	quest.02D679B3A74DBEE8.quest_subtitle: "HV 材料!"
+	quest.0305F6B46980CF6D.quest_desc: ["再次提醒：被动产线用抽屉或子网络存储是相对明智的决定。"]
+	quest.03CDAB8FBD924FA3.quest_desc: ["&l&d你已拥有扭转世界的力量&r&r"]
+	quest.03CDAB8FBD924FA3.quest_subtitle: "当然，并不廉价"
+	quest.03FEA15DA06421A3.quest_desc: [
+		"就像𫟼是UV时代的主要材料一样，中子是UHV时代的主要材料"
+		""
+		"&c准备好迎接最后的挑战了吗？&r"
+	]
+	quest.03FEA15DA06421A3.quest_subtitle: "UHV 材料！"
+	quest.0487CD6711A6A3EC.quest_desc: ["5倍效率，逆天，太逆天了！"]
+	quest.0487CD6711A6A3EC.quest_subtitle: "我的私货"
+	quest.04BE1F878C713A9E.quest_desc: ["如果你还是手搓到这里，那我多少给您磕一个"]
+	quest.04BE1F878C713A9E.quest_subtitle: "IV电路!"
+	quest.04F2E85D6D81D764.quest_desc: [
+		"可以有很多种生产方式，选择一条路径"
+		""
+		"我们现在的主要目的是液体聚乙烯，在LV化学反应釜中与氧混合可制成，这是非常重要的材料"
+	]
+	quest.04F2E85D6D81D764.quest_subtitle: "只需添加聚乙烯!"
+	quest.055AB5DB06B34A92.quest_desc: [
+		"&a电力高炉&f(EBF)是一个至关重要的多方块结构，会在你的格雷之旅上长期陪着你。你需要通过不断升级&a能源仓&f和线圈到更高的等级加工更高等级的材料。"
+		""
+		"制造&a铝锭&f需要拥有MV能源等级，现在的技术水平还不足以制作MV能源仓。但是可以先使用2个LV&a能源仓&f，然后在有能力时将其替换为1个MV&a能源仓&f。每个&a能源仓&f可以接受2A的能量，合计4A LV -> 1A MV。这就是每次提高EBF等级时增加&a能源仓&f等级的方法。"
+		""
+		"你可以用&a终端&r右键控制器一键搭建。另外提示的一点是，GT的多方块大多数可以&a共用&r，如果两个高炉共用输入总线，就可以一起工作。"
+	]
+	quest.055AB5DB06B34A92.quest_subtitle: "最重要的多方块结构!"
+	quest.055AB5DB06B34A92.title: "&a电力高炉&f(EBF)"
+	quest.06350AD90AA0DC8C.quest_desc: ["考虑到电路板其实有很多种替代方案，随着发展会更新制备技术，所以请用通用电路板写样板作为统一的接口"]
+	quest.06350AD90AA0DC8C.quest_subtitle: "我的私货"
+	quest.063D8F91FB241BBD.quest_desc: [
+		"除了所有与乙醇有关的其他事情外，这是一个纯电动的&a焦炉&f。你在&a焦炉&f中能做的任何事情都可以在这里完成，但速度更快，线圈层次决定了速度"
+		""
+		"你也可以使用&a生物糠&f和水生产生物质和&a发酵生物质&f"
+	]
+	quest.06D2DF1A6500F133.quest_desc: ["很贵，但值得！"]
+	quest.06D2DF1A6500F133.quest_subtitle: "难以想象的速度加成！"
+	quest.071FE6997A8E1978.quest_desc: ["虽然它主要用于制作&a蓝钢粉&f，但你也需要一些精细的&a黑钢&f线材来制作&a高压&f线圈"]
+	quest.071FE6997A8E1978.quest_subtitle: "粉#2"
+	quest.0759334CF0F1E399.quest_subtitle: "第六级线圈"
+	quest.0759334CF0F1E399.title: "硅岩线圈"
+	quest.08F523776401EAD7.quest_desc: ["为你的大核聚变换上超高功率的激光仓吧！"]
+	quest.08F6BDC4B69DE447.quest_desc: ["用于获得&a硅晶圆&f和其他材料"]
+	quest.08F6BDC4B69DE447.quest_subtitle: "MV配方!"
+	quest.090CA12C01156AC6.quest_desc: ["关于&d终极输导元件&r的制作，就是考验你自动化水准的时候了。"]
+	quest.090CA12C01156AC6.quest_subtitle: "耐存王"
+	quest.090CA12C01156AC6.title: "输导矩阵"
+	quest.0959B2BF7A83FAF5.quest_desc: ["有了MEK，这个储罐的含金量实在是黯然失色。"]
+	quest.09ED72DCD3EF8008.title: "满配的刷怪笼"
+	quest.0A07AE0ABFEF86CA.quest_desc: ["大幅加快母岩生长速度."]
+	quest.0A1859C74092CBE1.quest_desc: ["无尽的石油! 欢迎来到石油化工产线！"]
+	quest.0A1859C74092CBE1.quest_subtitle: "我的私货"
+	quest.0AEE105F9A1C3039.quest_desc: ["无线电网具有无限能量缓存，比输导矩阵更好。"]
+	quest.0B6DD2B7695701E8.quest_desc: [
+		"直接拿着过滤器对着黄铜元件右键即可"
+		"支持JEI拖拽"
+	]
+	quest.0B6DD2B7695701E8.quest_subtitle: "非常地好用啊(赞赏)"
+	quest.0B6DD2B7695701E8.title: "过滤器"
+	quest.0BEF54587019ECDE.quest_desc: ["使用回收桌获得的珍宝材料来升级宝石。"]
+	quest.0BF76598CBBCAE88.quest_desc: ["有UU的话其实没什么用了。"]
+	quest.0BF76598CBBCAE88.quest_subtitle: "这东西不用我多说了吧"
+	quest.0C473BA50314C8E3.quest_subtitle: "我的私货"
+	quest.0C74FCA74EF4D344.quest_desc: ["你会喜欢的，相信我。"]
+	quest.0C74FCA74EF4D344.quest_subtitle: "我的私货"
+	quest.0CEC0A52028AD2B5.quest_desc: [
+		"在低版本曾经是一个令人深恶痛绝的机器."
+		"1.12的AE压印器每个面的输入有严格的限制, 非常麻烦. 现在高版本难度大幅降低."
+	]
+	quest.0D3E50E4D651C2E6.quest_desc: [
+		"蒸汽动力！应力非常巨大。"
+		"你可以使用基于地毯机的蒸汽引擎，廉价耐造，但有点卡。你也可以尝试用无限岩浆版本的。"
+		"一个提示：你并不需要用动力泵，MEK&a机械管道&r从水槽吸水就可以进入锅炉了。"
+	]
+	quest.0D6743BED532616B.quest_desc: [
+		"考虑到氢和氧用量都很大，可以常开电解水，并用动态储罐存储(可存储液/气体)。这里有AE的MEK附属，可直接用存储总线访问。"
+		"也可以通入子网络，除非空间足够不要直接进入主网络！"
+	]
+	quest.0D6743BED532616B.quest_subtitle: "耐存... 吗?"
+	quest.0D82EBC15CA65CAF.quest_desc: ["钨酸盐粉或白钨矿粉均可"]
+	quest.0E2053C67C3F0A78.quest_desc: ["重铸台可以重铸物品的词缀，强化台则是强化。但需要注意的是，两者都需要“燃料”。另外简易重铸台只能重铸稀有级别以下的物品，而重铸台则不受限制。"]
+	quest.0E2053C67C3F0A78.title: "重铸与强化"
+	quest.0E32B42DC04776AF.quest_desc: ["我知道你想要什么，给你拿去。"]
+	quest.0E32B42DC04776AF.quest_subtitle: "唯一真神"
+	quest.0E4543B0FE6300A4.quest_desc: ["大部分用于AE的配方已经被我删除。现在它主要用于制作量子计算机。"]
+	quest.0E4543B0FE6300A4.quest_subtitle: "轮椅自动化...吗？"
+	quest.0E6D5B08F3E544BE.quest_desc: ["制作一个量子环，并把一个奇点放进去，把另一个奇点放在无线终端内，插入量子桥卡就可无视距离访问了！还可以自动充电！"]
+	quest.0E6D5B08F3E544BE.quest_subtitle: "更加耐用了!"
+	quest.0E6D5B08F3E544BE.title: "量子桥卡"
+	quest.0F0196BE5D7B731A.quest_desc: ["你当然可以用合金冶炼炉"]
+	quest.0F1DD7B29A63391D.quest_desc: ["在HV离心机中处理&a铂系矿泥渣&f和&a王水&f，制造最稀有的混合金属."]
+	quest.0F1DD7B29A63391D.quest_subtitle: "欢迎来到铂系处理第二部分！"
+	quest.0F2AA5718AB31090.quest_desc: [
+		"富集后再用来灌注有八倍效率。"
+		""
+		"写样板可以写：1富集红石+8锇锭=8基础控制电路"
+	]
+	quest.0F2AA5718AB31090.quest_subtitle: "没错，新手不做直接亏飞"
+	quest.0F7A4D3B2C0AAE75.quest_desc: ["辊压机压板更便宜~"]
+	quest.102E54E2FA1F247E.quest_desc: ["在MV化学反应釜中混合可制成乙烯"]
+	quest.102E54E2FA1F247E.quest_subtitle: "也可以作为燃料!"
+	quest.102E54E2FA1F247E.title: "乙醇&f/&a硫酸&f"
+	quest.10F6B2FB5047DE79.quest_desc: [
+		"最基本的线缆，传输8个频道。"
+		"一个没有ME控制器的网络至多有8个频道，恰好是一个玻璃线缆的承载上限。"
+		"但是没有直观的信息，在大规模的主网中尽量少用它."
+	]
+	quest.10F79991569391D7.quest_desc: ["选择一个合适的配方，不同的塑料效率不同"]
+	quest.11AA54003982943F.quest_desc: ["正如&a硅岩合金&f是ZPM时代的主要材料，𫟼是UV时代的主要材料"]
+	quest.11AA54003982943F.quest_subtitle: "UV 材料！"
+	quest.11AA54003982943F.title: "𫟼锭"
+	quest.11CEC92350B16890.quest_subtitle: "更多槽位"
+	quest.1288961C21ECC609.quest_desc: ["&9魔咒线索&r越多，你在附魔台中看到的将出现的附魔越多"]
+	quest.1288961C21ECC609.quest_subtitle: "窥视未来"
+	quest.1298F6CCD965D1EF.quest_desc: ["你可能会好奇如何获得大量经验，神化为此提供了一种buff：&a古代知识&r，它能够大幅提高你的经验获取效率。只需要通过&e附魔之瓶&r酿造药水就能获得，而附魔之瓶最好的获取方式就是村民交易。通过与满级牧师进行交易就能获取大量附魔之瓶了，如果你觉得药水有些浪费，还可以把它直接制作成药水护符使用。"]
+	quest.1298F6CCD965D1EF.quest_subtitle: "200级吗，那很多了"
+	quest.1298F6CCD965D1EF.title: "如何获得大量经验"
+	quest.12D44643B3D41A99.title: "金板"
+	quest.1322E409CC3BC950.quest_desc: [
+		"这是蒸馏室的升级版，可以获得更多的流体产物"
+		""
+		"多方块结构的大小取决于产物的种类数量，如果只获得2个产物，那它需要的高度只有2个&a输出仓&f；如果您获得4个产物，则需要4个输出仓的高度。每个高度必须包含1个&a输出仓&f，并且最底层不能包含&a输出仓&f。"
+		""
+		"搞石油出来一大堆产物，爽，太爽！"
+	]
+	quest.1322E409CC3BC950.quest_subtitle: "多方块蒸馏器"
+	quest.135A9F534DD9C6DE.quest_desc: ["LV机器可以制作，但车床MV配方更容易"]
+	quest.135A9F534DD9C6DE.quest_subtitle: "LV还是MV?"
+	quest.1365D4D6D4478D91.quest_subtitle: "我的私货"
+	quest.13F69B03F2EF5CBF.quest_desc: ["用于制作HV能源相关的方块，如HV&a能源仓&f"]
+	quest.13F69B03F2EF5CBF.quest_subtitle: "终于！"
+	quest.15C34FCF37FCFE2C.quest_subtitle: "MV 超导体!"
+	quest.15C44E3815DCD6EA.quest_subtitle: "过于常用的化学物质"
+	quest.15DD118FC9BB6BC9.quest_desc: ["LV机器可以制作，但车床MV配方更容易"]
+	quest.15DD118FC9BB6BC9.quest_subtitle: "LV还是MV?"
+	quest.1616D90F0C49097D.quest_subtitle: "我们MEK也有自己的安山机壳"
+	quest.16AD21DFC4EA8559.quest_desc: ["在MV电解槽中处理&a硫酸铑&f，制造&a铑粉&f."]
+	quest.173D398586C54565.quest_desc: ["利用热量来产生大量蒸汽，随后通入涡轮发电"]
+	quest.173D398586C54565.quest_subtitle: "工业的本质是--烧开水!"
+	quest.173D398586C54565.title: "工业锅炉"
+	quest.174CF54B48F54A30.quest_desc: ["电路组件"]
+	quest.174CF54B48F54A30.quest_subtitle: "就差一步!"
+	quest.176508B3B4D94375.quest_desc: ["非常建议你趁早进入虚空维度发展科技！不过在此之前，先去挖点什么吧。"]
+	quest.176508B3B4D94375.quest_subtitle: "稍稍保护一下你的TPS"
+	quest.17B7E9C2F4F3A2E4.quest_desc: [
+		"先用扫描仪扫描一个&e普通数据访问仓&r，把得到的闪存放进装配线，就能制作数据库主机了。别拆掉装配线上唯一的仓，另做一个拿去扫描。"
+		"数据库负责&a共享研究数据&r，不会产生算力。后面做研究站和高性能计算阵列还要各消耗一台数据库主机，记得留一台自己用。"
+	]
+	quest.17B7E9C2F4F3A2E4.quest_subtitle: "一份研究，多条装配线"
+	quest.183432E7C28DCEA9.quest_desc: ["有几种方法可以获得&a金红石粉&f，留给你来决定。可以用得到&a铝土矿石&f并通过加工链得到无限的&a金红石粉&f。"]
+	quest.19048B8ADA597648.quest_desc: [
+		"ME请求器可以方便地控制货物的库存空间。"
+		"通过请求终端即可访问所有的请求器并统一操作。"
+	]
+	quest.19048B8ADA597648.quest_subtitle: "想保持库存吗?"
+	quest.190F514345A4A435.quest_desc: [
+		"只有这些液体中的1种是必需的"
+		""
+		"查看JEI以获取乙醇的配方，最好的是生物质：易于生产，只需要蔬菜(&a生物糠&f显著更好)和一个ULV能源要求下的酿造室"
+		""
+		"当你到达HV时代，你可以设置一个&a蒸馏塔&f多块结构，可以显著提高上述材料的生产价值"
+	]
+	quest.190F514345A4A435.quest_subtitle: "可能是生物质.."
+	quest.190F514345A4A435.title: "选择"
+	quest.1945C937B3B16B03.quest_desc: ["非常超模，斩首升级砍凋零骷髅头嘎嘎快..."]
+	quest.1945C937B3B16B03.title: "怪物捣碎器升级"
+	quest.1996DD7268C757CD.quest_desc: [
+		"带动这么多玩意应力可能遭不住，临时降速再断开就好。"
+		""
+		"&6顺带一提，如果你把转速调到只有1的话...&r"
+	]
+	quest.1996DD7268C757CD.quest_subtitle: "这又何尝不是一种高级工作台呢"
+	quest.19CE349609E8E732.quest_subtitle: "IV 超导体"
+	quest.19F9B01F64875552.quest_desc: ["神之手的力量是无穷的。"]
+	quest.1A420543054362B5.quest_subtitle: "第四级线圈"
+	quest.1A420543054362B5.title: "钌钨钼合金线圈"
+	quest.1A6E684A82BC477B.quest_desc: ["你好，欢迎光临。"]
+	quest.1A882C54D81B9F08.quest_desc: ["用于进一步处理燃料类型。"]
+	quest.1A882C54D81B9F08.quest_subtitle: "燃料处理"
+	quest.1A9644A5C5C65785.quest_desc: ["蒸汽机器不仅需要通入蒸汽（可以使用mek的液态蒸汽），还要用扳手来调整机器的排气口，需要保证排气孔不堵塞。"]
+	quest.1AB6865A75EAD81E.quest_subtitle: "第七级线圈"
+	quest.1AB6865A75EAD81E.title: "凯金线圈"
+	quest.1AC41AF66CD9D22D.quest_desc: ["具有多种用途，可将物品和液体混合"]
+	quest.1AC41AF66CD9D22D.quest_subtitle: "混合一切!"
+	quest.1BDC0AA4E8BF547A.quest_desc: ["做成的工具比较耐用"]
+	quest.1BDC0AA4E8BF547A.quest_subtitle: "耐用工具！"
+	quest.1C29BB6AE5EC9F9A.quest_desc: [
+		"&n&l&6尽量不要在区块边界处建立多方块结构!按F3+G查看区块边界!&r&r&r"
+		" "
+		"多方块结构有一个通用模式：即控制器、结构方块、输入/输出总线、输入/输出仓、能源仓、消声仓和维护仓。有些需要特定级别的要求。"
+		" "
+		"-&a控制器&r：与之交互的方块，通常有多方块结构的名称。"
+		"-&a结构方块&r：填充多方块结构的其余部分，通常可以使用仓口替代。 "
+		"-&a总线和仓&r：处理物品与流体的导入和导出，将自动与相邻的存储方块进行交互。输入可以&e自动拉取&r，而输出可以&e自动弹出&r（两者均需要保证总线和仓处于工作状态）。"
+		"-&a能源仓&r：传入EU能量。可以将&a能源仓&f升级到更高的级别以增加速度（即&e超频&r）。"
+		"-&a消声仓&r：收集灰烬废料，无法自动导出但是也没有什么影响。"
+		"-&a维护仓&r：使用各种工具执行维护，在长时间运行后可能会需要重新维护，你可以后续用自动维护仓解决这个问题。"
+		"-&a线圈&r：部分特殊的多方块结构中需要线圈，通常可以升级级别以获得加成率或满足配方要求。"
+	]
+	quest.1C29BB6AE5EC9F9A.quest_subtitle: "GT最大的特色"
+	quest.1CCCD8C2F41DAC9D.quest_desc: ["第二个MV电路，可替代原始MV电路。"]
+	quest.1CCCD8C2F41DAC9D.quest_subtitle: "这就是第二个MV电路!"
+	quest.1D0A7A3751610ADB.quest_desc: [
+		"比一般的水车双倍的应力。"
+		"此图是一种便于堆叠的方法，中间列放水即可。"
+		"&4非常不建议滥用，堆叠大量水车对游戏客户端渲染卡顿极大！&r"
+	]
+	quest.1D33BD3CBB4CEE32.quest_desc: ["没想到吧！这藏着个好东西！"]
+	quest.1D33BD3CBB4CEE32.quest_subtitle: "HV 超导体"
+	quest.1DAB9657C50B80DA.quest_desc: [
+		"每个方块的线损为0。"
+		""
+		"每个电压都有一种超导线，通常很难制作，比相同尺寸的其他电线具有更高的安培额定值，例如这个1x电线的额定电流为2A。"
+	]
+	quest.1DAB9657C50B80DA.quest_subtitle: "LV 超导线!"
+	quest.1E16D0AEF38CBF0A.quest_desc: ["现在有更便宜的安山合金配方了"]
+	quest.1E16D0AEF38CBF0A.quest_subtitle: "搅拌，很神奇吧"
+	quest.1E1F0F68C27D3891.quest_desc: ["现在你可以使用激光蚀刻机了"]
+	quest.1F3542B8DFEE6673.quest_desc: ["需要获取&a铬粉&f和其他材料"]
+	quest.1F3542B8DFEE6673.quest_subtitle: "MV配方!"
+	quest.1F5B540E64CD03A5.quest_desc: ["将物品分离成它们的周期表元素"]
+	quest.1F5B540E64CD03A5.quest_subtitle: "分离元素!"
+	quest.1F7A4844055062D6.quest_desc: ["ULV最常用的线缆"]
+	quest.1F9A279E82A19C1C.quest_subtitle: "更多功能"
+	quest.1FBD824942406949.quest_desc: ["难以想象的速度！"]
+	quest.1FBD824942406949.quest_subtitle: "我的私货"
+	quest.208C5D2253FE0AD8.quest_desc: [
+		"有许多用途，但早期可用于高效的橡胶生产"
+		" "
+		"&dGT&f的化工还是非常好玩的"
+	]
+	quest.208C5D2253FE0AD8.quest_subtitle: "黑盒反应器"
+	quest.20E1B2A094877540.quest_subtitle: "细微调整阿卡那"
+	quest.2106D48F1CDA0252.quest_desc: ["有许多用途，需要用于许多不同的电路"]
+	quest.2106D48F1CDA0252.quest_subtitle: "终于!"
+	quest.2128BF1819912593.quest_desc: [
+		"水槽和他的附属懒人厨房。"
+		""
+		"可以用AE存储总线贴水槽，这样AE无限水，你也可以使用无限水原件，随后用输出总线出水。"
+		"电阻型加热器直接贴着阀门放就可以发热了，不必做热导线缆。"
+		""
+		"&4存储总线一定要加水的过滤，否则由于水槽相当于流体垃圾桶可能导致其他流体被销毁！&r"
+	]
+	quest.2128BF1819912593.quest_subtitle: "真神降临"
+	quest.224E8D06C863A945.quest_desc: ["我Create好歹也是科技模组，怎么能没有自己的合金呢。"]
+	quest.229A5D692E83A1D6.quest_desc: [
+		"每个面提供32个频道，即致密线缆的承载上限。"
+		"可以连续摆放，参看G键介绍或思索。"
+		"&4一个ME网络中只能有一套ME控制器！&r"
+	]
+	quest.229A5D692E83A1D6.quest_subtitle: "ME网络的真正主心骨"
+	quest.229B1998842B85BA.title: "幽暗的古代城"
+	quest.22ABDBEDCF25DCBC.quest_desc: ["机械手也是容器，和冶金灌注机一个思路。尝试做一做？"]
+	quest.22D56C9FF38C8532.quest_desc: ["基础容量存的更多，另一方面分担了一部分自动压缩合成的任务。"]
+	quest.22D56C9FF38C8532.title: "压缩, 精致！"
+	quest.23E8354ADCDC88E7.quest_desc: [
+		"千载独步，唯公一人"
+		"这次要研究的是&a湿件处理器超级计算机&r。准备空数据模块和 &b96 CWU/t&r 算力，把研究成果放进数据库。单台 HPCA 算力不够时，试试网络交换机。"
+	]
+	quest.23E8354ADCDC88E7.quest_subtitle: "UHV电路！"
+	quest.244D74FEB451032F.quest_desc: [
+		"&6WHAT IS THIS??&r"
+		"非常变态，做了就知道！有了这个就是有了无限的资源！"
+	]
+	quest.244D74FEB451032F.quest_subtitle: "我的私货"
+	quest.24DA696F5C7EAE82.quest_desc: [
+		"用洁净室里的电路装配机制作&a数据球&r。第一颗是做数据库的原料，之后再给研究站准备一些空的。"
+		"写好数据的数据球和闪存一样，装配线上的数据访问仓就能直接读取。"
+	]
+	quest.24DA696F5C7EAE82.quest_subtitle: "这颗球先别拿去研究"
+	quest.24DEAA241D1465E3.quest_desc: [
+		"只有&a无暇的&r母岩才可以源源不断地生长赛特斯。不可以手挖，否则会降级，精准采集也不行。"
+		"你可以用MEK的纸箱运输无瑕的母岩。"
+	]
+	quest.2553CC6E207059F9.quest_desc: [
+		"拿一台 LuV 电动马达和空闪存去 IV 扫描仪，解锁 ZPM 电动马达。研究站和物品支架都要用到它。"
+		"&e还没研究出 ZPM 能源仓？&r 装配线可以装两个普通 LuV 能源仓，供足 4A LuV 就能跑 100000 EU/t 的配方。"
+	]
+	quest.2553CC6E207059F9.quest_subtitle: "扫描仪还没退休"
+	quest.25592128DA52C5EC.quest_desc: ["&a镁粉&f可以来自多种来源，也可以来自&a菱镁矿矿石&f"]
+	quest.25718934B8D077E1.title: "堆叠！"
+	quest.2595291E7F1986B9.quest_subtitle: "LuV 电路！"
+	quest.25A15E2B90D543F5.quest_desc: ["LV最常用的线缆"]
+	quest.25C33E785EC44039.quest_subtitle: "极其强大，而且提供各种升级"
+	quest.25C33E785EC44039.title: "MekaSuit套装"
+	quest.25DED8FDB54B90CD.quest_desc: ["让安山岩再次伟大！"]
+	quest.25DED8FDB54B90CD.quest_subtitle: "Create The World With Create!"
+	quest.25DED8FDB54B90CD.title: "Create!"
+	quest.26028B0839850C72.quest_desc: [
+		"对于&l子网络&r, 可以利用存储总线+接口来访问其网络内的内容."
+		"两个网络可以互为子网络."
+		"请根据情况, 考虑要不要把存储总线设为只读."
+	]
+	quest.26BEC7B5B22F0B50.quest_subtitle: "更进一步！"
+	quest.26F2A976BAF26550.quest_desc: [
+		"让你轻松地在家即可给千里之外的机器放入样板。"
+		""
+		"也支持样板的查询。"
+	]
+	quest.274EAF591D19401A.title: "铁板"
+	quest.276908A9D2164BEB.quest_desc: ["你很可能不只需要一台... 或者下单然后用时间之瓶加速？随便你好了"]
+	quest.276908A9D2164BEB.quest_subtitle: "使用更多能源！"
+	quest.27922E4D65A23691.quest_subtitle: "我的私货"
+	quest.27A223A19DD5CD7F.quest_desc: [
+		"恭喜你完成了本整合包的前半部分！Fumo很可爱吧~"
+		""
+		"如果你能很好地利用AE自动化一切游戏进程，说明你已经成为了一名合格的AE使用者。"
+		""
+		"如果还有兴趣，欢迎接下来挑战科技模组之终——&d格雷科技(GregTech)&r。这将不仅仅考验自动化，更是考验你的产线设计！"
+	]
+	quest.27A223A19DD5CD7F.title: "结束了?"
+	quest.2855EFA35F3FE489.quest_desc: [
+		"燃料组件的数量决定能燃烧的最大速率。千万不要一次性调太大速率，否则供水跟不上直接&4爆炸&r！蒸汽满了不会炸，废料箱满了会泄露辐射。"
+		"-------------------------"
+		"用&e棱彩机械管道&r连接水槽和裂变反应堆端口，用配置器把水槽一端设为抽取。"
+		"-------------------------"
+		"&7小贴士：阀门传输效率是无限的，如果你把裂变堆阀门和涡轮阀门直接贴在一起，就能瞬间传导所有蒸汽！&r"
+	]
+	quest.2855EFA35F3FE489.quest_subtitle: "希望它不要爆炸"
+	quest.2855EFA35F3FE489.title: "裂变反应堆"
+	quest.2881CD1C84B25053.quest_desc: ["加一堆下界合金升，存int上限不是梦！"]
+	quest.2881CD1C84B25053.title: "升级套件"
+	quest.296B91A686E5F92A.quest_desc: [
+		"配合破坏面板即可持续地从母岩上获取赛特斯，可以添加时运。"
+		"如果希望长成再破坏，可以参考破坏面板的思索。"
+	]
+	quest.2A605BE1E490C48A.quest_subtitle: "遇事不决，量子力学"
+	quest.2AD0DA7B8666BFC6.quest_desc: [
+		"在MV EBF中处理磷化锰粉可以生产磷化锰锭"
+		""
+		"它的主要作用就是被加工成LV超导电线"
+	]
+	quest.2AFA60FE68FB6524.quest_desc: ["有些机器虽然可以接受输入，却没有自动弹出功能。输入总线可以吸取容器内的物品。"]
+	quest.2B77DA9F12C9BD72.quest_desc: ["在MV切割机中加工，生产&aULPIC芯片&f"]
+	quest.2B77DA9F12C9BD72.quest_subtitle: "只有一个工作…"
+	quest.2C18B38F049CBE26.title: "最简单的传输应力方式"
+	quest.2C30C70AE52F2100.quest_desc: [
+		"把&a数据访问仓&r装在装配线侧面能替换格栅的位置，再把写好研究数据的闪存放进去。"
+		"&7基础数据访问仓也能用。这里推荐直接做 EV 的普通版，以后研究数据库还要用到它。&r"
+	]
+	quest.2C30C70AE52F2100.quest_subtitle: "给装配线装个读卡器"
+	quest.2CAB7DC12F80392D.quest_desc: ["基础板材加工，现在还能加工GT的板材。"]
+	quest.2CAB7DC12F80392D.quest_subtitle: "铿！"
+	quest.2CDAB27169E87FA9.quest_desc: [
+		"满级附魔有许多套配置，如0阿卡那（常见附魔获取），100阿卡那（稀有附魔获取），有无宝藏附魔等等，但是它们都需求100位阶和100阿卡那"
+		""
+		"[ \"这里给出一套全功能的书架配置。具体使用方法可以查看\", { \"text\": \"B站白墨尘香w的视频\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.bilibili.com/video/BV1k7JazfEHR/?spm_id_from=333.337.search-card.all.click&vd_source=8b6a812525187aa9361aba351faee519\" } }, \"当然更欢迎你做出一套属于你的满级附魔搭配！\" ]"
+	]
+	quest.2CDAB27169E87FA9.quest_subtitle: "应有尽有"
+	quest.2CDAB27169E87FA9.title: "满级附魔"
+	quest.2CF2BCD87A6B3B90.quest_desc: ["使用不同的透镜将各种物品成形为其他物品，透镜不会消耗"]
+	quest.2CF2BCD87A6B3B90.quest_subtitle: "21种不同的透镜!"
+	quest.2D3AC686CE6911BB.quest_desc: ["需要EV切割机"]
+	quest.2D3AC686CE6911BB.quest_subtitle: "EV切割机!"
+	quest.2D5F4D4F39DF2C43.quest_desc: [
+		"推荐用&b蓝宝石&r电解出铝粉。"
+		""
+		"正如钢是LV时代的主要材料，铝是MV时代的主要材料。"
+		""
+		"温馨提示：如果你使用&e通量网络&r供电，&6请务必打开电涌模式保持供电稳定&r！"
+	]
+	quest.2D5F4D4F39DF2C43.quest_subtitle: "MV 材料!"
+	quest.2D9AC6CAD38E496D.quest_desc: ["我把配方修改为了镍板，防止你在完成鱼大之前来GT逃课。"]
+	quest.2E580D5EA2686C57.title: "效率翻倍"
+	quest.2E5A3DF3471C4D38.quest_desc: ["如果你有合金冶炼炉,我更推荐用那个来烧高速钢."]
+	quest.2E71296125E3F77E.quest_desc: ["在循环序列组装时，可以将循环得到产物用列表过滤器过滤。如果是产物，导出物品；否则机械手拿回原点。"]
+	quest.2E71296125E3F77E.quest_subtitle: "拿来拿去"
+	quest.2E856EE8B0277452.quest_desc: [
+		"把超净间顶部的&a过滤器机械方块&r换成&a除菌过滤器机械方块&r即可"
+		""
+		"需要注意：无菌超净间并不是超净间的上位替代，这意味着你需要另外做一个超净间，或者给之前的多方块换成超净维护仓"
+	]
+	quest.2E856EE8B0277452.title: "无菌超净间"
+	quest.2EF9C3B875214551.quest_desc: [
+		"在LuV&a聚变反应堆&f中使用氢气处理生产液态铕"
+		"有点慢，聚变的确是这样的"
+	]
+	quest.2EF9C3B875214551.quest_subtitle: "LuV &a聚变反应堆&f！"
+	quest.2F832B5B847C996A.quest_desc: [
+		"无线连接就近的所有抽屉！"
+		""
+		"一根存储总线怼上就可以访问所有抽屉的内容了。"
+	]
+	quest.30624DE52422E491.quest_desc: ["狠狠地插入!"]
+	quest.30B882502304E764.quest_desc: [
+		"某些手动工具可用于在世界中调整某些内容，最常用的是如下三个："
+		""
+		"&a扳手&r：可用于连接或断开管道，为机器设定输出面，为蒸汽机器设定蒸汽排放口面以及旋转机器。"
+		"&a剪线钳&r：可用于连接或断开电线/电缆。"
+		"&a软锤&r：用于开关机器。"
+	]
+	quest.30B882502304E764.quest_subtitle: "全家桶"
+	quest.30DB1841A2ED0AB0.quest_desc: ["产线相对繁琐，自动化就很重要了。我猜你可能摸箱子搞到一点。"]
+	quest.30DB1841A2ED0AB0.quest_subtitle: "是的，比沉浸工程简单"
+	quest.30DB1841A2ED0AB0.title: "钢锭"
+	quest.312DD80458A4A276.quest_desc: ["的确，我也不喜欢砂纸！"]
+	quest.32C2CF87C7C52797.quest_desc: ["某些&a热锭&f需要在&a真空冷却机&f中冷却。"]
+	quest.32C2CF87C7C52797.quest_subtitle: "啊哈我的大冰箱"
+	quest.3349066815B39B6D.quest_desc: ["我添加了一个机械手的配方，便于自动化。&e黑曜石是不消耗的。&r"]
+	quest.3390A9AFCDCD678B.quest_desc: ["你的第一批格雷科技矿石就来自这里。后续你可以用矿石生成器快速复制"]
+	quest.33913FF40E625A95.quest_desc: ["一次性输入输出物品和流体。"]
+	quest.33913FF40E625A95.quest_subtitle: "你会喜欢这个的"
+	quest.33913FF40E625A95.title: "总成"
+	quest.339A86FBCABDCCD8.quest_desc: ["与从LV升级到MV时一样，需要2个MV&a能源仓&f以制造需要HV的首批工业元件"]
+	quest.339A86FBCABDCCD8.quest_subtitle: "更多能量!"
+	quest.3422A397FA4B23FC.quest_desc: ["升级后可以拿到一次烧铝和不锈钢的无损超频。"]
+	quest.3422A397FA4B23FC.quest_subtitle: "第三级线圈"
+	quest.3422A397FA4B23FC.title: "镍铬合金线圈"
+	quest.3507EA164E8604ED.quest_desc: ["LuV 电压配方，启动！"]
+	quest.350D973669D51FFB.quest_desc: ["有点慢...实际上已经比原来快的多了！(我下调到原本时间的1/3)"]
+	quest.350D973669D51FFB.quest_subtitle: "你的第一个晶硅"
+	quest.3572CE7FB88DFD07.quest_desc: ["第二个HV电路，可用于替代原始HV电路"]
+	quest.3572CE7FB88DFD07.quest_subtitle: "这是第二个HV电路！"
+	quest.35C12308F0C988AD.quest_desc: [
+		"ExtendedAE的超强多方块分子装配！"
+		""
+		"以框架为棱边，墙壁为面，内部填充核心来升级分子装配性能(强制要求填满)"
+	]
+	quest.35C12308F0C988AD.quest_subtitle: "强大，无需多言"
+	quest.35C12308F0C988AD.title: "装配矩阵"
+	quest.35D3D3F509FFCCE9.quest_subtitle: "大甩卖! 可重复领取."
+	quest.36520C3E95C8473D.quest_desc: [
+		"增幅器一定要设置成红石控制！"
+		"能量填充够一次发射出巨大激光才可激活反应堆，细水长流是不可以的。"
+	]
+	quest.3657543ECEDCB85F.quest_desc: ["你可以用MEK的锇逃课"]
+	quest.36AA6EDFF78F09EE.quest_desc: ["在手搓阶段极大优化你的游戏体验"]
+	quest.36AA6EDFF78F09EE.quest_subtitle: "人称小ae！"
+	quest.36CBB619AAF9E602.quest_desc: ["并行处理单元的作用是加快向样板供应器提供原料的速度."]
+	quest.36CBB619AAF9E602.title: "更快的自动化"
+	quest.37689DBAFDC02560.quest_desc: ["原版GTM这个可是很后期的东西哦！"]
+	quest.37689DBAFDC02560.quest_subtitle: "是的，超净间就这么短命"
+	quest.377CC8E30A1550F4.quest_desc: ["你说不想用创哥+调试棒做一个刷线机？简单，右键羊毛总会吧！"]
+	quest.382DCC6ADA3C7EEE.quest_desc: [
+		"80%概率真实吗？好讨厌......"
+		"所以我提供了一个更昂贵，但是稳定产出的配方。建议拉一条传送带，第一次做手动搬运循环即可。"
+	]
+	quest.382DCC6ADA3C7EEE.quest_subtitle: "唯一真史"
+	quest.38DD1E4DA3C3CAEE.quest_desc: ["更强大的P2P配置功能。"]
+	quest.399F1F8958F53880.quest_desc: [
+		"Create当然也有自己的物流咯"
+		"看着物品在传送带上运输，何尝不是一种浪漫?"
+	]
+	quest.399F1F8958F53880.title: "基础部件"
+	quest.3A5709DAFAE0FF42.quest_desc: ["本游戏的最高等级能源仓"]
+	quest.3BA2B51304799AB3.quest_desc: ["有点讨厌呢... 现在你只能用筛选机"]
+	quest.3BC8C4F55DFDC04F.quest_subtitle: "还是我的私货"
+	quest.3C065971109F7461.quest_desc: [
+		"致密线缆可以传输32个频道。"
+		"但是它不能连接小部件，需要先降级成智能线缆等低级线缆，也可以染色。"
+	]
+	quest.3C065971109F7461.title: "更多频道"
+	quest.3C97B2BEF5077424.quest_desc: [
+		"就像不锈钢是HV时代的主要材料，&a钛&f是EV时代的主要材料。"
+		"注意副产品氯化镁粉，你可以用钠置换后电解处理回收镁粉和氯气。"
+	]
+	quest.3C97B2BEF5077424.quest_subtitle: "EV材料！"
+	quest.3CD0D47FA71D3296.quest_desc: ["作为覆盖版贴在机器上面就可以加速了——虽然很强但是很贵！"]
+	quest.3CD0D47FA71D3296.quest_subtitle: "又是我的私货"
+	quest.3CDC3EAE65FC8187.quest_desc: [
+		"实际上产线压缩好的话不需要管道，善用弹出！善用弹出！"
+		""
+		"&l特别提示：化学溶解室可以加&a气体升级&r&l来节约硫酸。&r同时推荐用氟石块配方而非氟石配方(效率更高)。如有需要，可以使用&aME请求器&r来维持矿物缓存！"
+	]
+	quest.3D3941BB7C422074.quest_subtitle: "妈妈再也不担心我串配方了"
+	quest.3DF052A6A53A7A38.quest_desc: ["打开无线电的大门！"]
+	quest.3E79410678FADD80.quest_desc: ["在MV激光刻印机中与不同透镜一起加工，即可生产各种晶片"]
+	quest.3F81A5891D96CA90.quest_desc: ["升级为IV时代的HPIC晶片需要一些这些晶圆"]
+	quest.3F81A5891D96CA90.quest_subtitle: "HV干净室!"
+	quest.3F8975BACD11EE13.title: "高级升级"
+	quest.3FE90EA2A86873A7.quest_desc: ["神化允许你通过一些物品修改刷怪笼的参数，比如&b&2拓荒者刷怪笼符石&r可以提高刷怪笼的基础数值，如果想造出一个最适合刷怪的笼子，可以参考&3实用物品&r章节提供的满配刷怪笼配置"]
+	quest.3FE90EA2A86873A7.quest_subtitle: "对刷怪笼使用符文吧"
+	quest.3FE90EA2A86873A7.title: "修改刷怪笼"
+	quest.4002909506249D98.quest_desc: ["帮助你快速地转移较小元件的物品到较大的新元件当中."]
+	quest.401453DC450FFD65.title: "铜板"
+	quest.42634764DA5B8094.quest_desc: ["更快速地制作单晶硅"]
+	quest.42634764DA5B8094.quest_subtitle: "我的私货"
+	quest.429091621533FD72.quest_desc: ["SMD元件基本上取代了原始电路元件，更容易大量制作，显著提高了电路生产率，能做尽量早做！"]
+	quest.429091621533FD72.quest_subtitle: "更容易制作电路！"
+	quest.429091621533FD72.title: "SMD元件"
+	quest.42A72E604FC572F6.quest_desc: ["需要EV超净间"]
+	quest.42A72E604FC572F6.quest_subtitle: "这是第二个EV电路!"
+	quest.4308EEC7497BAA63.quest_desc: ["哦天哪，单晶硅还慢诶！"]
+	quest.4308EEC7497BAA63.quest_subtitle: "10分钟？现在只要3分钟！"
+	quest.432B19271DF6275D.quest_desc: ["制作晶体管和其他材料所需"]
+	quest.432B19271DF6275D.quest_subtitle: "MV配方!"
+	quest.435FDC0A28A0D250.quest_desc: ["可以将锭转换为导线，将导线转换为&a细导线&f。一些锭会直接处理为&a细导线&f， 因为它们没有导线。"]
+	quest.435FDC0A28A0D250.quest_subtitle: "高效导线！"
+	quest.43616DB8476DDD4E.quest_desc: [
+		"线缆乱飞太丑了？试试这个吧！"
+		""
+		"由于种类太多，我在JEI隐藏了它们。它的配方是四个&e线缆锚&r围着你要伪装的方块。"
+	]
+	quest.43616DB8476DDD4E.quest_subtitle: "美化你的基地"
+	quest.43616DB8476DDD4E.title: "线缆伪装板"
+	quest.43B1636A0DE2E5E2.quest_desc: ["打孔，镶嵌，移除！但是我们这里免费！！！"]
+	quest.43BE1EF907EC757B.quest_desc: [
+		"打开终端，里面有很多格雷科技的有关信息。它也可以用来&e一键搭建多方块结构&r。"
+		""
+		"你很有胆量！格雷的机器很多，先送你一些ME控制器。"
+		""
+		"&6在格雷科技中，与其是学习自动化，不如说是学习如何搭建产线。&r"
+	]
+	quest.43BE1EF907EC757B.quest_subtitle: "准备好了吗？"
+	quest.43BE1EF907EC757B.title: "是时候开启格雷之旅了!"
+	quest.4415EB87DEF5CCAC.quest_desc: ["做出这个，你就正式叩开了格雷的大门。你将拥有平常的两倍频道容量！"]
+	quest.4415EB87DEF5CCAC.quest_subtitle: "却是自动化的一大步！"
+	quest.441ACD315E80C42C.quest_desc: [
+		"&bHPCA 的算力数据源仓 → 光缆 → 研究站的算力数据靶仓&r"
+		"&e算力数据仓&r传的是算力，&e光学数据仓&r传的是写好的研究。两条线都用光缆，仓可不能混着装。"
+		"先拿 LuV 能源仓和空数据球试试，研究 ZPM 能源仓只要 &b8 CWU/t&r。研究完成后，取出数据球交给装配线或数据库。"
+	]
+	quest.441ACD315E80C42C.quest_subtitle: "光缆还是那根光缆"
+	quest.441ACD315E80C42C.title: "接通算力"
+	quest.44D1F534BC695B23.quest_desc: ["药水护符是药水的饰品形态，通过灌注能够让它们&c无法破坏&r"]
+	quest.44D1F534BC695B23.quest_subtitle: "永久的药水效果"
+	quest.44D1F534BC695B23.title: "药水护符灌注"
+	quest.453D87C88224BC35.quest_desc: ["可以回收成裂变燃料，也可以做聚变堆。"]
+	quest.456F48746CDCF86A.quest_desc: ["刷怪笼可以通过刷怪蛋修改刷怪类型，为此神化提供了&d捕捉&r附魔来获取刷怪蛋"]
+	quest.456F48746CDCF86A.quest_subtitle: "甚至可以刷下界之星！"
+	quest.456F48746CDCF86A.title: "获取刷怪蛋"
+	quest.45AC05CB79B8FBB8.quest_desc: ["用于制作HV&a能源仓&f和HV&a动力仓&f"]
+	quest.45AC05CB79B8FBB8.quest_subtitle: "HV多方块！"
+	quest.45CE9B8137C66908.quest_desc: ["可以用充能器缓慢充电。你也可以用Mek的机器给它更快地充电。"]
+	quest.45CE9B8137C66908.quest_subtitle: "我厌倦了每天跑到合成终端面前的生活！"
+	quest.45D4BFBBAECBD340.quest_desc: [
+		"只是竖直传输的话，速度比漏斗更快。"
+		"它也能吸收上面的物品并转换为掉落物滴出，对于鼓风机自动化很常用。"
+	]
+	quest.45DAF3851B974F11.quest_desc: ["我希望你是做的被动产线而非下单整个过程。"]
+	quest.46B752D830A85526.quest_subtitle: "更大缓存"
+	quest.46BB96E9F4A229DC.quest_desc: ["现在把终端和驱动器接入网络，你可以开始使用AE管理物品了！"]
+	quest.46F5C8C863279957.quest_desc: [
+		"&d关于应用能源，请配合我添加的思索和AE给出的G键指引食用！&r"
+		""
+		"不用客气，这是一点小小的礼物。"
+	]
+	quest.47073FD8486F82C8.quest_desc: ["你是否发现&6青铜合金炉&r已经不能胜任合成&6白铜&r？这是因为蒸汽机器只能执行&7ULV&r电压的配方！"]
+	quest.47073FD8486F82C8.quest_subtitle: "制作白铜"
+	quest.47194BF44456B69F.quest_desc: [
+		"这些线圈可以把EBF的温度提升到2700K，从而可以生产特定的&a热锭&f等等。"
+		""
+		"必须冷却&a热锭&f，如果携带会被烧伤。一些可以在&a化学浸洗机&f中用水冷却，更高级的&a热锭&f需要&a真空冷却机&f的多方块结构"
+	]
+	quest.47194BF44456B69F.quest_subtitle: "制造&a热锭&f!"
+	quest.47194BF44456B69F.title: "&a坎塔尔合金线圈&f"
+	quest.472FAB27104553F0.quest_desc: ["&a蒸馏塔&f可以提供许多获得乙烯的方法"]
+	quest.472FAB27104553F0.quest_subtitle: "多种选择!"
+	quest.47886187F5432CBE.quest_desc: [
+		"并行控制仓某种意义上相当于无损超频，能极大提高机器效率！"
+		"&6并行仓的并行数被我调大了16倍，尽情享受吧！&r"
+	]
+	quest.4831F3B07CAFFB49.quest_desc: [
+		"把存有研究数据的&a数据访问仓&r装到数据库上，给数据库供电，再给每条装配线单独接一根光缆。"
+		"&b数据库的光学数据源仓 → 光缆 → 装配线的光学数据靶仓&r"
+		"靶仓要&e替换&r装配线上原来的数据访问仓。先用刚才的 LuV 马达试一单，看看老配方还能不能跑。"
+	]
+	quest.4831F3B07CAFFB49.quest_subtitle: "研究数据走这条线"
+	quest.4831F3B07CAFFB49.title: "共享研究数据"
+	quest.48D114312B99C955.quest_desc: ["用于制作&a黑钢粉&f"]
+	quest.48D114312B99C955.quest_subtitle: "粉#1"
+	quest.48F565D11CFD07E2.quest_desc: ["允许你制作更高级别的电路，整个新电路系列需要MV&a电路组装机&f。"]
+	quest.48F565D11CFD07E2.quest_subtitle: "新的电路系列！"
+	quest.4905BD233329A325.quest_desc: ["需要EV超净间"]
+	quest.4905BD233329A325.quest_subtitle: "这是第三个HV电路!"
+	quest.499C8876BAFB53D2.quest_desc: ["可以将加压反应室弹出到一个ME网络的接口中，这个网络另一侧用存储总线接上物质聚合器。"]
+	quest.4A0B0B133FBFA71F.quest_desc: [
+		"利用ME无线连接工具即可远程连接，也可以染色。"
+		""
+		"耗电与距离相关，不过在创造能源元件的前提下是P2P的上位替代。"
+		""
+		"为了让你先学习使用P2P的使用，我修改了配方，在&eGT前&r阶段只允许你使用P2P或量子环。"
+	]
+	quest.4A0B0B133FBFA71F.quest_subtitle: "远程连接!"
+	quest.4A0B0B133FBFA71F.title: "更便利的方案"
+	quest.4A1A87BA2490ACCB.quest_desc: [
+		"先在&a洁净室&r里的电路装配机做一批闪存。做一个数据访问仓就要用掉 &e4 个&r，记得再留几个空的做研究。"
+		"写好数据的闪存是给装配线读的，不是每做一份配方就要消耗一张。"
+	]
+	quest.4A1A87BA2490ACCB.quest_subtitle: "这回真的要存东西了"
+	quest.4A21C4923D87FF24.quest_desc: [
+		"在无限岩浆完成后，就可以做这条产线了。"
+		"哦，被动的，当然。你可能需要堆上个三四条才能应付后面的需求。"
+		""
+		"在未来，你将可以使用GT的生产方式大幅提升生产UU的速度。&m不过那时你可能已经不需要它了&r"
+	]
+	quest.4A21C4923D87FF24.quest_subtitle: "TMD工业时代2还在追我！"
+	quest.4A21C4923D87FF24.title: "无限矿物"
+	quest.4A69A825F380FDB0.quest_desc: [
+		"不仅支持充能赛特斯石英的配方, 也对一些需要电的东西, 例如无线终端和复制粘贴小帮手生效."
+		"&2我送你了创造能源元件, 不必担心电力问题. 不过这个电只对AE内部生效, MEK就别想了.&r"
+	]
+	quest.4A69A825F380FDB0.quest_subtitle: "本质上是个充电站"
+	quest.4A69A825F380FDB0.title: "充能!"
+	quest.4A8B8466C8625E6A.quest_desc: ["这种玻璃是你遇到的最高级的玻璃了(聚变玻璃除外)。"]
+	quest.4AE575A11212921D.quest_subtitle: "HV配方！"
+	quest.4B55082A7CBB4B4F.quest_desc: ["&a铬粉&f可从&a红宝石粉&f等电解而得，将它们混合即可获得&a不锈钢粉&f，随后扔到HV电压的EBF中开烧"]
+	quest.4B55082A7CBB4B4F.quest_subtitle: "就快完成了！"
+	quest.4CF3B7F80276A48F.quest_subtitle: "更多的硬盘"
+	quest.4D6F2A7D9BB3C4E8.quest_desc: [
+		"用安山机壳给齿轮/传动杆套壳可以美化外观，优化渲染卡顿。&6套壳并不会消耗安山机壳。&r"
+		"齿轮套壳后可以阻断其一面的传动旋转，可以利用这点做出体积更小的换挡。"
+	]
+	quest.4DC847DF976C724D.quest_desc: ["满级（100级）附魔必须的10位阶书架"]
+	quest.4DC847DF976C724D.quest_subtitle: "巨龙之威"
+	quest.4EF53FD33365F54B.title: "末地与龙的力量"
+	quest.4F93404728CD5A69.quest_desc: ["需要超净间中的HV切割机，用激光雕刻机提供4个晶片"]
+	quest.4F93404728CD5A69.quest_subtitle: "HV超净间!"
+	quest.4F993E29341F8489.quest_desc: ["水中就有这么多能量，这就是我们的MEK啊!"]
+	quest.4FC97CB27A766F3F.quest_desc: [
+		"封包机和解包机各放一个配方存储器。按照工作台-解包-封包-AE网络即可连入。"
+		""
+		"封包机内的配方存储器可以被AE直接识别，无需使用AE样板。"
+	]
+	quest.50230C45CBA89101.quest_desc: [
+		"在&a无菌超净间&r的电路装配机里制作数据模块。研究站默认在需求超过 &b32 CWU/t&r 时改用数据模块，具体看 JEI。"
+		"&e写好的数据模块不能直接插在装配线上。&r 把它放进数据库的数据访问仓，再通过光学数据靶仓把研究送到装配线。"
+	]
+	quest.50230C45CBA89101.quest_subtitle: "并不是 MySQL"
+	quest.5027E1163D4DCC38.quest_desc: ["用于生产&a四氯化钛&f"]
+	quest.5027E1163D4DCC38.quest_subtitle: "HV配方！"
+	quest.502FEE5F29B4B2C3.quest_desc: [
+		"有许多用途，但现在我们将专注于冷却&a热锭&f"
+		""
+		"在使用之前，必须冷却&a热锭&f.现在，这需要&a化学浸洗机&f中的水或&a蒸馏水&f"
+		""
+		"稍后，你可以用EV电路制作一个&a真空冷却机&f的多方块结构，速度更快"
+	]
+	quest.502FEE5F29B4B2C3.quest_subtitle: "冷却&a热锭&f!"
+	quest.503F831E45C9A245.quest_desc: ["就像&a镀铑钯&f是LuV时代的主要材料一样，&a硅岩合金&f是ZPM时代的主要材料"]
+	quest.503F831E45C9A245.quest_subtitle: "ZPM 材料！"
+	quest.508FA6E60C73C1DA.quest_desc: ["同样也是8个频道，但是线缆颜值高而且有详细信息，好评如潮。"]
+	quest.508FA6E60C73C1DA.quest_subtitle: "唯一真神"
+	quest.508FA6E60C73C1DA.title: "智能线缆"
+	quest.50E1542A1EC7B023.quest_subtitle: "比较小的驱动器"
+	quest.50E389C63B38FDD5.quest_desc: ["挖掘橡胶木即可获得。"]
+	quest.50E43B61500AF21D.quest_desc: ["用于制作液态锡铁合金"]
+	quest.527D6A9623B75D1C.quest_desc: ["本游戏的最高级线圈。"]
+	quest.527D6A9623B75D1C.quest_subtitle: "第八级线圈"
+	quest.527D6A9623B75D1C.title: "三钛线圈"
+	quest.52B8AAE9920AA1E7.quest_desc: ["用于制作EV电路组装机和EV激光雕刻机"]
+	quest.53233C0C5AEE9646.quest_desc: ["减少MEK机器堆量"]
+	quest.53233C0C5AEE9646.quest_subtitle: "我的私货"
+	quest.5391593053BDAE14.quest_desc: ["用无线连接器绑定后，即可无线绑定ME仓口。"]
+	quest.5391593053BDAE14.quest_subtitle: "我的私货，到处都有！"
+	quest.53E2021A46C671C2.quest_desc: [
+		"把扫描 IV 电动马达得到的闪存放进&a数据访问仓&r。接下来只管给装配线送材料，别把闪存也写进 AE 的加工样板！"
+		"&7多做几台 LuV 马达，下一代马达也要拿它做研究。&r"
+	]
+	quest.53E2021A46C671C2.quest_subtitle: "让装配线转起来"
+	quest.5416A862A662DD82.quest_desc: ["第二个LV电路，可替代原始LV电路。"]
+	quest.5416A862A662DD82.quest_subtitle: "这是第二个LV电路!"
+	quest.54481704346E03A4.quest_desc: ["LV机器可以制作，但车床MV配方更容易"]
+	quest.54481704346E03A4.quest_subtitle: "LV还是MV?"
+	quest.547C480A9B4EB81F.quest_desc: ["同时提供位阶以及大量量子化与阿卡那"]
+	quest.547C480A9B4EB81F.quest_subtitle: "末地城之光"
+	quest.548EC180BBEC40D1.quest_desc: ["做无限岩浆的必备物品。"]
+	quest.54F38FAE58D2A135.quest_subtitle: "第五级线圈"
+	quest.54F38FAE58D2A135.title: "HSS-G线圈"
+	quest.5509775B5D70091A.quest_desc: [
+		"少用齿轮！少用齿轮！少用齿轮！"
+		"这些东西可以美化你的布线，要不多动动脑子？"
+	]
+	quest.5509775B5D70091A.title: "优化你的布线！"
+	quest.552BC101AE02D01C.quest_desc: ["造价便宜，快速获取应力。"]
+	quest.552BC101AE02D01C.title: "萌新之友"
+	quest.55983DF730725D18.quest_desc: ["发电还不错，但相比于燃气还是逊色了。"]
+	quest.563801BD3C0ED91B.quest_desc: ["蒸馏末地空气（显然现在你做不到），或者用铀钚方案"]
+	quest.56505BF779605E94.quest_desc: [
+		"软管滑轮会把&e大于10000格的岩浆池视为无限的岩浆来源&r！狠狠地插入下界炽热的内心吧！"
+		""
+		"末影蓄水槽可以极大简化你建立无限岩浆产线的过程！"
+	]
+	quest.56A6D539BB5B0075.quest_desc: ["你可以升级一下机器功率了！"]
+	quest.56D760EAECD6B045.quest_desc: [
+		"涡轮天天猛转用坚固板制作很合理吧！"
+		""
+		"裂变本身不发电，需要把蒸汽导入涡轮发电。&a结构玻璃&r相对便宜一些。&b如果用水槽的话，可以不放冷凝器&r。"
+		"由于后面机器效率很恐怖，建议直接做满配大小。"
+	]
+	quest.56D760EAECD6B045.quest_subtitle: "MEK的蒸汽会自己消失的"
+	quest.56D760EAECD6B045.title: "工业蒸汽涡轮"
+	quest.56DA82D11099ADF3.quest_desc: [
+		"所谓AE的物流，就是把东西发到容器上，然后从容器拿回自己的东西。"
+		"辊压怎么自动化？至少有两种方法，先尝试一下。"
+		"后面有一些方案可以参考"
+		"{@pagebreak}"
+		"最容易想到的办法就是直接用输入总线吸取物品"
+		"但有一个问题: &6铁锭刚放上去后就会被吸回去从而导致不能辊压&r"
+		"可以给输入总线加过滤解决"
+		"{image:sft:textures/auto_press_1.png width:160 height:100 align:center}"
+		"{@pagebreak}"
+		"有一个更巧妙的做法是利用传送带"
+		"传送带也是容器，可以接受来自样板供应器的物品"
+		"只有加工之后才会进入通过安山漏斗进入接口，这样就不需要过滤了"
+		"而且ME接口是瞬间进入终端，卡顿上也更低"
+		"{image:sft:textures/auto_press_2.png width:160 height:100 align:center}"
+		"传送带还有一个好处是多个不同机器的样板可以想办法&e公用同一个接口&r，从而节省频道"
+		"{image:sft:textures/auto_create.png width:160 height:100 align:center}"
+		"同时集成了辊压机械手搅拌的三位一体机器，公用一个输出"
+		"样板供应器方向不必需，只起提示作用"
+		"工作盆下是一个十字齿轮箱，传送带方向恰好正确"
+	]
+	quest.57182ECA25EC03EA.quest_desc: ["实力强劲！然而造价也不很美丽..."]
+	quest.57182ECA25EC03EA.quest_subtitle: "超强计算机"
+	quest.5726459F949C7142.quest_desc: ["相比GT的青铜，显然mek的青铜在早期更容易生产。"]
+	quest.5726459F949C7142.title: "青铜"
+	quest.578D941EDAECDBCA.quest_desc: ["神化带来了远超原版的强大附魔系统，让我们从原版的顶点：&a30级&r附魔开始。接下来我们让我们深入&c下界&r或是冲向&b深海&r"]
+	quest.578D941EDAECDBCA.quest_subtitle: "强大的附魔系统"
+	quest.578D941EDAECDBCA.title: "附魔"
+	quest.582713B85E8562E9.title: "抽屉"
+	quest.58333A4CB5F1CEC2.quest_desc: ["有懒人厨房，放心吧。"]
+	quest.58333A4CB5F1CEC2.quest_subtitle: "水中榨锂，多少有点抽象了"
+	quest.58333A4CB5F1CEC2.title: "最简单产线: 蒸馏塔"
+	quest.588A50FF962E74DF.quest_desc: ["主要用于制作线圈"]
+	quest.58A98A91B8677406.quest_desc: ["在&b水之过滤书架&r中放入你不希望出现的附魔书，它将不再会出现在你的附魔中（建议搭配&c魔咒图书馆&r使用）"]
+	quest.58A98A91B8677406.quest_subtitle: "我讨厌击退！"
+	quest.591D4531340CAFFB.quest_desc: ["可以对一个单品提供无限容量！支持MEK的气体。"]
+	quest.591D4531340CAFFB.quest_subtitle: "这一定是奇点吧？！"
+	quest.5923FC8B32BCD608.quest_desc: ["推荐热力离心闪锌矿"]
+	quest.5939E9725FB1D28D.quest_desc: ["使用镍铬线圈在EV EBF中处理，以生产热钨钢锭"]
+	quest.596540D998A8B7B1.quest_desc: ["跨纬度传输，消耗电量较大。最好两端都要有能量供应元件。"]
+	quest.596540D998A8B7B1.quest_subtitle: "地狱也要自动化?"
+	quest.59F67857D869F1EF.quest_desc: ["非常恐怖，最高有70+kFE/t的峰值发电。核电之前几乎一台就够了。"]
+	quest.59F67857D869F1EF.quest_subtitle: "超模! 真的超模!"
+	quest.5ABF6D6048C922B5.quest_desc: [
+		"通过添加过滤，从网络中源源不断取出对应物品输出到容器。"
+		"输出总线在扩展AE中有不同变种，敬请留意。"
+	]
+	quest.5B365AEDBF3CEAC0.quest_desc: ["需要EV超净间"]
+	quest.5B365AEDBF3CEAC0.quest_subtitle: "这是第二个IV电路!"
+	quest.5B6FE6AA31AEABB5.quest_desc: ["实在是太好用了... 所以请你玩到GT再用！"]
+	quest.5B6FE6AA31AEABB5.title: "无限, 全都无限!"
+	quest.5B97DA88B6E7DDEB.quest_desc: ["你的前两个宝石粉需要通过下落的铁砧来获取。之后的就可以通过宝石桌分解各种宝石获得，同时也可以分解带词缀的武器，工具，装备来获得不同品质的珍宝材料。"]
+	quest.5BE8A5E860A1A3FF.quest_desc: ["你是用抽屉存的圆石吧？不要吓唬我哦！"]
+	quest.5C53C212FB16E620.quest_desc: [
+		"可以理解成一个箱子，占用一个频道。"
+		"放入东西会直接进入网络，也可以在配置中取出指定的物品出来。"
+		""
+		"&7低版本ME接口的样板功能被抽取到样板供应器了，出于性能优化的考虑.&r"
+	]
+	quest.5C53C212FB16E620.quest_subtitle: "对外访问接口"
+	quest.5C596A4E47505283.quest_desc: [
+		"通常除了电路组装机以外最昂贵的机器，类似于一种电动&a工作台&f，在这里你可以输入物品和液体，通常更便宜或更高效。"
+		""
+		"由于不同配方所需的&a编程电路&r不同，想要完全自动化可能需要多做几台。在机器GUI的左侧有一个电路设置选项卡，可以选择所需的电路号码，而不实际插入&a编程电路&f。"
+		""
+		"如果不开始制作物品，通常有可能需要更高级别的组装机，请留意电压。"
+	]
+	quest.5C596A4E47505283.quest_subtitle: "你很可能要多做几个"
+	quest.5C6ECE7FACCCCCE6.quest_desc: [
+		"尽可能使用冶炼炉而非电力高炉配方。"
+		"正如钨钢是IV时代的主要材料，&a镀铑钯&f是LuV时代的主要材料。"
+	]
+	quest.5C6ECE7FACCCCCE6.quest_subtitle: "LuV 材料！"
+	quest.5CD32FC3EB92ABB7.quest_desc: ["在ULV流体固化器中处理以产生&a[[𫟼锭]]&f"]
+	quest.5CE7C7889D96AB58.quest_subtitle: "私货#2"
+	quest.5D77E289F5110162.quest_desc: [
+		"做出来这个我就可以认为你做出来相应的乙烯了，是吗？"
+		""
+		"尝试在产线中不要使用物品/流体管道，善用弹出功能。"
+	]
+	quest.5D89A7B68436D6CD.quest_desc: [
+		"没想到吧，我们其实是Create 6.0哒！"
+		""
+		"当然有AE2之后，机械动力的物流还是外星陨石科技被降维打击了~"
+	]
+	quest.5D89A7B68436D6CD.quest_subtitle: "远程传输应力的好帮手"
+	quest.5D8B3303B48A944F.quest_desc: ["妈妈再也不用担心我用一堆齿轮加速了！"]
+	quest.5D8E11ECB108CF08.quest_desc: ["按需使用即可."]
+	quest.5D8EA9A0322BA708.quest_desc: ["你现在应该知道这些是怎么工作的了"]
+	quest.5D8EA9A0322BA708.quest_subtitle: "可可豆!"
+	quest.5DD8B43BB62D4878.quest_desc: ["可以将物品加工成杆、螺钉等"]
+	quest.5DD8B43BB62D4878.quest_subtitle: "它可以将物品加工成不同形状"
+	quest.5EACA8D832BC2E1E.quest_desc: [
+		"在§a电解槽§f中，§a钠粉§f和§a钾粉§f的简单1:1混合，两者都来自不同的资源"
+		"§a盐粉§f和§a岩盐§f粉末是更容易得到的，它们都来自矿石，且是2:1的比例.你还会得到一些氯气，它在以后制作§a四氯化钛§f时可派上用场"
+	]
+	quest.5EC5F382996F1A1D.quest_desc: ["每个配方存储器都有很多的槽位，每个槽位都可以写一个样板。"]
+	quest.5EC8FAD6D8A67712.quest_desc: ["MEK最吃史的机器之一。不会用AE的话这东西六个面都要用....."]
+	quest.5FE925B514DB2B48.quest_desc: [
+		"虽然需要被带动转起来，但是不消耗应力。"
+		"一个大显示屏实在太浪漫了，不是吗？"
+		"{image:sft:textures/display_board.png width:160 height:90 align:center}"
+	]
+	quest.6002FB018BF5F5BC.quest_desc: [
+		"使用大量能量将流体组合在一起，&c真的很慢！&r或许你可以考虑使用加速覆盖板"
+		""
+		"启动过程需要消耗一次所有的缓存，随后保持供能即可，实际上只需要1个无线仓和15个非无线仓即可保证正常工作"
+		""
+		"可以将其中31个&a聚变机器外壳&f替换为&a聚变玻璃&f，也就是你只需要做48个外壳，这是最节省的方法"
+		""
+		"&7小技巧：普通的输出仓是可以&6标记过滤产物&r的，这意味着你可以给15个输出仓标水，这样产物就只会从剩下的那个仓出来了，可以省去很多不必要的连线&r"
+	]
+	quest.6002FB018BF5F5BC.quest_subtitle: "使用大量能量组合流体！"
+	quest.601570809627DA2F.quest_desc: ["正如钛是EV时代的主要材料，钨钢是IV时代的主要材料"]
+	quest.601570809627DA2F.quest_subtitle: "IV 材料!"
+	quest.606541BBCDC5B9A8.title: "你做线缆的基础物品"
+	quest.606CFA003D2047F9.quest_desc: ["值得一提的是粉碎轮可以横着放，让传送带从下方的中间缝隙穿过，前面提到的多机器整合自动化又可以多一个机器了。"]
+	quest.606CFA003D2047F9.quest_subtitle: "哦，一对大家伙"
+	quest.60ABC06E00AD154B.quest_desc: ["无论是什么配方，伟大的AE都能做到！"]
+	quest.60ABC06E00AD154B.quest_subtitle: "自动化的基础"
+	quest.614EA24EA05E7EAD.quest_desc: [
+		"这个流体管道已经被MEK的薄纱了。"
+		""
+		"但是，流体管道的侧漏特性可以做&b粒子刷石机&r，这是很好的东西。B站有视频，且通常赠送蓝图。不过如果你嫌麻烦可以直接用&n动力钻头&r。"
+	]
+	quest.61A11EE51B2DBF65.quest_desc: ["你需要2个才能处理EV配方"]
+	quest.61A11EE51B2DBF65.quest_subtitle: "升级！"
+	quest.61B4BE3C8EECE92D.quest_subtitle: "私货#1"
+	quest.61E4375B7EB2EBA2.quest_subtitle: "哦，但愿比鼓风机强.."
+	quest.61EFBBA3DD450167.quest_desc: ["查JEI好了"]
+	quest.61EFBBA3DD450167.quest_subtitle: "更先进!"
+	quest.62175374C1525DB6.quest_desc: ["好用，爱用"]
+	quest.62175374C1525DB6.quest_subtitle: "我的私货"
+	quest.62940BAB8361915A.quest_subtitle: "存储物流的数据驱动"
+	quest.62F383E2B6D37991.quest_desc: [
+		"需要设置频道一致，任意距离跨纬度访问，且不消耗电量。"
+		"储量比AE大的多，不过不能存流体/化学品。用存储总线贴到仪表盘即可访问内容。"
+		"性能不稳定，有吞物品的风险。"
+	]
+	quest.633D2C1004759901.quest_desc: [
+		"&2合成并不消耗鱼大！&r"
+		"把它放在矿石的下面即可产出矿石，用漏斗可以自动化。"
+		"当然，推荐的方案是用子网进行存储。这可比UU物质快多啦！(^_^)"
+		""
+		"矿物太多了？试试QIO驱动器！"
+	]
+	quest.63447B8FC5A949C3.quest_desc: ["虽然你有水槽，但是你不可能避开重水！"]
+	quest.63447B8FC5A949C3.quest_subtitle: "为什么我要这个？"
+	quest.63493A70229956F4.quest_subtitle: "ZPM 电路！"
+	quest.63F6D220D3FF0197.quest_desc: ["极简村民交易！"]
+	quest.63F6D220D3FF0197.quest_subtitle: "想要刷附魔？"
+	quest.64160A1434636B1A.quest_desc: [
+		"你可以在JEI预览多方块结构，你需要二十多万的应力来做出鱼大！"
+		""
+		"来吧，这其实就是一个有&e八个输入&r的超级冶金灌注机，依然是子网自动化！不过子网频道要的有点多，你可能需要在子网里塞一个ME控制器。"
+	]
+	quest.64160A1434636B1A.quest_subtitle: "还差一步"
+	quest.64244E15DE969E81.quest_desc: ["用于在 LuV &a聚变反应堆&f中与砷蒸气一起处理以生产液态𫟼"]
+	quest.64244E15DE969E81.quest_subtitle: "&a聚变反应堆&f！"
+	quest.64641E26FB2F5FBE.quest_subtitle: "我们Create也有自己的钢制机壳"
+	quest.65759EA951E7B616.quest_desc: [
+		"用 IV 扫描仪分别扫描&aLuV 扫描仪&r和&aZPM 输入总线&r，前者解锁研究站，后者解锁物品支架。"
+		"物品支架的朝向要和主机相反。把研究样品和空数据球放进支架，再从 HPCA 接入算力。别把研究站接到数据库上！"
+	]
+	quest.65759EA951E7B616.quest_subtitle: "扫描仪的接班人"
+	quest.65759EA951E7B616.title: "研究站与物品支架"
+	quest.663CDFABB0205FC3.quest_desc: ["我知道你想要什么，这是GT玩家的正常需求。"]
+	quest.663CDFABB0205FC3.quest_subtitle: "我的私货"
+	quest.668FA427CE4EBA24.quest_subtitle: "更多量子化"
+	quest.66AB3D68E7973269.quest_desc: ["本包的GT经过很大的难度降低，放心食用！"]
+	quest.66AB3D68E7973269.title: "我们的格雷真的很简单!"
+	quest.66B59DA7705E5F65.quest_desc: [
+		"多做一台&a晶体处理器超级计算机&r，和空数据球一起放进研究站的物品支架，提供 &b16 CWU/t&r 算力。"
+		"把研究好的数据球放进装配线的数据访问仓，或者交给数据库。现在就能生产 UV 电路了！"
+	]
+	quest.66B59DA7705E5F65.quest_subtitle: "UV 电路！"
+	quest.6732931C51858B3F.quest_desc: ["宝石融合板岩是用来提升装备属性的重要道具！"]
+	quest.6732931C51858B3F.title: "宝石融合板岩"
+	quest.675A0B2EDFBC83F5.quest_desc: ["充电后可以很方便的配置各面配置，功能更多"]
+	quest.675AA1BAD906BC76.quest_subtitle: "更快速度"
+	quest.684FA75E5D8A941D.quest_desc: ["第三个MV电路，可用于替代原始MV电路"]
+	quest.684FA75E5D8A941D.quest_subtitle: "这是第三个MV电路！"
+	quest.68C2D4BD467D9CF1.quest_desc: ["你可以在终端内切换到需要的页面。"]
+	quest.68C2D4BD467D9CF1.quest_subtitle: "功能更齐全了！"
+	quest.6926C1B76EB80370.quest_desc: [
+		"很安全，不会炸，需要一定能量启动反应堆。但是最好一直持续提供&5氘氚燃料&r，否则下次还要重新耗能启动。"
+		""
+		"产生大量热量，若采用水冷方案，通入&e锅炉&r烧开水后进&e涡轮&r产生巨量电量。本身也会发一些电。不是主线必做任务，只是可以用来发电。"
+	]
+	quest.6926C1B76EB80370.quest_subtitle: "原料太便宜了! 太安全了!"
+	quest.6926C1B76EB80370.title: "聚变反应堆"
+	quest.692BB8BCF3F77324.quest_desc: [
+		"先用研究站研究一根&a光缆&r，需要 &b32 CWU/t&r。研究站只有一个算力输入口，要汇集多台 HPCA 的算力，就用网络交换机。"
+		"每台接入的 HPCA 都要安装&a桥接组件&r。把各台阵列的算力送到交换机的靶仓，再从交换机的源仓接到研究站。"
+		"&7准备冲击 96 CWU/t 时，别忘了给桥接组件留位置，也要留够散热。&r"
+	]
+	quest.692BB8BCF3F77324.quest_subtitle: "一台电脑算不过来？"
+	quest.692BB8BCF3F77324.title: "网络交换机与桥接组件"
+	quest.696769695F28B169.quest_desc: ["更大的图书馆"]
+	quest.696769695F28B169.quest_subtitle: "如果你觉得不够..."
+	quest.69A31EB95C0628FE.quest_desc: ["查JEI好了"]
+	quest.69A31EB95C0628FE.quest_subtitle: "更先进!"
+	quest.69CD7D9F1D6C7787.quest_desc: ["空的燃烧室对烈焰人或烈焰人刷怪笼右键。"]
+	quest.69DE34EB94F7380D.quest_desc: [
+		"远距离传输多频道怎么办？试试P2P吧！"
+		"P2P在这里是一种用于传输频道的网络，每一个P2P都可传输32频道。它与原本的网络是独立的，因此要用石英纤维供电。使用内存卡进行绑定。"
+	]
+	quest.69DE34EB94F7380D.quest_subtitle: "不想用太多致密线缆?"
+	quest.69DE34EB94F7380D.title: "P2P网络"
+	quest.6A0C37CCF3E57623.quest_subtitle: "EV 超导体"
+	quest.6A155BC6C97D8FEE.quest_desc: [
+		"&a聚变反应堆&f多方块所需"
+		""
+		"&6这些不是普通的多方块线圈&r"
+	]
+	quest.6A155BC6C97D8FEE.quest_subtitle: "不是普通的线圈！"
+	quest.6A4949F7F0A374C2.quest_desc: ["一般用于反应堆发热给锅炉加热"]
+	quest.6A4949F7F0A374C2.quest_subtitle: "传输热量"
+	quest.6AD30C9355D9F9CD.quest_desc: ["好东西，可以非常方便的无损远程输电。甚至可以跨纬度。"]
+	quest.6B0545CABBC5E309.quest_desc: ["网络工具能让你暂时无视伪装版来观察走线"]
+	quest.6B0545CABBC5E309.quest_subtitle: "伪装太多看不清？"
+	quest.6B8501DCDA958095.quest_desc: ["在MV切割机中加工以生产&aRAM芯片&f"]
+	quest.6B8501DCDA958095.quest_subtitle: "它只有一个工作……"
+	quest.6B88DD4373E00840.quest_desc: ["来试试这个具有并行的多方块机器！"]
+	quest.6B88DD4373E00840.quest_subtitle: "单方块效率太低？"
+	quest.6BE7D9A6A28D6ABF.quest_subtitle: "超大磁盘！"
+	quest.6BEB9417F2CC55D2.quest_subtitle: "我的私货"
+	quest.6C4FE9B01AAC1A27.quest_desc: [
+		"把容器看成一个箱子，需要时取出，做好了存入。"
+		""
+		"可以添加&e过滤&r，配合抽屉效果很好。"
+	]
+	quest.6C79F6DC5035175F.quest_desc: ["对每个面可配置输入，对MEK自动化有奇效。"]
+	quest.6C7BA63AD890AA45.quest_desc: ["实体渲染非常卡，不建议多用。"]
+	quest.6C7BA63AD890AA45.quest_subtitle: "传输物品"
+	quest.6C97AB9A7EA7491E.quest_desc: ["&e奥术宝藏书架&r允许你在附魔台中获取宝藏附魔，比如&a经验修补&r"]
+	quest.6C97AB9A7EA7491E.quest_subtitle: "经验修补？？"
+	quest.6D674153E0E1A904.quest_desc: [
+		"能够高效制造许多金属材料，如板材、齿轮、转子等。"
+		""
+		"需要挤压模具，不过不会被消耗。建议每种材料类型都有一个。"
+	]
+	quest.6D674153E0E1A904.quest_subtitle: "高效！"
+	quest.6DAF4608C67E2931.title: "早期发电机"
+	quest.6DE7CE55043D9B8A.quest_desc: ["往里面插入磁盘来存储物品吧!"]
+	quest.6DE7CE55043D9B8A.quest_subtitle: "网络存储中心"
+	quest.6E044149FFF94EAC.quest_desc: ["不允许不做，不使用扳手是坏文明！"]
+	quest.6E044149FFF94EAC.title: "必须逼着你先做这个"
+	quest.6E1DF88E3AF6DDB4.quest_desc: [
+		"在这个阶段，你可以制作各个&a大型多方块&r机器，它们制作效率远高于单方块机器。而且我把所有的大机器都改成&d低损超频&r的了！（冶炼炉除外）"
+		""
+		"尤其要制作&a合金冶炼炉&r，这是许多合金的优化配方，推荐做四联机器。"
+	]
+	quest.6E1DF88E3AF6DDB4.quest_subtitle: "&a享受多方块产线的快感吧！"
+	quest.6E1DF88E3AF6DDB4.title: "大机器时代！"
+	quest.6EEB49DF869F91FA.quest_desc: ["渡鸦附魔台允许你随意调节位阶，阿卡那和量子化，做出它，就再也不用煞费苦心的拼凑书架来灌注了！(是连书架都不需要的哦）"]
+	quest.6F0EA4C5A483F458.quest_desc: ["需要获取钒&a钢粉&f、&a不锈钢粉&f和其他材料"]
+	quest.6F0EA4C5A483F458.quest_subtitle: "MV配方!"
+	quest.6FFCA64BA8AF0AA7.quest_desc: ["概念神！非常适合用来处理&b无暇的赛特斯母岩&r。"]
+	quest.6FFCA64BA8AF0AA7.quest_subtitle: "龙球都能搬"
+	quest.709584BF5E724060.quest_desc: ["对得起它的成本，相信我。"]
+	quest.709584BF5E724060.quest_subtitle: "超级神器！！"
+	quest.70964E1003B8F28B.quest_desc: ["可以用来做自动合成。由于自带自动弹出，旁边放样板供应器即可自动化。"]
+	quest.70964E1003B8F28B.quest_subtitle: "真正自动化的开始"
+	quest.71964A28A92DAAE1.quest_desc: ["只传输AE电力, 却不会传输频道, 也不会链接网络,  一般应用于跨网络供电."]
+	quest.71A5E9C3FECBAFE9.quest_desc: [
+		"&c给&r&e线&r&b缆&r&6染&r&a色&r是一个很好的习惯！"
+		"一方面可以非常容易的辨析不同的网络层次，另一方面不同颜色线缆不会链接，可以避免串线."
+	]
+	quest.71A5E9C3FECBAFE9.title: "染色线缆"
+	quest.71AA8A822A5A2015.quest_desc: ["一种新的&a电路基板&f类型，用于许多电路类型"]
+	quest.71F37B6BE36C6EEE.quest_desc: [
+		"前期较好的应力来源. 在有了刷线机之后尤其便宜"
+		"可以直接用风帆贴在轴承上，不必像思索那样放许多活板门"
+		"甚至直接用羊毛方块也是可以的"
+	]
+	quest.72696BBF94ED9B7B.quest_subtitle: "其实用的很少"
+	quest.726FAF5E142C6D70.quest_desc: [
+		"&a工业熔炉&f是一个非常快速的冶炼炉。"
+		""
+		"速度取决于使用的&a能源仓&f的级别，并行取决于使用的线圈的级别。"
+		""
+		"在GUI中点击看起来像&a机械臂&f的按钮来更改机器模式，可以在&a电炉&f和&a合金炉&f之间进行切换。"
+	]
+	quest.726FAF5E142C6D70.quest_subtitle: "可升级!"
+	quest.727B0117BAB07368.quest_desc: ["离心雄黄是最简单的办法"]
+	quest.72EEEF8EC9D3693C.quest_desc: [
+		"将机器放入超净间多方块结构内以执行超净间配方，最小尺寸为5x5x5，最大尺寸为15x15x15"
+		""
+		"你需要用&a机器外壳&f为洁净室内的机器提供能源，将&a机器外壳&f从外部供电，如果它不工作，转动红色面朝向洁净室内部。不过我更推荐使用通量网络，机器外壳还可以用来连接AE线缆传输频道"
+		""
+		"请注意，至少是&aMV能源仓&f才会开始清洁过程，超净间的状态必须为达到清洁后配方才能起作用"
+	]
+	quest.72EEEF8EC9D3693C.quest_subtitle: "撤硕"
+	quest.7312E0870AD386FD.quest_desc: ["一般的粉来说似乎不如粉碎轮，这里是做生物燃料的。"]
+	quest.737435DCD6B2FF48.quest_desc: ["一般是进阶段优先做的机器。不过现在你可以用机械动力！"]
+	quest.737435DCD6B2FF48.quest_subtitle: "更方便地卷板！"
+	quest.73F5968C1DF7DE4A.quest_desc: [
+		"进行自动化任务时，AE需要一块&eCPU&r进行操作。"
+		"整个CPU要占用一个频道。一个CPU内可以放多个合成存储器，存储量相加。"
+		"手持合成存储器shift+右键可以取出其内的存储组件。"
+	]
+	quest.73F5968C1DF7DE4A.quest_subtitle: "计算与合成"
+	quest.73F5968C1DF7DE4A.title: "CPU"
+	quest.73F5B7DC3208953F.quest_desc: [
+		"推荐去地狱连锁一堆下界/诡异疣块，能用很久。"
+		""
+		"或者用瓜聚变(但是这包没有热力/沉浸所以不方便量产西瓜)"
+	]
+	quest.74349585224EEAA9.quest_desc: ["来不及多说了，先保住性命要紧！"]
+	quest.74349585224EEAA9.title: "欢迎"
+	quest.74442DAB3A512999.quest_desc: ["用于EV多方块发电机产生EV能源"]
+	quest.74442DAB3A512999.quest_subtitle: "多方块能源!"
+	quest.74C6711D7DC32C4B.quest_subtitle: "细微调整量子化"
+	quest.74CE18C6EA039C62.quest_desc: ["让你即便在LV阶段也能方便地做出转子。"]
+	quest.74CE18C6EA039C62.quest_subtitle: "我讨厌转子！"
+	quest.74FF5231869BEF95.quest_desc: ["主要用于制作进阶切割机II"]
+	quest.74FF5231869BEF95.quest_subtitle: "粉#3"
+	quest.75A9953F8DACC37F.quest_desc: ["还没有无线动力仓？用这个来把外部电力输入到无线电网！"]
+	quest.75AE9772558C029F.quest_desc: [
+		"电压阶段：&d格雷科技&f通过不同电压阶段引入了一个进阶系统，从&a低压&f(LV)，向&a中压&f(MV)、&a高压&f(HV)，以及更高级别的阶段移动。每个后续阶段代表着更高的功率级别，并允许使用更先进的机器和更快的处理速度。"
+		""
+		"电压和EU：LV阶段为32EU/t，MV为128EU/t，每个阶段通常是前一个阶段最大EU的四倍，同时加倍处理速度(所以总耗电加倍，&a有损超频&r)。"
+		""
+		"机器兼容性：机器必须在自己的电压阶段内运行，如果接收到超过其额定电压阶段的电力会&d爆炸&r！你可以用&d变压器&f进行电压转换。"
+	]
+	quest.75AE9772558C029F.title: "EU基础知识"
+	quest.75D15295C7901382.quest_desc: ["就像第二个电路板用于MV配方一样，这些电路板将用于HV配方"]
+	quest.75D15295C7901382.quest_subtitle: "HV电路板!"
+	quest.762A98CC1FA3B54D.quest_desc: ["相比于安山部件，黄铜部件传输速率更快。更重要的是它们可以添加过滤！"]
+	quest.762A98CC1FA3B54D.title: "升级你的部件！"
+	quest.7645DC24DA4A75FE.quest_desc: [
+		"这是一些礼物，当然，我的头并没有什么用。请把游戏更注重于科技本身！"
+		""
+		"&2请勿大量手搓！这与本整合包设计初衷是违背的！我们鼓励尽早自动化。&r"
+	]
+	quest.7645DC24DA4A75FE.quest_subtitle: "没错, 这是一个水槽入门包"
+	quest.7645DC24DA4A75FE.title: "从这里开始"
+	quest.768310A1AAA00AF0.quest_desc: [
+		"用 IV 扫描仪扫描&a电脑屏幕覆盖板&r，解锁高性能计算阵列（HPCA）。它负责提供算力，单位是 &bCWU/t&r。"
+		"先试试 &e2 个普通计算组件、4 个散热组件和 3 个空组件&r，不用冷却液就有 &b8 CWU/t&r，足够研究 ZPM 能源仓。"
+		"升级供电后换成 4 个普通计算组件、4 个主动冷却组件和 1 个空组件，通入冷却液就有 &b16 CWU/t&r。记得看 GUI 里的产热和散热！"
+	]
+	quest.768310A1AAA00AF0.quest_subtitle: "你的第一台超级计算机"
+	quest.768310A1AAA00AF0.title: "高性能计算阵列（HPCA）"
+	quest.773086E12339BB12.quest_desc: ["什么？你说可以用AE的硅逃课？"]
+	quest.773BFADB67967C30.quest_subtitle: "快速地在家内穿梭"
+	quest.776649DE808ECCF8.quest_desc: [
+		"赛特斯石英扳手与机械动力扳手通用，任意均可。"
+		"工程师护目镜是比较重要的物品，建议做一个放在饰品栏。"
+	]
+	quest.776649DE808ECCF8.title: "工程师的法宝"
+	quest.7772CAAB688611EC.quest_desc: ["当然，你可以用合金冶炼炉"]
+	quest.7795D128C1D8B507.quest_desc: [
+		"在科技发展之余，你也可以通过&e神化&r来获得远超原版的强大装备和武器，首先简单介绍一下神化对原版的一些修改："
+		"1.附魔等级上限提升至&2100&r级"
+		"2.铁砧取消等级上限，并且铁砧消耗的经验改为经验值而非经验等级"
+		"（&6这意味着你可以不必考虑超过附魔等级时的经验损失！&r）"
+		"{@pagebreak}"
+		"神化mod在1.21.1中主要有三部分，分别是"
+		"   &4宝石&r，&5附魔&r，&3刷怪笼&r"
+		"接下来我们分别介绍"
+	]
+	quest.7795D128C1D8B507.quest_subtitle: "欢迎来到神化"
+	quest.7795D128C1D8B507.title: "神化"
+	quest.782DEDFB3C1ADFE4.quest_desc: [
+		"装配线和蒸馏塔一样可以扩建。物品输入用 &aULV 输入总线&r，配方有 8 个物品输入槽，就准备 8 条输入总线。"
+		""
+		"但材料齐了还不够！先看 JEI 里的研究要求，用扫描仪把对应的研究写进闪存，再把闪存放进装配线的&a数据访问仓&r。研究数据可以反复使用，取走后对应配方就不能开工了。"
+		""
+		"第一单不妨做一台 &dLuV 电动马达&r。等闪存塞不下了，再去 LuV 章节看看数据库。"
+	]
+	quest.782DEDFB3C1ADFE4.quest_subtitle: "不是多方块装配机！"
+	quest.7861170875FCA60D.quest_desc: [
+		"你已经靠自己的力量进入了IV电压，你即将迎来生产力的飞跃！"
+		""
+		"作为奖励，你将不再被AE的频道传输所困！大面积铺设ME网络吧！"
+	]
+	quest.78652EEA6FF2DA08.quest_desc: [
+		"在JEI找一个合适的配方制作&a硝酸&f"
+		""
+		"铂系处理速度很慢产能很低，考虑使用被动产线"
+	]
+	quest.78652EEA6FF2DA08.quest_subtitle: "欢迎来到铂系处理第一部分!"
+	quest.78AC39BDAB536710.quest_desc: ["在MV切割机中进行处理，可生产ILC芯片"]
+	quest.78AC39BDAB536710.quest_subtitle: "只有一项职责.."
+	quest.78E713C51EA63A25.quest_desc: ["节省你的fps和tps！"]
+	quest.78E713C51EA63A25.quest_subtitle: "这对吗"
+	quest.795BA831ABE4FA40.quest_desc: ["主要用于 MEGA 元件系列的合成."]
+	quest.79991FE40D977922.quest_desc: ["建议使用机械动力或mek自动化。"]
+	quest.79FE438E09E7B745.quest_desc: ["更快地制作电路板"]
+	quest.7A45946F3A9387C3.quest_desc: [
+		"打包机：把所有材料变成一个包裹，通过网络输送给某个区域"
+		"解包机：把包裹拆开，放在旁边的箱子或者机器里面，同ME接口/供应器"
+	]
+	quest.7A45946F3A9387C3.title: "封包与解包"
+	quest.7A4C45B26DDB0D03.quest_desc: [
+		"丢入水中的方法自动化比较麻烦，但是效率更高。"
+		"你也可以使用更简单但是效率低的机械动力搅拌机。"
+	]
+	quest.7A4C45B26DDB0D03.title: "福鲁伊克斯自动化"
+	quest.7A52B332293D40BC.quest_desc: ["砍树很方便，用它做云杉树场效率很高。"]
+	quest.7A52B332293D40BC.quest_subtitle: "有点疼！"
+	quest.7A842EFB035852B2.quest_desc: [
+		"可以放入&a样板&r，占用一个频道。原理是在发出任务时，&a样板供应器&r会收到网络发来的原料，并把它们弹出到周围的容器中，可以用&a扳手&r来制定弹出的方向。"
+		"请善用思索和指南。"
+	]
+	quest.7A842EFB035852B2.quest_subtitle: "填充样板"
+	quest.7AD0498B6430400A.quest_desc: [
+		"当有些被动产线源源不断产生物品/流体时，或者有大量的物品需要存储，这时如果直接通入主网，极容易造成&c磁盘空间浪费和性能卡顿&r。"
+		"----------------------------"
+		"另一方面，合理利用子网络可以很好的&b节省频道&r。主网络&e不能使用子网络的样板供应器，但输入/输出/存储总线通过手段可以正常使用&r。"
+	]
+	quest.7AD75FBC7F31057A.quest_desc: ["用于制作EV相关的能源物品"]
+	quest.7AD75FBC7F31057A.quest_subtitle: "EV组装机!"
+	quest.7AF8F163CBE6016F.quest_subtitle: "更多样板"
+	quest.7B5E7327F28D0936.quest_desc: ["宇宙万法的那个源头，它是什么？是锇锇。"]
+	quest.7B5E7327F28D0936.title: "MEK!"
+	quest.7C3150CBE34BBEE1.quest_desc: [
+		"在HV &a化学反应釜&f中混合以产生乙烯"
+		"但是你现在还是 MV 阶段，所以这条路线还走不通！"
+	]
+	quest.7C3150CBE34BBEE1.quest_subtitle: "高压选择!"
+	quest.7C3150CBE34BBEE1.title: "甘油 &a二氧化碳&f"
+	quest.7C3FE944393D497F.quest_desc: [
+		"需要注意，&c超净间不允许出现消声仓！&r这意味着你不能把大酿造厂放入超净间！"
+		""
+		"考虑到已经离毕业不远了，你和或许可以在无菌超净间里都用小机器——毕竟GTM并没有无菌维护仓"
+	]
+	quest.7C838B9C47B7CF5F.quest_desc: ["神化让刷怪笼能被&d精准采集&r的附魔带走，此外你也可以尝试整合包中&b科技mod的妙妙小工具&r，你甚至可以通过搬箱mod直接把刷怪笼抱走"]
+	quest.7C838B9C47B7CF5F.quest_subtitle: "终于能搬走刷怪笼了！"
+	quest.7C838B9C47B7CF5F.title: "刷怪笼"
+	quest.7C99F2B24C929C25.quest_desc: ["建议用背包磁铁升级+液泵升级吸取掉落物和经验."]
+	quest.7CAE1B3A5E7C0EB1.title: "深邃的海洋"
+	quest.7DD0A4FA9E2180C2.quest_desc: [
+		"&a位阶&r（0~50）：决定附魔台能够附魔的最大附魔等级，最大附魔等级=位阶×2。"
+		"&4量子化&r（0%~100%）：波动你的最终附魔等级，量子化越高，你的浮动程度越高"
+		"&5阿卡那&r（0%~100%）：决定罕见魔咒的出现概率"
+		"&e校准&r（0%~100%）：降低量子化带来的负面效果，当校准为100%时，量子话只会带来正面收益，即只会波动到更高等级的附魔"
+	]
+	quest.7DD0A4FA9E2180C2.quest_subtitle: "位阶，量子，阿卡那"
+	quest.7E20E4B3688C333A.quest_desc: ["帮你方便地批量处理样板，例如替换和倍增。"]
+	quest.7E249261C1500513.quest_desc: ["自动化方案与冶金灌注机是一样的"]
+	quest.7E75AD825F48F3DB.quest_subtitle: "我的私货"
+	quest.7E87EBDEC87F8DE4.quest_desc: [
+		"在 JEI 里看装配线配方时，先查研究栏里的闪存要怎么写。把&e空闪存&r和&a研究样品&r一起放进扫描仪，样品会被消耗。"
+		"例如扫描一台 IV 电动马达，就能得到制作 LuV 电动马达的研究数据。这次 EV 扫描仪就够了，直接做 IV 的还能研究下一代零件。"
+	]
+	quest.7E87EBDEC87F8DE4.quest_subtitle: "先拆一台，再造一批"
+	quest.7EB1F193B7209E93.quest_desc: ["魔咒图书馆可以看做存储附魔的大箱子，它可以为每种附魔最多存储&e16&r级！按照mc的附魔计算，这相当于&a32768&r个1级附魔的容量"]
+	quest.7EB1F193B7209E93.quest_subtitle: "ae拯救计划"
+	quest.7EF50FE86CEF16A6.quest_desc: ["超强，无损超频！"]
+	quest.7EF50FE86CEF16A6.quest_subtitle: "必做！"
+	quest.7F52419274BB28BC.quest_desc: [
+		"大约250万天，几乎是7000年。"
+		""
+		"&c恭喜你通关了Starter For Technology！&r"
+		"&c现在你绝对是一名非常优秀的科技模组玩家了！&r"
+	]
+	quest.7F52419274BB28BC.quest_subtitle: "填满就能通关Minecraft"
+	quest.7F80D9BEA0CC364B.quest_desc: [
+		"不用凿子的人只能度过相对失败的人生。"
+		""
+		"为了缩短启动时间，Rechiseled 的楼梯和台阶默认关闭，整方块仍可正常使用。"
+		"想同时启用楼梯和台阶？在 &econfig/sftcore-startup.toml&r 中将 &aenableRechiseledStairsAndSlabs&r 设为 &atrue&r，然后重启游戏。"
+		"联机时，客户端和服务端的设置要一致，修改后都要重启。"
+	]
+	quest.7FB43BE47194852D.quest_desc: ["自动化思路请参考思索"]
+	quest.7FB43BE47194852D.quest_subtitle: "非常重要的自动化思路"
+	quest.7FCC3BF0D0611CE6.quest_desc: ["轮椅发电机。需要注意你可能需要用到&a气体输入/输出仓&r。"]
+	quest.7FCC3BF0D0611CE6.quest_subtitle: "我的私货"
+	reward_table.0406FCA5C5F2409D.title: "ZPM奖励"
+	reward_table.0903B86C30745753.title: "建筑材料"
+	reward_table.1D39D8236A2DC077.title: "附魔奖励"
+	reward_table.244D6E251E1CA919.title: "MV奖励"
+	reward_table.28274FF1DC31A637.title: "EV奖励"
+	reward_table.2F0F57EBB7906E35.title: "UV奖励"
+	reward_table.3A3D0B8E38D182F6.title: "HV奖励"
+	reward_table.4DDF4F08ABCBF9DA.title: "LuV奖励"
+	reward_table.606627D0EE47B39D.title: "IV奖励"
+	reward_table.78AC3D9A61654A2D.title: "附魔台奖励"
+	reward_table.7BD286AE6CAAD3AC.title: "LV奖励"
+	task.0D18E3B8BF4A0FF6.title: "已获得"
+	task.13804EF2F7108489.title: "思考: 辊压机的AE管理?"
+	task.172D1D5CA735A465.title: "冶金灌注机自动化"
+	task.17BF13405B0CA6DA.title: "Any #ae2:smart_cable"
+	task.1A3003EAF3FBAF94.title: "我知道你不想挖"
+	task.1B4BF741DD3AF25A.title: "Any #c:plates/gold"
+	task.1BC296268A01A4A3.title: "Any #functionalstorage:drawer"
+	task.21384C3978A8D0CF.title: "格雷的一小步"
+	task.215FA38B0514977C.title: "手动工具"
+	task.28DBB89B303F60DA.title: "Any #ae2:quartz_wrench"
+	task.2F56715CDC3E8026.title: "宝石融合板岩"
+	task.339B9D64E4CDB89D.title: "福鲁伊克斯自动化"
+	task.3AB94D00BDB74EAC.title: "开始自动化!"
+	task.423327DDCD81CAE5.title: "氘氚燃料产线"
+	task.45B626DA931542E1.title: "附魔体系介绍"
+	task.48F04D5014ADEFDB.title: "机壳自动化"
+	task.4B880F13B452A1F0.title: "领取建材"
+	task.4F6D9BA3AAEACE3D.title: "Any #minecraft:logs"
+	task.50C1BF4190007D99.title: "蒸馏"
+	task.50EB07B459E697CA.title: "Any #c:plates/iron"
+	task.5379291F6387A25E.title: "多方块结构"
+	task.5386A2F7CDA733DE.title: "欢迎"
+	task.565C5EA238C7C621.title: "为什么要子网络"
+	task.5DDE1B0D042E77BA.title: "刷怪笼"
+	task.661071BD33F47625.title: "做得好！"
+	task.6A13B1EF38C2CCBC.title: "赛特斯被动产线"
+	task.6D695B9BDF02192A.title: "Any #c:plates/copper"
+	task.6ECE64852C326B19.title: "欢迎来到神化！"
+	task.71039A06E31564F7.title: "精湛视界下界书架"
+	task.7848B72EA8D92ED6.title: "电压"
+	task.786610B9283102B0.title: "裂变燃料产线"
+	task.78C724D2162A5946.title: "Any #c:ingots/bronze"
+	task.7AAA184C026923C1.title: "Any #c:ingots/steel"
+	task.7D0C5A210F18A4DC.title: "送吃的"
+	task.7F32EB668F6F4FF2.title: "用尽核废料处理"
+}

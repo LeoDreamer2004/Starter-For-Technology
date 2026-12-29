@@ -1,0 +1,22 @@
+{
+	id: "2F0F57EBB7906E35"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{ id: "4CC3A35E3F812B33", item: { count: 1, id: "gtceu:uv_electric_motor" } }
+		{ id: "2ECF53FA493CC9CC", item: { count: 1, id: "gtceu:uv_electric_pump" } }
+		{ id: "09295D7D43D3C4D3", item: { count: 1, id: "gtceu:uv_electric_piston" } }
+		{ id: "6BF87522136E2DD4", item: { count: 1, id: "gtceu:uv_conveyor_module" } }
+		{ id: "125D4A12BB89B56E", item: { count: 1, id: "gtceu:uv_robot_arm" } }
+		{ id: "6F334AD87B6A4C9B", item: { count: 1, id: "gtceu:crystal_processor_mainframe" } }
+		{ id: "06E40E6389E88F0D", item: { count: 1, id: "gtceu:uv_machine_hull" } }
+		{
+			count: 8
+			id: "4A89BB321A3C33B1"
+			item: {
+				count: 1
+				id: "gtceu:yttrium_barium_cuprate_quadruple_cable"
+			}
+		}
+	]
+}

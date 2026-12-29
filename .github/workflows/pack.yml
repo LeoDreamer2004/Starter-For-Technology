@@ -1,0 +1,49 @@
+name: Modpack
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+    tags: ['v[0-9]*']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: python3 tools/pack.py check
+
+  release:
+    if: github.event_name == 'push' && github.ref_type == 'tag'
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: '1.26.x'
+          cache: false
+      - name: Install packwiz
+        run: go install github.com/packwiz/packwiz@v0.0.0-20261014010756-170b22d78595
+      - name: Build and inspect the import ZIP
+        run: python3 tools/pack.py build "${GITHUB_REF_NAME#v}"
+      - name: Publish the tagged build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          flags=()
+          if [[ "$GITHUB_REF_NAME" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "$GITHUB_REF_NAME" "dist/Starter-For-Technology-${GITHUB_REF_NAME#v}.zip" \
+            --verify-tag --title "Starter For Technology $GITHUB_REF_NAME" \
+            --generate-notes "${flags[@]}"

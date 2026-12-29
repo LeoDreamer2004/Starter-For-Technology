@@ -1,0 +1,12 @@
+name = "Structure Layout Optimizer"
+filename = "structure_layout_optimizer-neoforge-1.0.14.jar"
+side = "server"
+
+[download]
+hash-format = "sha1"
+hash = "b674b1e8828851e54a364eee542161448e4aa494"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10437656
+project-id = 1087831

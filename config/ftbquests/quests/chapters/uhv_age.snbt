@@ -1,0 +1,29 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 300
+	default_quest_shape: "hexagon"
+	filename: "uhv_age"
+	group: "61EDD3C43D8B90FF"
+	id: "23ED118590307EC6"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [{
+		dependencies: ["23E8354ADCDC88E7"]
+		id: "7F52419274BB28BC"
+		rewards: [{
+			id: "32216B2FA425B546"
+			type: "xp_levels"
+			xp_levels: 6666
+		}]
+		shape: "octagon"
+		size: 2.0d
+		tasks: [{
+			id: "5762626B5E666512"
+			item: { count: 1, id: "gtceu:max_battery" }
+			type: "item"
+		}]
+		x: 0.0d
+		y: 3.5d
+	}]
+}

@@ -1,0 +1,8 @@
+{
+  "AngelRingMode": "CLASSIC",
+  "XPConsumptionRate": 3,
+  "XPTickingRate": 20,
+  "DurabilityConsumptionRate": 1,
+  "DurabilityTickingRate": 20,
+  "DurabilityAmount": 2048
+}

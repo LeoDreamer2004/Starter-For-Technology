@@ -1,0 +1,12 @@
+name = "Torcherino(Unofficial)"
+filename = "Torcherino-neoforge-1.21-24.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "aaba3d35201c133fd864b9425319ad1456966376"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 6790677
+project-id = 888907

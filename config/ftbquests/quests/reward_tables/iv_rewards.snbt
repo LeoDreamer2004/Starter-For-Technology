@@ -1,0 +1,23 @@
+{
+	id: "606627D0EE47B39D"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ id: "7DF9B3EE90EF644E", item: { count: 1, id: "gtceu:iv_electric_motor" } }
+		{ id: "1A409564E93E6B5C", item: { count: 1, id: "gtceu:iv_electric_pump" } }
+		{ id: "0163DFA7C52440D0", item: { count: 1, id: "gtceu:iv_electric_piston" } }
+		{ id: "596A4DE0EB9CA2C0", item: { count: 1, id: "gtceu:iv_conveyor_module" } }
+		{ id: "315689D6B840D7E3", item: { count: 1, id: "gtceu:iv_robot_arm" } }
+		{ id: "322755F8E7E2D3C5", item: { count: 1, id: "gtceu:micro_processor_mainframe" } }
+		{ id: "48CDC4EAF8FB1BB0", item: { count: 1, id: "gtceu:iv_machine_hull" } }
+		{
+			count: 8
+			id: "21EEA9301D471B3D"
+			item: {
+				count: 1
+				id: "gtceu:platinum_quadruple_cable"
+			}
+		}
+	]
+	use_title: true
+}

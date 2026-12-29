@@ -1,0 +1,12 @@
+name = "Better P2P"
+filename = "betterp2p-1.6.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3b2d166f96a11062a7da3523ee0315fe821e54e4"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10210254
+project-id = 538092

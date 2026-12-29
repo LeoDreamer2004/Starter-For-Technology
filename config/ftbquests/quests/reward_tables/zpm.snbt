@@ -1,0 +1,22 @@
+{
+	id: "0406FCA5C5F2409D"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ id: "43DEAA6F46295D48", item: { count: 1, id: "gtceu:zpm_electric_motor" } }
+		{ id: "7E36872F0CEDF773", item: { count: 1, id: "gtceu:zpm_electric_pump" } }
+		{ id: "3A1D065479BF766B", item: { count: 1, id: "gtceu:zpm_electric_piston" } }
+		{ id: "5689D984152B276E", item: { count: 1, id: "gtceu:zpm_conveyor_module" } }
+		{ id: "23743D8554F01C8E", item: { count: 1, id: "gtceu:zpm_robot_arm" } }
+		{ id: "03C2845DD639D0C5", item: { count: 1, id: "gtceu:quantum_processor_mainframe" } }
+		{ id: "6AD5B284463922E9", item: { count: 1, id: "gtceu:zpm_machine_hull" } }
+		{
+			count: 8
+			id: "5777EFD214BC3281"
+			item: {
+				count: 1
+				id: "gtceu:vanadium_gallium_quadruple_cable"
+			}
+		}
+	]
+}

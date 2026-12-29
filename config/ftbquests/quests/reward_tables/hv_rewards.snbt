@@ -1,0 +1,23 @@
+{
+	id: "3A3D0B8E38D182F6"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ id: "1A1562975C29AF47", item: { count: 1, id: "gtceu:hv_electric_motor" } }
+		{ id: "40BB323DA054F1A1", item: { count: 1, id: "gtceu:hv_electric_pump" } }
+		{ id: "3884824639E9DEEE", item: { count: 1, id: "gtceu:hv_electric_piston" } }
+		{ id: "5ABE69C943AD380D", item: { count: 1, id: "gtceu:hv_conveyor_module" } }
+		{ id: "668FF8B5E2C0F036", item: { count: 1, id: "gtceu:hv_robot_arm" } }
+		{ id: "1C66AFFEC8DDF3EF", item: { count: 1, id: "gtceu:advanced_integrated_circuit" } }
+		{ id: "3428BA4A0A0E388F", item: { count: 1, id: "gtceu:hv_machine_hull" } }
+		{
+			count: 8
+			id: "3A33511DA9ADCEC4"
+			item: {
+				count: 1
+				id: "gtceu:silver_quadruple_cable"
+			}
+		}
+	]
+	use_title: true
+}

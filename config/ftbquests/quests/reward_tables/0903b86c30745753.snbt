@@ -1,0 +1,63 @@
+{
+	id: "0903B86C30745753"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 1000
+			id: "19588E2CC3B8F2BA"
+			item: {
+				count: 1
+				id: "minecraft:white_concrete"
+			}
+		}
+		{
+			count: 1000
+			id: "2430A450A73BADF7"
+			item: {
+				count: 1
+				id: "minecraft:pink_concrete"
+			}
+		}
+		{
+			count: 1000
+			id: "7A66262D010FA7DB"
+			item: {
+				count: 1
+				id: "minecraft:gray_concrete"
+			}
+		}
+		{
+			count: 100
+			id: "08CAAD866B9B88B9"
+			item: {
+				count: 1
+				id: "minecraft:sea_lantern"
+			}
+		}
+		{
+			count: 100
+			id: "7C576C24BAF047D1"
+			item: {
+				count: 1
+				id: "minecraft:ochre_froglight"
+			}
+		}
+		{
+			count: 100
+			id: "2FA7614223FA0198"
+			item: {
+				count: 1
+				id: "minecraft:verdant_froglight"
+			}
+		}
+		{
+			count: 100
+			id: "26F89AF3E4796DEE"
+			item: {
+				count: 1
+				id: "minecraft:pearlescent_froglight"
+			}
+		}
+	]
+}

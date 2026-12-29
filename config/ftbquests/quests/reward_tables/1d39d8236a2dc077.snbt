@@ -1,0 +1,14 @@
+{
+	id: "1D39D8236A2DC077"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ id: "3F70C7E556F17876", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:protection": 8 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "57D122F133BE5011", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:sharpness": 9 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "17612E89052948C5", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:looting": 8 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "5B725F530F71D23B", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:fortune": 8 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "600DDBE26B3C795A", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:power": 9 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "05CE422E0309409E", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:efficiency": 9 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "135787118FDD6350", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:unbreaking": 8 } } }, count: 1, id: "minecraft:enchanted_book" } }
+	]
+}

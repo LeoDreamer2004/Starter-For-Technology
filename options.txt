@@ -1,0 +1,3 @@
+lang:zh_cn
+resourcePacks:["gtceu:dynamic_assets","vanilla","mod_resources","file/CFPA-1.21.1-NeoForge-20261210-format34.zip","file/AE-Light-UI-1.21.1-GTM-v8.zip","file/GTCEu-1.21.1-zh_CN-5777.zip"]
+incompatibleResourcePacks:[]

@@ -1,0 +1,252 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "16f574a05e906a14"
+	group: "61EDD3C43D8B90FF"
+	icon: {
+		id: "extendedae:fishbig"
+	}
+	id: "16F574A05E906A14"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "67E604344FF5D673"
+			size: 1.5d
+			tasks: [{
+				id: "214D8424E4D3B648"
+				item: { count: 1, id: "extendedae:fishbig" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["67E604344FF5D673"]
+			id: "633D2C1004759901"
+			rewards: [
+				{
+					count: 10
+					id: "3EBF7C86CE6BF977"
+					item: {
+						count: 1
+						id: "create:chute"
+					}
+					type: "item"
+				}
+				{
+					id: "42D59D19E67BC78B"
+					item: {
+						count: 1
+						id: "sftcore:ore_replicator"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "48CC44D076E04C27"
+				item: { count: 1, id: "sftcore:ore_replicator" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["43BE1EF907EC757B"]
+			id: "30B882502304E764"
+			rewards: [
+				{
+					id: "44C8B13D10D68D0C"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_wire_cutter"
+					}
+					type: "item"
+				}
+				{
+					id: "5EC648AEBA250435"
+					item: {
+						components: {
+							"gtceu:tool_mode": "both"
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_wrench"
+					}
+					type: "item"
+				}
+				{
+					id: "5E707DF22B1C47F7"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_screwdriver"
+					}
+					type: "item"
+				}
+				{
+					id: "307A474CD672E91E"
+					item: {
+						components: {
+							"minecraft:max_damage": 1023
+							"minecraft:unbreakable": { }
+						}
+						count: 1
+						id: "gtceu:polybenzimidazole_mallet"
+					}
+					type: "item"
+				}
+				{
+					id: "4D19DEE038AFD4A0"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_hammer"
+					}
+					type: "item"
+				}
+				{
+					id: "6A1E4BA4FEB98C34"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_knife"
+					}
+					type: "item"
+				}
+				{
+					id: "421DDC0117BEC245"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_saw"
+					}
+					type: "item"
+				}
+				{
+					id: "119FF19C1DEFBB9F"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_file"
+					}
+					type: "item"
+				}
+				{
+					id: "36C3D30895CCFCF7"
+					item: {
+						components: {
+							"minecraft:max_damage": 65534
+						}
+						count: 1
+						id: "gtceu:neutronium_crowbar"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			tasks: [{
+				id: "215FA38B0514977C"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["43BE1EF907EC757B"]
+			id: "75AE9772558C029F"
+			rewards: [{
+				count: 64
+				id: "413BE714B8DB7F0E"
+				item: {
+					count: 1
+					id: "gtceu:rubber_sapling"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "7848B72EA8D92ED6"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67E604344FF5D673"]
+			id: "43BE1EF907EC757B"
+			rewards: [{
+				count: 10
+				id: "2A88D29A56BD920A"
+				item: {
+					count: 1
+					id: "ae2:controller"
+				}
+				type: "item"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "58A0AA7A4252144C"
+				item: { count: 1, id: "gtceu:terminal" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["43BE1EF907EC757B"]
+			id: "66AB3D68E7973269"
+			rewards: [{
+				id: "68F304A1897E326C"
+				item: {
+					count: 1
+					id: "gtceu:nan_certificate"
+				}
+				type: "item"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "318FF3839B17E909"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["43BE1EF907EC757B"]
+			id: "1F9A279E82A19C1C"
+			tasks: [{
+				id: "2B959EEAD231F4C4"
+				item: { count: 1, id: "sftcore:advanced_terminal" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["633D2C1004759901"]
+			id: "3390A9AFCDCD678B"
+			tasks: [{
+				id: "700C0B0003007C01"
+				item: { count: 1, id: "sftcore:mechanical_miner" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+	]
+}

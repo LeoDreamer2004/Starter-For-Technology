@@ -1,0 +1,15 @@
+name: 玩法建议
+description: 对任务引导、思索、配方平衡或体验提出建议
+body:
+  - type: input
+    id: stage
+    attributes:
+      label: 游戏阶段或相关内容
+      placeholder: 例如 LV 电力高炉、AE 自动化或开局引导
+  - type: textarea
+    id: change
+    attributes:
+      label: 你希望改善哪段体验？
+      description: 说说遇到的困难，以及你希望它如何运作。
+    validations:
+      required: true

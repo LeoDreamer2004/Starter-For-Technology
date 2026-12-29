@@ -1,0 +1,10 @@
+{
+	id: "78AC3D9A61654A2D"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ id: "604BFB49D223B806", item: { components: { "minecraft:stored_enchantments": { levels: { "minecraft:silk_touch": 1 } } }, count: 1, id: "minecraft:enchanted_book" } }
+		{ id: "0808211119988A6D", item: { count: 1, id: "mekanism:cardboard_box" } }
+		{ id: "1CA5C008FDD6C478", item: { count: 1, id: "create:cart_assembler" } }
+	]
+}

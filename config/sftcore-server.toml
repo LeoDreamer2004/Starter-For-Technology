@@ -1,0 +1,8 @@
+#Omit items already listed as blocks in full registry dumps.
+keepDistinct = true
+#Multiply the duration of GregTech recipes that consume EU. The minimum duration is one tick. Reload recipes to apply changes.
+# Default: 0.3333333333333333
+# Range: 0.1 ~ 1.0
+durationMultiplier = 0.3333333333333333
+#Limit each wireless energy transfer based on the bound energy storage. Without a valid binding, no energy can be transferred while this limit is enabled.
+isWirelessRateEnable = true

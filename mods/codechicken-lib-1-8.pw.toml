@@ -1,0 +1,12 @@
+name = "CodeChicken Lib"
+filename = "CodeChickenLib-1.21.1-4.6.1.537.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b712c66a742ce8110e35f4e863cbeaa03a6a8cd2"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10539768
+project-id = 242818

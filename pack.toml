@@ -1,0 +1,13 @@
+name = "Starter For Technology"
+author = "LeoDreamer"
+version = "1.21.1-dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "55013954e1717186e20ce5adec011e1373e01a80302c52a333c60e4b0a8996b0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

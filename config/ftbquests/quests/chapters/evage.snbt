@@ -1,0 +1,693 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 300
+	default_quest_shape: "hexagon"
+	filename: "evage"
+	group: "61EDD3C43D8B90FF"
+	id: "5B195FC87B4D5FF3"
+	images: [ ]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "04BE1F878C713A9E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0BE8E037D41808A8"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "00BE8B4201B6538A"
+				item: { count: 1, id: "gtceu:micro_processor_mainframe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5939E9725FB1D28D"]
+			id: "601570809627DA2F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F2B82DB9F0DF40C"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "2181D41829A80FD5"
+				item: { count: 1, id: "gtceu:tungsten_steel_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["06B25AF165CADF77"]
+			id: "5939E9725FB1D28D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "385FD499842757E0"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B8F9DB3398A8434"
+				item: { count: 1, id: "gtceu:tungsten_steel_dust" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0D82EBC15CA65CAF"]
+			id: "06B25AF165CADF77"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "09D7BE922C002253"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "4157B9FBE175463D"
+					item: { count: 1, id: "gtceu:tungsten_dust" }
+					type: "item"
+				}
+				{
+					id: "598112DBDA6FBFCB"
+					item: { count: 1, id: "mekanism:dust_steel" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "0D82EBC15CA65CAF"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D69DA64148EB359"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2792491E0265ABBA"
+				item: { count: 1, id: "gtceu:tungstic_acid_dust" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"04BE1F878C713A9E"
+				"2D3AC686CE6911BB"
+				"7AD75FBC7F31057A"
+			]
+			id: "74442DAB3A512999"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22D317A9CF6F7668"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F77070CD3F7A993"
+				item: { count: 1, id: "gtceu:ev_energy_output_hatch" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "4308EEC7497BAA63"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "345AE145B53E0A6D"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6CBA809992769790"
+				item: { count: 1, id: "gtceu:phosphorus_boule" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4308EEC7497BAA63"]
+			id: "4F93404728CD5A69"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F44B70EE2486D98"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D12B412F6E607B2"
+				item: { count: 1, id: "gtceu:phosphorus_wafer" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4F93404728CD5A69"
+				"5D8EA9A0322BA708"
+			]
+			id: "3F81A5891D96CA90"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2DCFAFEE89E57D08"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "411A6177F74BD269"
+				item: { count: 1, id: "gtceu:mpic_wafer" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "5D8EA9A0322BA708"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20FAEA0EE276069D"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0CFF20C7CDF9848F"
+				item: { count: 1, id: "gtceu:brown_glass_lens" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3F81A5891D96CA90"]
+			id: "2D3AC686CE6911BB"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5607E9A0B79B2F64"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "387A3F794A365234"
+				item: { count: 1, id: "gtceu:mpic_chip" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["601570809627DA2F"]
+			id: "7AD75FBC7F31057A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C46B22C1BD66AF7"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "06EB6F95B4FC0621"
+				item: { count: 1, id: "gtceu:ev_voltage_coil" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "563801BD3C0ED91B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F532E7463C268AC"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3C64800677AF2690"
+				item: { count: 1, id: "gtceu:radon_bucket" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["563801BD3C0ED91B"]
+			id: "21D739D6153D4ACE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "531FA8085D5AB358"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5608047B872AC100"
+				item: { count: 1, id: "gtceu:quantum_eye" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["21D739D6153D4ACE"]
+			id: "52B8AAE9920AA1E7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "313602E4F10CEDAF"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2D21BC501E151C32"
+				item: { count: 1, id: "gtceu:ev_emitter" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"69A31EB95C0628FE"
+				"72DF1D86A1D57C7A"
+				"0C84A87B76001394"
+			]
+			id: "4905BD233329A325"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "462B8B08CED92EBA"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "472CF7C6885AE797"
+				item: { count: 1, id: "gtceu:nano_processor" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3ABF274134C11EF7"]
+			id: "72DF1D86A1D57C7A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E39057530B6093E"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "13330658BDECFF21"
+				item: { count: 1, id: "gtceu:nano_cpu_chip" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["61EFBBA3DD450167"]
+			id: "69A31EB95C0628FE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73E8A7F0D85D16E8"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "30C3C67D13380A96"
+				item: { count: 1, id: "gtceu:epoxy_printed_circuit_board" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6EF4B7735358CC9B"]
+			id: "61EFBBA3DD450167"
+			tasks: [{
+				id: "23AD7979A398F35B"
+				item: { count: 1, id: "gtceu:epoxy_circuit_board" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["409480A145B21573"]
+			id: "6EF4B7735358CC9B"
+			tasks: [{
+				id: "368667FD2A8272B8"
+				item: { count: 1, id: "gtceu:epoxy_plate" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "3ABF274134C11EF7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "01E2EC5C4B9BC201"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F1676CBE3F21AFB"
+				item: { count: 1, id: "gtceu:nano_cpu_wafer" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "1FAF3B79551AB1EC"
+			tasks: [{
+				id: "6D77ED446CCADC28"
+				item: { count: 1, id: "gtceu:sodium_hydroxide_dust" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"1FAF3B79551AB1EC"
+				"17B7A7581CA89E16"
+				"5AD67AFCCE52D5CD"
+			]
+			id: "409480A145B21573"
+			tasks: [{
+				id: "7EC1F5AE2B8690E9"
+				item: { count: 1, id: "gtceu:epoxy_bucket" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "17B7A7581CA89E16"
+			tasks: [{
+				id: "13EA56963448E069"
+				item: { count: 1, id: "gtceu:epichlorohydrin_bucket" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"15C44E3815DCD6EA"
+				"06D9FABBF39651D0"
+				"1CED8B2C8CF31D6F"
+			]
+			id: "5AD67AFCCE52D5CD"
+			tasks: [{
+				id: "16131FD8D65640E2"
+				item: { count: 1, id: "gtceu:bisphenol_a_bucket" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "06D9FABBF39651D0"
+			tasks: [{
+				id: "505F445C88088465"
+				item: { count: 1, id: "gtceu:phenol_bucket" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "15C44E3815DCD6EA"
+			tasks: [{
+				id: "4033495FBA1CA420"
+				item: { count: 1, id: "mekanism:hydrogen_chloride_bucket" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "1CED8B2C8CF31D6F"
+			tasks: [{
+				id: "754D18E057CA62BF"
+				item: { count: 1, id: "gtceu:acetone_bucket" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4905BD233329A325"]
+			id: "42A72E604FC572F6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3ADD4FAB9C82B1D4"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6A54C72B6A25FAD4"
+				item: { count: 1, id: "gtceu:nano_processor_assembly" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"04BE1F878C713A9E"
+				"52B8AAE9920AA1E7"
+			]
+			id: "0C84A87B76001394"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56E4CB1A5277E48E"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "31FBE1558D094BE1"
+				item: { count: 1, id: "gtceu:ev_circuit_assembler" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["42A72E604FC572F6"]
+			id: "5B365AEDBF3CEAC0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37DD999569C5DAFD"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0E065968A73FFC58"
+				item: { count: 1, id: "gtceu:nano_processor_computer" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1A420543054362B5"]
+			id: "6A0C37CCF3E57623"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "78120B607A48E474"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "130295AA4967A664"
+				item: { count: 1, id: "gtceu:uranium_triplatinum_single_wire" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["78652EEA6FF2DA08"]
+			id: "664FE261DB04E43C"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "426FE280BDB0A3F4"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "50C840443CA5B7B9"
+				item: { count: 1, id: "gtceu:aqua_regia_bucket" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"72046EB2A4005928"
+				"664FE261DB04E43C"
+			]
+			id: "23AC2BBFD07F1695"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EB3ECAE65BDBBC8"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "34ADD2491F2EB78E"
+				item: { count: 1, id: "gtceu:inert_metal_mixture_dust" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "78652EEA6FF2DA08"
+			tasks: [{
+				id: "601DE1136A30A221"
+				item: { count: 1, id: "gtceu:nitric_acid_bucket" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["78652EEA6FF2DA08"]
+			id: "72046EB2A4005928"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2F8465916A1549AF"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "01A8F0930CC900BB"
+				item: { count: 1, id: "gtceu:platinum_group_sludge_dust" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["23AC2BBFD07F1695"]
+			id: "72E5B8E77137A7E3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77636E6307B6BE24"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A2A25A1C87E8A00"
+				item: { count: 1, id: "gtceu:ruthenium_tetroxide_dust" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["72E5B8E77137A7E3"]
+			id: "45DAF3851B974F11"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74D49B6CC81FCFCB"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0B75BDBA132F6348"
+				item: { count: 1, id: "gtceu:ruthenium_dust" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"35BFB8ED93BDC8A8"
+				"45DAF3851B974F11"
+			]
+			id: "1A420543054362B5"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "76509779CD5C618D"
+				table_id: 2893369185808786999L
+				type: "random"
+			}]
+			tasks: [{
+				count: 16L
+				id: "00A355F39FFCB543"
+				item: { count: 1, id: "gtceu:rtm_alloy_coil_block" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["01A3EB516A884B7C"]
+			id: "35BFB8ED93BDC8A8"
+			tasks: [{
+				id: "1D65BD52CA9CB69C"
+				item: { count: 1, id: "gtceu:vanadium_steel_dust" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["74442DAB3A512999"]
+			id: "56A6D539BB5B0075"
+			tasks: [{
+				id: "2350291CD9CEC559"
+				item: { count: 1, id: "sftcore:ev_64a_wireless_energy_input_hatch" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["601570809627DA2F"]
+			id: "5391593053BDAE14"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "62F95C494E0EBF15"
+				table_id: 2893369185808786999L
+				type: "loot"
+			}]
+			tasks: [{
+				id: "0F4416A630116302"
+				item: { count: 1, id: "sftcore:wireless_controller" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+	]
+}

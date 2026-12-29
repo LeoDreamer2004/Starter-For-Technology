@@ -1,0 +1,12 @@
+name = "Apotheosis"
+filename = "Apotheosis-1.21.1-8.9.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ae3e3506ab7a4de8e3e8a01c93f5a28f7aa71b88"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10463756
+project-id = 313970

@@ -1,0 +1,23 @@
+{
+	id: "7BD286AE6CAAD3AC"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ id: "398FE77C0250797C", item: { count: 1, id: "gtceu:lv_electric_motor" } }
+		{ id: "37A75FCF6093CC28", item: { count: 1, id: "gtceu:lv_electric_pump" } }
+		{ id: "6A68EFD476FB1DA7", item: { count: 1, id: "gtceu:lv_electric_piston" } }
+		{ id: "522DE6E70B25E43B", item: { count: 1, id: "gtceu:lv_conveyor_module" } }
+		{ id: "7C4DFFEDD6CF051D", item: { count: 1, id: "gtceu:lv_robot_arm" } }
+		{ id: "6B854B49D8DBF0BE", item: { count: 1, id: "gtceu:basic_electronic_circuit" } }
+		{ id: "4E025C657CA66DC2", item: { count: 1, id: "gtceu:lv_machine_hull" } }
+		{
+			count: 8
+			id: "538BB762DC54E884"
+			item: {
+				count: 1
+				id: "gtceu:tin_quadruple_cable"
+			}
+		}
+	]
+	use_title: true
+}

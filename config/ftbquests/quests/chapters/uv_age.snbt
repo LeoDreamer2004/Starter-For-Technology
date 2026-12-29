@@ -1,0 +1,500 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 300
+	default_quest_shape: "hexagon"
+	filename: "uv_age"
+	group: "61EDD3C43D8B90FF"
+	id: "499B2601C73387C3"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["43CF66852C64054A"]
+			id: "23E8354ADCDC88E7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55A9E82A3482A4BC"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "44E73B1541DA40A1"
+				item: { count: 1, id: "gtceu:wetware_processor_mainframe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["70155FC92BEA8354"]
+			id: "43CF66852C64054A"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "509040F662378AA5"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F8ED482175062D2"
+				item: { count: 1, id: "gtceu:wetware_processor_computer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"024CF19E028F72DE"
+				"17AACFB65354507C"
+				"3AAFEE15DF599667"
+				"11AA54003982943F"
+				"5A6C252EC96A4E83"
+				"453F8437CD4582A6"
+				"40B170CB569C2449"
+			]
+			id: "70155FC92BEA8354"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6ED5C404F2FBF13D"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6ED996A8384E5882"
+				item: { count: 1, id: "gtceu:wetware_processor_assembly" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4E9CDD183C75F225"]
+			id: "3AAFEE15DF599667"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47427CA6FCDF4F03"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "143C76FBBFDB6A18"
+				item: { count: 1, id: "gtceu:wetware_processor" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5584A42209CECE21"]
+			id: "03FEA15DA06421A3"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D135FCB72110453"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "17D5E5E3BDA9295B"
+				item: { count: 1, id: "gtceu:neutronium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"06214B744034AD7B"
+				"0C31E267C000F772"
+			]
+			id: "4E9CDD183C75F225"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13B8655C7C8D56DB"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "143BC377313B71E6"
+				item: { count: 1, id: "gtceu:neuro_processing_unit" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["45A5A854399223C0"]
+			id: "0C31E267C000F772"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "588F5769B717B348"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "79B3BF51ED7070CA"
+				item: { count: 1, id: "gtceu:wetware_printed_circuit_board" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["23CC9A09C65AEDA6"]
+			id: "45A5A854399223C0"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "366DCB3FA78BB775"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "372D2DFD888E5648"
+				item: { count: 1, id: "gtceu:wetware_circuit_board" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"23CC9A09C65AEDA6"
+				"7C3FE944393D497F"
+			]
+			id: "06214B744034AD7B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C88E95389FBDA09"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A173B727DCA78EA"
+				item: { count: 1, id: "gtceu:stem_cells" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["199ED5EA62A4B48B"]
+			id: "23CC9A09C65AEDA6"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7852F563CF277607"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "24128B6410BCD257"
+				item: { count: 1, id: "gtceu:sterilized_growth_medium_bucket" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2E856EE8B0277452"]
+			id: "7C3FE944393D497F"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30B68712E31C0E65"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1BB0B94346345E99"
+				item: { count: 1, id: "gtceu:bacteria_bucket" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["39F9B0003CF24441"]
+			id: "199ED5EA62A4B48B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56F4C30566016305"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1B2F116B182BB4FE"
+				item: { count: 1, id: "gtceu:raw_growth_medium_bucket" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3844A4360FE0D7A2"]
+			id: "39F9B0003CF24441"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13DF5E4F6F7B1530"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "767BB5E86E540DF6"
+				item: { count: 1, id: "gtceu:mutagen_bucket" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7C3FE944393D497F"]
+			id: "3844A4360FE0D7A2"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66CC4858F0DE812E"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "08A5B3848A186054"
+				item: { count: 1, id: "gtceu:enriched_bacterial_sludge_bucket" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3D197549A692020D"
+				"7D39B16BD86BD2E1"
+				"26BEC7B5B22F0B50"
+			]
+			id: "5584A42209CECE21"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7763114013C2F414"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4410578DF60CBB4F"
+				item: { count: 1, id: "gtceu:neutronium_bucket" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"54F6971A5D9E2523"
+				"7DA464ACA458E2B5"
+			]
+			id: "3D197549A692020D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FAB1758E6E9B54E"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DCC44608A1867B5"
+				item: { count: 1, id: "gtceu:americium_bucket" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"1B4BE2930D6FA40B"
+				"38F438621CB018BA"
+			]
+			id: "54F6971A5D9E2523"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5BA295F9CAE77972"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68FE329FFE3494AB"
+				item: { count: 1, id: "gtceu:lutetium_bucket" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66B59DA7705E5F65"]
+			id: "7DA464ACA458E2B5"
+			tasks: [{
+				id: "0CB84784B2AD9CA0"
+				item: { count: 1, id: "gtceu:chromium_bucket" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["263DC1AC9513D704"]
+			id: "1B4BE2930D6FA40B"
+			tasks: [{
+				id: "3871A7E7F726D268"
+				item: { count: 1, id: "gtceu:lanthanum_bucket" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["66B59DA7705E5F65"]
+			id: "38F438621CB018BA"
+			tasks: [{
+				id: "626E6FF843AB545D"
+				item: { count: 1, id: "gtceu:silicon_bucket" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1956D78744A4C2A3"]
+			id: "263DC1AC9513D704"
+			tasks: [{
+				id: "6CD1215F75895CD7"
+				item: { count: 1, id: "gtceu:small_lanthanum_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["66B59DA7705E5F65"]
+			id: "1956D78744A4C2A3"
+			tasks: [{
+				id: "5ED23DCEAA919DDE"
+				item: { count: 1, id: "gtceu:rare_earth_dust" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			id: "7D39B16BD86BD2E1"
+			tasks: [{
+				id: "0172EF7EB3609162"
+				item: { count: 1, id: "gtceu:naquadria_bucket" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3D197549A692020D"
+				"3A5709DAFAE0FF42"
+			]
+			id: "26BEC7B5B22F0B50"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F8135488B94ABE5"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4006DB8DBD4488B0"
+				item: { count: 1, id: "gtceu:uv_fusion_reactor" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["66B59DA7705E5F65"]
+			id: "2E856EE8B0277452"
+			tasks: [{
+				id: "369DF9BDCB67FB41"
+				item: { count: 1, id: "gtceu:sterilizing_filter_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"7ABCFB9B29EE3D60"
+				"50230C45CBA89101"
+			]
+			id: "3A5709DAFAE0FF42"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3549B6A7F9A62BE5"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "069B0B2D375A7D17"
+				item: { count: 1, id: "gtceu:uv_energy_input_hatch" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19F954B61D86CF26"]
+			id: "7ABCFB9B29EE3D60"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0992ED4F3BC2E079"
+				table_id: 3391025714341899829L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0D80F9F163110CB5"
+				item: { count: 1, id: "gtceu:uv_voltage_coil" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4831F3B07CAFFB49"]
+			id: "50230C45CBA89101"
+			tasks: [{
+				id: "73B7EC14A2AEE5E0"
+				item: { count: 1, id: "gtceu:data_module" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"66B59DA7705E5F65"
+				"19F954B61D86CF26"
+				"441ACD315E80C42C"
+			]
+			icon: {
+				id: "gtceu:network_switch"
+			}
+			id: "692BB8BCF3F77324"
+			optional: true
+			tasks: [
+				{
+					id: "76C30726A5759D59"
+					item: { count: 1, id: "gtceu:network_switch" }
+					type: "item"
+				}
+				{
+					id: "24DABD5D78A03B44"
+					item: { count: 1, id: "gtceu:hpca_bridge_component" }
+					type: "item"
+				}
+			]
+			x: -2.0d
+			y: 3.0d
+		}
+	]
+}

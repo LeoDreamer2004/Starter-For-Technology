@@ -1,0 +1,9 @@
+name = "GregTech CEu Modern"
+filename = "gtceu-1.21.1-8.0.0-SNAPSHOT.jar"
+side = "both"
+pin = true
+
+[download]
+url = "https://maven.gtceu.com/com/gregtechceu/gtceu/gtceu-1.21.1/8.0.0-SNAPSHOT/gtceu-1.21.1-8.0.0-20261227.225117-173.jar"
+hash-format = "sha256"
+hash = "e008fd86daf24b54f646f63b59e542a6e5a534280ea39c35f400a6648d836fc4"

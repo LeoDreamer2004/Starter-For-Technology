@@ -1,0 +1,35 @@
+#Use themed item and fluid tooltips with an ID and mod name footer when available.
+alloyTooltips = true
+#Use the main menu panorama and overlay from resource packs. Missing faces use the current stage background.
+preferResourcePackPanorama = false
+
+#Adjust where wireless energy information appears on screen.
+[hud]
+	#Anchor the HUD to a corner or center it at the top or bottom.
+	#Allowed Values: LEFT_UPPER, RIGHT_UPPER, LEFT_LOWER, RIGHT_LOWER, MIDDLE_UPPER, MIDDLE_LOWER
+	hudLocation = "LEFT_UPPER"
+	#Positive moves the HUD right. Negative moves it left.
+	# Default: 0
+	# Range: -100 ~ 100
+	hudOffsetX = 0
+	#Positive values move the HUD away from the top or bottom edge. Negative values move it closer.
+	# Default: 0
+	# Range: -100 ~ 100
+	hudOffsetY = 0
+
+#Render Mekanism transmitter contents with Flywheel Indirect or Iris Flywheel Compat. Requires transparent transmitters.
+[gpuTransmitters]
+	#Use Flywheel to render fluids inside mechanical pipes.
+	mechanicalPipes = true
+	#Use Flywheel to render chemicals in pressurized tubes.
+	pressurizedTubes = true
+	#Use Flywheel to render energy inside universal cables.
+	universalCables = true
+
+#Show skeletal structures below GregTech chemical formulas in item and JEI fluid tooltips.
+[molecules]
+	#AUTO requires Shift only for large structures. ALWAYS shows all structures, SHIFT requires Shift for every structure, and OFF hides them. The original formula stays visible.
+	#Allowed Values: AUTO, ALWAYS, SHIFT, OFF
+	moleculeDisplay = "AUTO"
+	#Draw isolated benzene rings with a circle instead of alternating double bonds.
+	aromaticCircles = false

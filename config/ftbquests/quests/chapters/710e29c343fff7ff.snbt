@@ -1,0 +1,255 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "710e29c343fff7ff"
+	group: ""
+	id: "710E29C343FFF7FF"
+	images: [ ]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["74349585224EEAA9"]
+			id: "7645DC24DA4A75FE"
+			rewards: [
+				{
+					id: "69B9216FEFE2E00A"
+					item: {
+						count: 1
+						id: "angelring:angel_ring"
+					}
+					type: "item"
+				}
+				{
+					id: "44B02E537A0A4167"
+					item: {
+						components: {
+							"minecraft:profile": {
+								id: [I;
+									240623770
+									10699350
+									-1702966668
+									-1591108579
+								]
+								name: "Dreamer_Leo"
+								properties: [{
+									name: "textures"
+									value: "ewogICJ0aW1lc3RhbXAiIDogMTcyNjQ1MjI2NTIwOSwKICAicHJvZmlsZUlkIiA6ICIwZTU3YTA5YTAwYTM0MjU2OWE3ZWNhNzRhMTI5OWMxZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJEcmVhbWVyX0xlbyIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8yNGE2Y2RlYzc4MzE2NDczZTk2ZmM1MWZjYWVjNzZlZmMzZDYwMGRhYWYyNWVhNmI4NmY5ZjdmZGIwZDAxYjJhIiwKICAgICAgIm1ldGFkYXRhIiA6IHsKICAgICAgICAibW9kZWwiIDogInNsaW0iCiAgICAgIH0KICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2Q5ZDgyYWIxN2ZkOTIwMjJkYmQ0YTg2Y2RlNGMzODJhNzU0MGUxMTdmYWU3YjlhMjg1MzY1ODUwNWE4MDYyNSIKICAgIH0KICB9Cn0="
+								}]
+							}
+						}
+						count: 1
+						id: "minecraft:player_head"
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "0F2961D565414366"
+					item: {
+						count: 1
+						id: "minecraft:golden_carrot"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4F6D9BA3AAEACE3D"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(minecraft:logs)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -1.0d
+		}
+		{
+			id: "74349585224EEAA9"
+			rewards: [
+				{
+					id: "6951D74462A07CA6"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:efficiency": 1
+									"minecraft:fortune": 1
+									"minecraft:mending": 1
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 15
+						}
+						count: 1
+						id: "minecraft:netherite_pickaxe"
+					}
+					type: "item"
+				}
+				{
+					id: "7598D711A2DB9168"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:efficiency": 1
+									"minecraft:mending": 1
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 7
+						}
+						count: 1
+						id: "minecraft:netherite_axe"
+					}
+					type: "item"
+				}
+				{
+					id: "6A9BEB94B0E86A05"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:mending": 1
+									"minecraft:sharpness": 2
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 7
+						}
+						count: 1
+						id: "minecraft:netherite_sword"
+					}
+					type: "item"
+				}
+				{
+					id: "7F2151D4FDFDF3B2"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 1
+						}
+						count: 1
+						id: "minecraft:diamond_helmet"
+					}
+					type: "item"
+				}
+				{
+					id: "72FC2313144EB935"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 1
+						}
+						count: 1
+						id: "minecraft:diamond_chestplate"
+					}
+					type: "item"
+				}
+				{
+					id: "464DB33331E883B2"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 1
+						}
+						count: 1
+						id: "minecraft:diamond_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "2DB6529616C85695"
+					item: {
+						components: {
+							"minecraft:enchantments": {
+								levels: {
+									"minecraft:unbreaking": 3
+								}
+							}
+							"minecraft:repair_cost": 1
+						}
+						count: 1
+						id: "minecraft:diamond_boots"
+					}
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "5386A2F7CDA733DE"
+				type: "dimension"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			id: "35D3D3F509FFCCE9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66E5FAA6CA9336E6"
+				table_id: 649565546080393043L
+				type: "choice"
+			}]
+			tasks: [{
+				id: "4B880F13B452A1F0"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			can_repeat: true
+			id: "10FB4E75028CD948"
+			rewards: [{
+				count: 64
+				id: "6B6085FD5D2E15F2"
+				item: {
+					count: 1
+					id: "minecraft:golden_carrot"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D0C5A210F18A4DC"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7645DC24DA4A75FE"]
+			id: "176508B3B4D94375"
+			rewards: [{
+				id: "24E224B0EC0B9F0F"
+				item: {
+					components: {
+						"constructionstick:unbreakable": 1b
+					}
+					count: 1
+					id: "constructionstick:netherite_stick"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A58817E035CBCA6"
+				item: { count: 1, id: "sftcore:void_portal" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+	]
+}
