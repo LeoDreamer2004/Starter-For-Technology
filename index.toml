@@ -405,8 +405,12 @@ file = "config/ftbquests/quests/chapters/mv_age.snbt"
 hash = "4f55fba33fb0f6bd2b6c8812bdba5a2aa96affa54fe22c2c957f61795f6ec061"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/uev_age.snbt"
+hash = "bfaba6782d266c493a5a2671869faae2462f7d02f3a891a749a7b2635dcf458a"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/uhv_age.snbt"
-hash = "24213fbb2fa49a079e4e04fe5e3c8575cb3194cfbafc24c0c826e88a7ff75acb"
+hash = "e93cc00ae4c760e184ba2bec134767bb6f0ff6399bf23f46e99ca9782a0335c3"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/uv_age.snbt"
@@ -422,11 +426,11 @@ hash = "e993a091e2153404765026c651abb659381de405e856b333d4cc4b282139b565"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "e7d1c0887e25641c335d6407ca89ec85fe95fe8794c8a69d20b8a8cd2ab48fd9"
+hash = "6b885db751e481530eae41ab1ce9d089012c242801c4b49162d05e5a8f2759a6"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "7b68eb0c56d629ebf5671583b874a675b898ab29b43d9fe06550f47e6c3c9118"
+hash = "d3c8918e558a2b4c680aaf965ca2dcbcb1bcd876dd7194d33e02684ec5785b7e"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/0903b86c30745753.snbt"

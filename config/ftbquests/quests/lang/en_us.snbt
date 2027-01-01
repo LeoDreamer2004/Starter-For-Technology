@@ -7,7 +7,6 @@
 	chapter.1C977DCF54D80043.title: "The MV Age"
 	chapter.20110746F9254CD0.chapter_subtitle: ["Stainless Steel!"]
 	chapter.20110746F9254CD0.title: "The HV Age"
-	chapter.23ED118590307EC6.chapter_subtitle: ["Neutronium!"]
 	chapter.23ED118590307EC6.title: "The UHV Age"
 	chapter.2725BA1D64B01F6F.title: "Extended Crafting"
 	chapter.2786124F461C02BC.chapter_subtitle: ["Steel!"]
@@ -15,6 +14,7 @@
 	chapter.2D2174FE9DC53D8D.title: "Handy Items"
 	chapter.2F7512F59887B99B.chapter_subtitle: ["Naquadah Alloy!"]
 	chapter.2F7512F59887B99B.title: "The ZPM Age"
+	chapter.3E443A8C502925C6.title: "The UEV Age"
 	chapter.499B2601C73387C3.chapter_subtitle: ["Darmstadtium!"]
 	chapter.499B2601C73387C3.title: "The UV Age"
 	chapter.4BFCECF4B4D5A3CA.title: "[Industrial Age] Mekanism"
@@ -27,12 +27,24 @@
 	chapter.7EECCF60336D533B.title: "Applied Energistics 2"
 	chapter_group.4AE501D47DBDC6BB.title: "Side Quests"
 	chapter_group.61EDD3C43D8B90FF.title: "[Future Age] GregTech"
+	quest.0004905ED533A778.title: "Asterium-Doped Gadolinium Barium Cuprate"
+	quest.0040DD6802076E66.title: "Superconducting Busbar"
+	quest.004F9642D389B37F.title: "Optical Fiber Pipes and Monitors"
+	quest.005C4FC709B8657D.title: "Phase-Matching Grating"
 	quest.00AC4C486E99ADC2.quest_subtitle: "A little extra of my own"
+	quest.00FD76E23E8FB241.title: "Chemical Docking Port"
+	quest.011486EF0C1F90A5.title: "Chemical Research Module"
+	quest.0158C9C8CB582EA0.title: "Gadolinium Chloride Dust"
 	quest.017734055CD127B3.title: "Into the Nether"
+	quest.0178C9120EBB0303.title: "Activated Extractant"
+	quest.0192B63B542C9075.title: "Anode Slime Dust"
 	quest.01A3EB516A884B7C.quest_desc: ["By now, you've probably got the hang of how circuit tiers work."]
 	quest.01A3EB516A884B7C.quest_subtitle: "An EV circuit!"
+	quest.01C6B2B6A3C004D6.title: "Chemical Docking Frame"
+	quest.01ED776973BECF59.title: "Eclipsium Ingot"
 	quest.0210DF08D081EC1C.quest_subtitle: "Transport fluids"
 	quest.022CEDE97EE9876D.quest_desc: ["Make this your first Perfect gem!"]
+	quest.024CD0AA147ABB81.title: "Optical Rail Base"
 	quest.025271508CADDA61.quest_desc: ["You can already fly. Still, an elevator's nice to have, right?"]
 	quest.025C17F44664DBDC.quest_desc: ["With a LuV Assembler, you can make &aComputer Casings&r. The Data Bank, Research Station and High Performance Computation Array all need them, so it's worth encoding a pattern."]
 	quest.025C17F44664DBDC.quest_subtitle: "A case for your computer"
@@ -43,15 +55,23 @@
 	]
 	quest.02653EC4CFA1FBCE.quest_subtitle: "A bottomless pit for power"
 	quest.02653EC4CFA1FBCE.title: "Supercritical Phase Shifter"
+	quest.0283F12FB044B733.title: "Molecular Coupling Module"
 	quest.02B376FC0DDB781D.quest_subtitle: "Transfer power"
 	quest.02D679B3A74DBEE8.quest_desc: [
 		"&aStainless Steel&f is to HV what Aluminium was to MV."
 		"You'll need a lot more of it than you did Aluminium. Plan ahead!"
 	]
 	quest.02D679B3A74DBEE8.quest_subtitle: "Your ticket to HV!"
+	quest.02FAAB9E166C40D2.title: "Sub-Kelvin Coolant"
 	quest.0305F6B46980CF6D.quest_desc: ["As a rule of thumb, store the output of passive production lines in drawers or on a dedicated subnet."]
+	quest.0337962C9D760E39.title: "Sintered Catalyst Support"
+	quest.0345C6D9177173BC.title: "Optical Input and Output Ports"
+	quest.034EAA2C0D422E10.title: "High-Purity Magnetarium Crystal"
+	quest.036ADB8866B448C3.title: "Asterium Ingot"
 	quest.03CDAB8FBD924FA3.quest_desc: ["&l&dYou now have the power to reshape the world.&r&r"]
 	quest.03CDAB8FBD924FA3.quest_subtitle: "That power comes at a price"
+	quest.03F506D7B687A088.title: "High Reflectivity Mirror"
+	quest.03F65A33175EA530.title: "UEV Electric Motor"
 	quest.03FEA15DA06421A3.quest_desc: [
 		"Darmstadtium was the backbone of UV. Neutronium takes over in UHV."
 		""
@@ -62,12 +82,15 @@
 	quest.0487CD6711A6A3EC.quest_subtitle: "A little extra of my own"
 	quest.04BE1F878C713A9E.quest_desc: ["If you're still crafting all this by hand, I bow to your dedication."]
 	quest.04BE1F878C713A9E.quest_subtitle: "An IV circuit!"
+	quest.04CDB2EF0F70AA7B.title: "UEV Fluid Regulator"
+	quest.04D18F3CF50B3F6B.title: "UEV Robot Arm"
 	quest.04F2E85D6D81D764.quest_desc: [
 		"There are several ways to make Ethylene. Pick a route that suits your factory."
 		""
 		"For now, our goal is molten Polyethylene. Mix Ethylene with Oxygen in an LV Chemical Reactor to make this essential material."
 	]
 	quest.04F2E85D6D81D764.quest_subtitle: "Just add polyethylene!"
+	quest.05176EBBB8F04CB0.title: "Durene"
 	quest.055AB5DB06B34A92.quest_desc: [
 		"You'll use the &aElectric Blast Furnace&f (EBF) throughout GregTech. Upgrade its &aEnergy Hatches&f and coils to smelt more advanced materials."
 		""
@@ -77,6 +100,7 @@
 	]
 	quest.055AB5DB06B34A92.quest_subtitle: "The multiblock you'll use most!"
 	quest.055AB5DB06B34A92.title: "&aElectric Blast Furnace&f (EBF)"
+	quest.05D5E124AB4D7C87.title: "Zirconium and Hafnium"
 	quest.06350AD90AA0DC8C.quest_desc: ["Many different circuits work at the same tier, and you'll unlock better ways to make them over time. Use Universal Circuits in your patterns so you can switch production methods without rewriting every pattern."]
 	quest.06350AD90AA0DC8C.quest_subtitle: "A little extra of my own"
 	quest.063D8F91FB241BBD.quest_desc: [
@@ -84,40 +108,66 @@
 		""
 		"You can also use &aBio Chaff&f and Water to produce Biomass and &aFermented Biomass&f."
 	]
+	quest.068BB24B91E22218.title: "Roll-to-Roll Electronics Printer"
+	quest.06CA672BEEC054C8.title: "UHV Fluid Regulator"
 	quest.06D2DF1A6500F133.quest_desc: ["Expensive, but worth it!"]
 	quest.06D2DF1A6500F133.quest_subtitle: "An incredible speed boost!"
 	quest.071FE6997A8E1978.quest_desc: ["Most of it goes into &aBlue Steel Dust&f, but you'll also need Fine &aBlack Steel&f Wire for &aHigh Voltage&f Coils."]
 	quest.071FE6997A8E1978.quest_subtitle: "Dust #2"
+	quest.07265106FA344D25.title: "UHV Sensors and Emitters"
+	quest.0750461D8F0EF037.title: "Molecular Array Printing Plate"
 	quest.0759334CF0F1E399.quest_subtitle: "Tier 6 coils"
 	quest.0759334CF0F1E399.title: "Naquadah Coil Block"
+	quest.07FAD8454ABC3F82.title: "Molecular CPU Wafer"
+	quest.0817AF97B0D45FFF.title: "Adiabatic Demagnetization Refrigerator"
+	quest.08EBE0C57D50D382.title: "Beam Homogenizer"
 	quest.08F523776401EAD7.quest_desc: ["Give your giant fusion setup a serious power upgrade with Laser Hatches!"]
 	quest.08F6BDC4B69DE447.quest_desc: ["Use it to cut &aSilicon Wafers&f and other materials."]
 	quest.08F6BDC4B69DE447.quest_subtitle: "MV recipes!"
 	quest.090CA12C01156AC6.quest_desc: ["Crafting &dUltimate Induction Cells&r is where your automation skills really show."]
 	quest.090CA12C01156AC6.quest_subtitle: "Storage for days"
 	quest.090CA12C01156AC6.title: "Induction Matrix"
+	quest.09521B09B5BCA388.title: "Hafnium Diboride Ingot"
+	quest.095766A4F23B9FFE.title: "Paramagnetic Salt Core"
 	quest.0959B2BF7A83FAF5.quest_desc: ["Mekanism's tanks really steal the spotlight here."]
+	quest.09894F80C6410F35.title: "Molecular Processor Supercomputer"
+	quest.098E72C0D1E46C2E.title: "Perfluoropolyether"
+	quest.099526CEE5A48D27.title: "Levitation Focusing Coil"
+	quest.09C99DFF358BFDB9.title: "Scandium-Doped Starweave Ingot"
 	quest.09ED72DCD3EF8008.title: "A Fully Upgraded Spawner"
+	quest.0A0642D3FE91ADE0.title: "Piezo Flexure Stage"
 	quest.0A07AE0ABFEF86CA.quest_desc: ["Greatly speeds up crystal growth on Budding Certus Quartz."]
 	quest.0A1859C74092CBE1.quest_desc: ["Endless oil! Welcome to the world of petrochemicals."]
 	quest.0A1859C74092CBE1.quest_subtitle: "A little extra of my own"
+	quest.0A6B285AE7C2A4BF.title: "Tungsten-Rhenium Coil"
+	quest.0A8CCC81DA5E2308.title: "Cryogenic Recovery Station"
+	quest.0A8CD0A4C7B99F6D.title: "Chemical Junction Module"
+	quest.0A936FEA3FE431FD.title: "Mixed Alkali Chloride Brine"
 	quest.0AEE105F9A1C3039.quest_desc: ["The wireless energy network has an unlimited buffer. Try fitting that much in an Induction Matrix!"]
+	quest.0B442F2517BCE2A8.title: "Magnetic Field Display"
 	quest.0B6DD2B7695701E8.quest_desc: [
 		"Right-click a brass component with a filter in hand to install it."
 		"You can drag items straight from JEI into the filter."
 	]
 	quest.0B6DD2B7695701E8.quest_subtitle: "Now that's handy!"
 	quest.0B6DD2B7695701E8.title: "Filters"
+	quest.0BCCDC7ADF2EAC83.title: "UHV Electric Pump"
+	quest.0BE8EC9D91096438.title: "Scandium-Doped Starweave Cable"
 	quest.0BEF54587019ECDE.quest_desc: ["Upgrade gems at the Gem Cutting Table with Rarity Materials from the Salvaging Table."]
 	quest.0BF76598CBBCAE88.quest_desc: ["Once you have UU Matter, there's little reason to use this."]
 	quest.0BF76598CBBCAE88.quest_subtitle: "This one needs no introduction"
 	quest.0C473BA50314C8E3.quest_subtitle: "A little extra of my own"
+	quest.0C641C7978DB924F.title: "Optical Gain Chip"
 	quest.0C74FCA74EF4D344.quest_desc: ["You're going to love this one. Trust me."]
 	quest.0C74FCA74EF4D344.quest_subtitle: "A little extra of my own"
+	quest.0C7B79DB88F98D22.title: "Photosensitive Ink"
 	quest.0CEC0A52028AD2B5.quest_desc: [
 		"This used to be one of the most dreaded machines in the pack."
 		"Back in 1.12, each face of the Inscriber accepted only specific inputs. Modern AE2 makes it much easier to automate."
 	]
+	quest.0D01ECB504AAC6D5.title: "Molecular Processor Assembly"
+	quest.0D181F3A01796396.title: "Germanosilicate Sol"
+	quest.0D386F4D13AC068D.title: "Laser Cavity Casing"
 	quest.0D3E50E4D651C2E6.quest_desc: [
 		"Steam power! That's a lot of stress capacity."
 		"A carpet duper makes a cheap, reliable fuel source for a Steam Engine, though it can cause a little lag. You could also try an infinite lava supply."
@@ -128,7 +178,11 @@
 		"You can also route the output into a subnet. Only send it straight to your main network if you have plenty of storage to spare!"
 	]
 	quest.0D6743BED532616B.quest_subtitle: "Room for everything... right?"
+	quest.0D6F8FE37C1F256E.title: "Magnetarium Ingot"
+	quest.0D75BD14F00608EE.title: "Fusion Magnet Casing MK III"
 	quest.0D82EBC15CA65CAF.quest_desc: ["Either Tungstate Dust or Scheelite Dust will do."]
+	quest.0DBB3A4FF95F3918.title: "Supported Palladium Catalyst Cartridge"
+	quest.0DE1171EC42D9F13.title: "Containerless Levitation Smelter"
 	quest.0E2053C67C3F0A78.quest_desc: ["Use a Reforging Table to reroll an item's affixes and an Augmenting Table to strengthen them. Both need fuel. The Simple Reforging Table only handles gear up to Rare. The full Reforging Table lifts that restriction."]
 	quest.0E2053C67C3F0A78.title: "Reforging and Augmenting"
 	quest.0E32B42DC04776AF.quest_desc: ["I know what you're after. Here you go."]
@@ -138,6 +192,9 @@
 	quest.0E6D5B08F3E544BE.quest_desc: ["Build a Quantum Ring and put one of a pair of Quantum Entangled Singularities in its Link Chamber. Put the other in your Wireless Terminal and install a Quantum Bridge Card. Now you have unlimited range and automatic charging!"]
 	quest.0E6D5B08F3E544BE.quest_subtitle: "Going the extra mile!"
 	quest.0E6D5B08F3E544BE.title: "Quantum Bridge Card"
+	quest.0ECF0A7F2774EE7F.title: "Hydroquinone"
+	quest.0ECFA8710FE6CF9D.title: "Vanadium-Molybdenum Catalyst Cartridge"
+	quest.0ED92D581A92EF9F.title: "Wafer Stage"
 	quest.0F0196BE5D7B731A.quest_desc: ["The Alloy Blast Smelter works here, too."]
 	quest.0F1DD7B29A63391D.quest_desc: ["Process &aPlatinum Group Sludge&f and &aAqua Regia&f in an HV Centrifuge to get Rarest Metal Mixture."]
 	quest.0F1DD7B29A63391D.quest_subtitle: "Welcome to Platinum Group Metals, Part 2!"
@@ -151,22 +208,30 @@
 	quest.102E54E2FA1F247E.quest_desc: ["Mix Ethanol and Sulfuric Acid in an MV Chemical Reactor to produce Ethylene."]
 	quest.102E54E2FA1F247E.quest_subtitle: "Ethanol doubles as fuel!"
 	quest.102E54E2FA1F247E.title: "Ethanol &f/ &aSulfuric Acid&f"
+	quest.10768D54B90A12DC.title: "Energy Control Casing MK I"
+	quest.10A285A67FFE3AD7.title: "Improved Superconductor Coil"
 	quest.10F6B2FB5047DE79.quest_desc: [
 		"Basic ME Glass Cable carries 8 channels."
 		"A network without an ME Controller supports up to 8 channels. That's exactly one glass cable's worth."
 		"Glass Cable doesn't show channel usage, so try to keep it to a minimum on large main networks."
 	]
 	quest.10F79991569391D7.quest_desc: ["Check the recipes before choosing a plastic. Some give you more boards per batch."]
+	quest.1102B68A3A6B9F23.title: "Magnetic Residue Dust"
+	quest.115E742AE5BBFDB2.title: "PEEK Gear"
 	quest.11AA54003982943F.quest_desc: ["&aNaquadah Alloy&f was the backbone of ZPM. Darmstadtium takes over in UV."]
 	quest.11AA54003982943F.quest_subtitle: "Your ticket to UV!"
 	quest.11AA54003982943F.title: "Darmstadtium Ingot"
 	quest.11CEC92350B16890.quest_subtitle: "More slots"
+	quest.11FD2E9DB9FA9805.title: "Flexible Component Workshop"
+	quest.122FAB7081BB2EE7.title: "UV Magnetic Confinement Coil"
+	quest.127596037B19B702.title: "Nonlinear Crystal Substrate"
 	quest.1288961C21ECC609.quest_desc: ["The more &9Enchanting Clues&r you have, the more enchantments the table reveals before you commit."]
 	quest.1288961C21ECC609.quest_subtitle: "A glimpse of the future"
 	quest.1298F6CCD965D1EF.quest_desc: ["Need a lot of XP? &aAncient Knowledge&r gives your XP gains a huge boost. Brew the potion with a &eBottle o' Enchanting&r. A master-level cleric is a great source of bottles. If you're tired of going through potions, turn one into a Potion Charm."]
 	quest.1298F6CCD965D1EF.quest_subtitle: "Level 200? That's a start."
 	quest.1298F6CCD965D1EF.title: "How to Get Lots of XP"
 	quest.12D44643B3D41A99.title: "Gold Plate"
+	quest.12EF2FF7A4F3D365.title: "Wafer Fabrication Center"
 	quest.1322E409CC3BC950.quest_desc: [
 		"An upgrade to the Distillery that recovers more fluid products from each batch."
 		""
@@ -178,14 +243,35 @@
 	quest.135A9F534DD9C6DE.quest_desc: ["You can make this with LV machines, but the MV Lathe recipe is easier."]
 	quest.135A9F534DD9C6DE.quest_subtitle: "LV or MV?"
 	quest.1365D4D6D4478D91.quest_subtitle: "A little extra of my own"
+	quest.138BA8C1503E11C5.title: "UEV Universal Circuit"
+	quest.13D512DBD5D23EED.title: "Objective Barrel"
 	quest.13F69B03F2EF5CBF.quest_desc: ["Used in HV power components, including HV &aEnergy Hatches&f."]
 	quest.13F69B03F2EF5CBF.quest_subtitle: "Finally!"
+	quest.1416FC120823570C.title: "Fusion Magnet Casing MK II"
+	quest.1424013DAD98584E.title: "Collimating Lens Block"
+	quest.14272B86CDAED878.title: "Laminar Flow Glass"
+	quest.143612B1770A7CE3.title: "Substitution and Polymerization Modules"
+	quest.1441EC5440BBA9D2.title: "Master Oscillator Laser"
+	quest.144E4C0FCB74CCF8.title: "Mu-Metal Shielding Casing"
+	quest.14A4EC44B711BFB5.title: "Germanium-Antimony-Tellurium Ingot"
+	quest.14C43100D46CDE18.title: "Rhenium and Tungsten-Rhenium"
+	quest.14D135980EC674FF.title: "Chemical Control Core"
+	quest.14FCF512A93EC100.title: "UEV Electric Pump"
+	quest.152CFDCFBF6E9B35.title: "Interference Writer"
+	quest.155D4712501C877A.title: "Piezoelectric Film"
+	quest.158604B6F36AE968.title: "Superconducting Magnetic Pole"
+	quest.15A2E79BE1562017.title: "Flexible Printed Circuit Board"
 	quest.15C34FCF37FCFE2C.quest_subtitle: "The MV superconductor!"
 	quest.15C44E3815DCD6EA.quest_subtitle: "You'll use this chemical all the time"
 	quest.15DD118FC9BB6BC9.quest_desc: ["You can make this with LV machines, but the MV Lathe recipe is easier."]
 	quest.15DD118FC9BB6BC9.quest_subtitle: "LV or MV?"
+	quest.16058E6725D2E310.title: "Laser Direct Writer"
 	quest.1616D90F0C49097D.quest_subtitle: "Mekanism's answer to the Andesite Casing"
+	quest.167DE4E8F114F027.title: "Chemical Display"
 	quest.16AD21DFC4EA8559.quest_desc: ["Electrolyze &aRhodium Sulfate&f in an MV Electrolyzer to obtain &aRhodium Dust&f."]
+	quest.16AE1EDBDC6FDB83.title: "Scandium Hydroxide Dust"
+	quest.16C59CC3D721492B.title: "Blister Copper Dust"
+	quest.16C94F95287AB6BE.title: "Flexible Circuit Board"
 	quest.173D398586C54565.quest_desc: ["Turn heat into huge amounts of steam, then feed it to a turbine to generate power."]
 	quest.173D398586C54565.quest_subtitle: "All industry boils down to boiling water!"
 	quest.173D398586C54565.title: "Thermoelectric Boiler"
@@ -199,6 +285,9 @@
 	]
 	quest.17B7E9C2F4F3A2E4.quest_subtitle: "One set of research, many Assembly Lines"
 	quest.183432E7C28DCEA9.quest_desc: ["Take your pick of the routes to &aRutile Dust&f. A renewable supply of &aBauxite Ore&f and the right processing line can give you all the &aRutile Dust&f you'll ever need."]
+	quest.186A3C850C2C8AAA.title: "UEV Field Generator"
+	quest.18876C24BB258DE9.title: "UEV Machine Hull"
+	quest.189A1C8CF3F3078D.title: "Electronic-Grade Solvent"
 	quest.19048B8ADA597648.quest_desc: [
 		"An ME Requester lets you set how much of each item to keep in stock."
 		"Manage all your requesters in one place with the ME Requester Terminal."
@@ -213,18 +302,26 @@
 	]
 	quest.190F514345A4A435.quest_subtitle: "Probably Biomass..."
 	quest.190F514345A4A435.title: "Take Your Pick"
+	quest.191A34E2A06481BA.title: "Acidic Zeolite Catalyst Cartridge"
 	quest.1945C937B3B16B03.quest_desc: ["These upgrades are ridiculously strong. With Beheading, you'll be swimming in Wither Skeleton Skulls in no time."]
 	quest.1945C937B3B16B03.title: "Mob Masher Upgrades"
+	quest.1950DBB9CBCFC5B9.title: "Optical-Grade Ceria Dust"
 	quest.1996DD7268C757CD.quest_desc: [
 		"Driving this many crafters can overstress your system. Slow them down for the craft, then disconnect them once they're done."
 		""
 		"&6By the way, if you turn the speed all the way down to 1 RPM...&r"
 	]
 	quest.1996DD7268C757CD.quest_subtitle: "A very fancy crafting table"
+	quest.19A6FA2EB44F4F18.title: "Laser Gain Rod"
 	quest.19CE349609E8E732.quest_subtitle: "The IV superconductor"
 	quest.19F9B01F64875552.quest_desc: ["Never underestimate the power of an extra hand."]
+	quest.19F9C07533EA0CCC.title: "Optical Quartz Glass and Isolation Casings"
+	quest.1A0010C6B1661556.title: "Precision Servo Casing"
+	quest.1A05ACE602617945.title: "Ferroelectric Memory Array"
+	quest.1A19D532ACB6AA57.title: "Barium Cuprate Dust"
 	quest.1A420543054362B5.quest_subtitle: "Tier 4 coils"
 	quest.1A420543054362B5.title: "RTM Alloy Coil Block"
+	quest.1A4AA92FBE922640.title: "UHV Magnetic Confinement Coil"
 	quest.1A6E684A82BC477B.quest_desc: ["Hello there! Welcome to Mekanism."]
 	quest.1A882C54D81B9F08.quest_desc: ["Use it to crack fuels for further processing."]
 	quest.1A882C54D81B9F08.quest_subtitle: "Fuel processing"
@@ -233,8 +330,10 @@
 	quest.1AB6865A75EAD81E.title: "Trinium Coil Block"
 	quest.1AC41AF66CD9D22D.quest_desc: ["A versatile machine that mixes items and fluids."]
 	quest.1AC41AF66CD9D22D.quest_subtitle: "Mix it all together!"
+	quest.1B90127D03D06481.title: "Molecular Processor"
 	quest.1BDC0AA4E8BF547A.quest_desc: ["Red Steel makes durable tools."]
 	quest.1BDC0AA4E8BF547A.quest_subtitle: "Tools that last!"
+	quest.1C2829A2906506AA.title: "Optical Passthrough Hatch"
 	quest.1C29BB6AE5EC9F9A.quest_desc: [
 		"&n&l&6Avoid building multiblocks across chunk borders! Press F3+G to see the borders.&r&r&r"
 		" "
@@ -249,32 +348,47 @@
 		"• &aCoils&r — Some multiblocks need coils. Upgrading them can unlock new recipes or improve efficiency."
 	]
 	quest.1C29BB6AE5EC9F9A.quest_subtitle: "A GregTech hallmark"
+	quest.1C6D7019AF9F2CF4.title: "Frequency Conversion Tower"
+	quest.1C7BF3B3EC1F4749.title: "Active Photonic Chip"
+	quest.1C929D0A6A473F65.title: "UEV Sensor"
 	quest.1CCCD8C2F41DAC9D.quest_desc: ["An alternative to your original MV circuit. Either one will work."]
 	quest.1CCCD8C2F41DAC9D.quest_subtitle: "Your second MV circuit!"
+	quest.1CDC553064C30DF8.title: "Bauxite Slag"
 	quest.1D0A7A3751610ADB.quest_desc: [
 		"A Large Water Wheel provides twice the stress capacity of a regular Water Wheel."
 		"To stack several wheels, line them up and let water flow down the middle column."
 		"&4Go easy on the water wheels! Rendering a huge stack of them can really hurt your frame rate.&r"
 	]
+	quest.1D1237B7822343B9.title: "Silicon-Germanium Ingot"
 	quest.1D33BD3CBB4CEE32.quest_desc: ["Surprise! There's a little treasure hidden here."]
 	quest.1D33BD3CBB4CEE32.quest_subtitle: "The HV superconductor"
+	quest.1D79D13A08998581.title: "Optical Interconnect Wafer"
 	quest.1DAB9657C50B80DA.quest_desc: [
 		"This wire loses 0 EU per block."
 		""
 		"Each voltage tier has a superconductor. They're usually tricky to make, but carry more amps than ordinary wires of the same size. Even this 1x wire is rated for 2 A."
 	]
 	quest.1DAB9657C50B80DA.quest_subtitle: "The LV superconductor!"
+	quest.1E0F0C460E707D02.title: "Ceria Filter Cake"
 	quest.1E16D0AEF38CBF0A.quest_desc: ["Now you have a cheaper recipe for Andesite Alloy."]
 	quest.1E16D0AEF38CBF0A.quest_subtitle: "A little mixing works wonders"
 	quest.1E1F0F68C27D3891.quest_desc: ["Now you can use a Laser Engraver to make these."]
+	quest.1EB069942F7B48B0.title: "Desilicated Residue Dust"
+	quest.1EE472DE09C55DC0.title: "UHV Parallel Control Hatch"
 	quest.1F3542B8DFEE6673.quest_desc: ["You'll need this for &aChromium Dust&f and more."]
 	quest.1F3542B8DFEE6673.quest_subtitle: "MV recipes!"
 	quest.1F5B540E64CD03A5.quest_desc: ["Break compounds down into their constituent elements."]
 	quest.1F5B540E64CD03A5.quest_subtitle: "Separate the elements!"
+	quest.1F64C41EA3A66B17.title: "Aluminium-Scandium Alloy Ingot"
 	quest.1F7A4844055062D6.quest_desc: ["Your go-to cable for ULV."]
+	quest.1F7C0B146D052538.title: "Tantalum Hafnium Carbide Ingot"
+	quest.1F81082CADF0D603.title: "Caesium Chloride Dust"
 	quest.1F9A279E82A19C1C.quest_subtitle: "More features"
 	quest.1FBD824942406949.quest_desc: ["I didn't know a machine could go this fast!"]
 	quest.1FBD824942406949.quest_subtitle: "A little extra of my own"
+	quest.1FE2D55108344065.title: "Aramid Fiber"
+	quest.20423A2569BE1D16.title: "Molecular CPU Chip"
+	quest.207924709541E88E.title: "Superconducting Magnetic Hall"
 	quest.208C5D2253FE0AD8.quest_desc: [
 		"A versatile machine. Start by using it to make rubber more efficiently."
 		" "
@@ -293,7 +407,11 @@
 		"&4Always set the ME Storage Bus to accept only water! The Sink can void any other fluid the network sends to it.&r"
 	]
 	quest.2128BF1819912593.quest_subtitle: "All hail the Sink"
+	quest.215AEFB56914BA28.title: "Titanium-Magnesium Catalyst Cartridge"
+	quest.21DE9DFAF0504AAE.title: "Molecular Processor Mainframe"
+	quest.2231D564921CDE4C.title: "Cleanroom Lithography Casing"
 	quest.224E8D06C863A945.quest_desc: ["Create is a tech mod, after all. Of course it has its own alloy."]
+	quest.225B6B0C65C57192.title: "Magnetarium Hydroxide Dust"
 	quest.229A5D692E83A1D6.quest_desc: [
 		"Each face supplies 32 channels, exactly enough to fill a Dense Cable."
 		"You can build a larger controller by placing controller blocks together. Press G for the guide or check the Ponder scene."
@@ -304,16 +422,27 @@
 	quest.22ABDBEDCF25DCBC.quest_desc: ["A Deployer has an inventory, too. Think back to the Metallurgic Infuser. Can you automate this the same way?"]
 	quest.22D56C9FF38C8532.quest_desc: ["Compacting Drawers hold more by default and save you a few autocrafting steps by packing and unpacking materials for you."]
 	quest.22D56C9FF38C8532.title: "Compact and Clever"
+	quest.2315E7291FC7B815.title: "Fusion Monitor Panel"
+	quest.23582B86E61257BA.title: "Magnetarium Concentrate Dust"
+	quest.23632FA0D698702E.title: "Iris Diaphragm"
+	quest.2367FD5099EB2AEE.title: "Nd:YAG Crystal Feedstock"
+	quest.23AC2E7DE53B45CC.title: "Ferroelectric Copolymer"
+	quest.23D577E452044806.title: "Superconducting Busbar MK III"
 	quest.23E8354ADCDC88E7.quest_desc: [
 		"A thousand years may pass before we see another engineer like you."
 		"This time, research a &aWetware Processor Supercomputer&r. Bring a blank Data Module, supply &b96 CWU/t&r and put the result in the Data Bank. If one HPCA can't keep up, try a Network Switch."
 	]
 	quest.23E8354ADCDC88E7.quest_subtitle: "A UHV circuit!"
+	quest.23EF82012379FB28.title: "Phase Silicide Ingot"
+	quest.23F912AB902C67CB.title: "UEV Emitter"
+	quest.24131ADDCDD161A5.title: "UHV Voltage Coil"
 	quest.244D74FEB451032F.quest_desc: [
 		"&6WHAT IS THIS??&r"
 		"Build one and see for yourself. Once it's running, you'll have more resources than you know what to do with!"
 	]
 	quest.244D74FEB451032F.quest_subtitle: "A little extra of my own"
+	quest.24777E3EA1609F03.title: "Tellurium Dust"
+	quest.24BBA40C813866AE.title: "Molecular CPU and Memory Controller Photomasks"
 	quest.24DA696F5C7EAE82.quest_desc: [
 		"Craft &aData Orbs&r in a Circuit Assembler inside a Cleanroom. Your first orb goes into the Data Bank recipe. Make some more blank ones for the Research Station later."
 		"Just like a Data Stick, a Data Orb containing research can go straight into the Assembly Line's Data Access Hatch."
@@ -323,6 +452,8 @@
 		"Only &aFlawless&r Budding Certus Quartz grows crystals indefinitely. Mining the block degrades it, even with Silk Touch."
 		"Use a Cardboard Box from Mekanism to move it safely."
 	]
+	quest.24ECBF15F2844EB7.title: "Annealed Photonic Wafer"
+	quest.251FBC291EF407BC.title: "Counterflow Heat Exchanger"
 	quest.2553CC6E207059F9.quest_desc: [
 		"Scan a LuV Electric Motor and a blank Data Stick in an IV Scanner to unlock the ZPM Electric Motor. You'll need these motors for both the Research Station and the Object Holder."
 		"&eHaven't researched the ZPM Energy Hatch yet?&r Fit two regular LuV Energy Hatches on the Assembly Line. Supply a full 4 A of LuV power to run the 100,000 EU/t recipe."
@@ -330,6 +461,7 @@
 	quest.2553CC6E207059F9.quest_subtitle: "The Scanner still has work to do"
 	quest.25592128DA52C5EC.quest_desc: ["There are several sources of &aMagnesium Dust&f. &aMagnesite Ore&f is one of them."]
 	quest.25718934B8D077E1.title: "Stack 'Em High!"
+	quest.2593B6E473C5D84C.title: "Energy Cluster"
 	quest.2595291E7F1986B9.quest_subtitle: "A LuV circuit!"
 	quest.25A15E2B90D543F5.quest_desc: ["Your go-to cable for LV."]
 	quest.25C33E785EC44039.quest_subtitle: "Incredibly powerful, with plenty of upgrades"
@@ -342,6 +474,10 @@
 		"Two networks can each act as a subnet for the other."
 		"Consider setting the Storage Bus to read-only if you only need to extract items."
 	]
+	quest.261ED8D782DAA075.title: "Selenium Dust"
+	quest.2682F8577540366F.title: "Organic Semiconductor Wafer"
+	quest.2693447E058F2E6B.title: "Polished Lanthanum Glass"
+	quest.26B5176E193AD015.title: "Annealing Hearth Block"
 	quest.26BEC7B5B22F0B50.quest_subtitle: "One step further!"
 	quest.26F2A976BAF26550.quest_desc: [
 		"Load patterns into machines thousands of blocks away without leaving home."
@@ -351,7 +487,10 @@
 	quest.274EAF591D19401A.title: "Iron Plate"
 	quest.276908A9D2164BEB.quest_desc: ["You'll probably want more than one of these... Or just place an order and speed things up with a Time Bottle. Your call!"]
 	quest.276908A9D2164BEB.quest_subtitle: "Even more power!"
+	quest.278B89611F71F309.title: "UEV Dynamo Hatch"
 	quest.27922E4D65A23691.quest_subtitle: "A little extra of my own"
+	quest.2794331D0B20D840.title: "Barium Sulfide Dust"
+	quest.279522720181EF81.title: "Gadolinium Barium Cuprate (Gd-211)"
 	quest.27A223A19DD5CD7F.quest_desc: [
 		"Congratulations! You've finished the first half of the pack. Isn't that little Fumo adorable?"
 		""
@@ -360,6 +499,10 @@
 		"Still hungry for more? Take on the final boss of tech mods, &dGregTech&r. This time, planning entire production lines matters just as much as automating individual recipes!"
 	]
 	quest.27A223A19DD5CD7F.title: "Is That It?"
+	quest.2815A0BDCBAE3101.title: "UEV Machine Casing"
+	quest.281980DEDF28E454.title: "Starweave Cermet Ingot"
+	quest.283892F475301659.title: "UHV Machine Hull"
+	quest.2842B5EA060AB974.title: "Zirconia Ceramic Dust"
 	quest.2855EFA35F3FE489.quest_desc: [
 		"The number of Fission Fuel Assemblies sets the maximum burn rate. Increase it gradually. If your water supply falls behind, the reactor can &4explode&r! A full steam tank won't blow it up, but a full waste tank will leak radiation."
 		"-------------------------"
@@ -371,25 +514,42 @@
 	quest.2855EFA35F3FE489.title: "Fission Reactor"
 	quest.2881CD1C84B25053.quest_desc: ["Stack enough Netherite Upgrades and you can hit the 32-bit integer limit!"]
 	quest.2881CD1C84B25053.title: "Drawer Upgrades"
+	quest.28D0E5F443A9897B.title: "Zinc Selenide Dust"
+	quest.28DEEF8A9228AB6E.title: "Blended Extractant"
 	quest.296B91A686E5F92A.quest_desc: [
 		"Pair it with an Annihilation Plane for a steady supply of Certus Quartz. You can even enchant the plane with Fortune."
 		"To harvest only fully grown clusters, check out the Annihilation Plane's Ponder scene."
 	]
+	quest.296DCFE24A3BBC05.title: "Starweave Ingot"
+	quest.29B135B1C18CDDCD.title: "Large Fusion Reactor"
+	quest.2A03C128CF73F07E.title: "Kinematic Mirror Mount"
+	quest.2A0A4065086E41A4.title: "Photonic Circuit Photomask"
+	quest.2A568DD34E81F477.title: "Gd-211 Precursor"
 	quest.2A605BE1E490C48A.quest_subtitle: "When in doubt, try quantum mechanics"
+	quest.2AC086A1229C59FD.title: "Molecular Cyclization Module"
 	quest.2AD0DA7B8666BFC6.quest_desc: [
 		"Smelt Manganese Phosphide Dust in an EBF running at MV to make Manganese Phosphide Ingots."
 		""
 		"You'll mainly use these ingots to make LV superconducting wire."
 	]
+	quest.2AE3ACB3C878D354.title: "Scandium Dust"
 	quest.2AFA60FE68FB6524.quest_desc: ["Some machines accept ingredients but can't eject their products. An Import Bus pulls items out of the attached inventory and into the network."]
+	quest.2B033B4B9C22AF36.title: "Laser Pump Ring"
+	quest.2B1D2FEDB553F84F.title: "Polyimide Foil"
+	quest.2B4E27BC4C4E6103.title: "Superconducting Magnet"
+	quest.2B776864704255D5.title: "Heavy Rare Earth Sludge"
 	quest.2B77DA9F12C9BD72.quest_desc: ["Slice this wafer in an MV Cutter to get &aULPIC Chips&f."]
 	quest.2B77DA9F12C9BD72.quest_subtitle: "It has one job..."
+	quest.2B78421108C92DB3.title: "Hastelloy E-20"
+	quest.2B974AF59143F2FF.title: "4-Chlorobenzoyl Chloride"
+	quest.2BC07730BA81046A.title: "Crystal Oven Mount"
 	quest.2C18B38F049CBE26.title: "The Simplest Way to Transmit Rotation"
 	quest.2C30C70AE52F2100.quest_desc: [
 		"Replace a grate on the side of the Assembly Line with a &aData Access Hatch&r. Insert a Data Stick containing the research."
 		"&7A Basic Data Access Hatch works too. I'd go straight for the standard EV one, since you'll need it later to research the Data Bank.&r"
 	]
 	quest.2C30C70AE52F2100.quest_subtitle: "Give your Assembly Line a card reader"
+	quest.2C6232169543409E.title: "Empty Catalyst Cartridge"
 	quest.2CAB7DC12F80392D.quest_desc: ["Press ingots into plates. This works for GregTech plates, too."]
 	quest.2CAB7DC12F80392D.quest_subtitle: "Clang!"
 	quest.2CDAB27169E87FA9.quest_desc: [
@@ -399,6 +559,7 @@
 	]
 	quest.2CDAB27169E87FA9.quest_subtitle: "A shelf for every occasion"
 	quest.2CDAB27169E87FA9.title: "Level 100 Enchanting"
+	quest.2CF17A975816C8F4.title: "Cryogenic Insulation Casing"
 	quest.2CF2BCD87A6B3B90.quest_desc: ["Different lenses let you engrave different patterns. You can reuse the lenses."]
 	quest.2CF2BCD87A6B3B90.quest_subtitle: "21 different lenses!"
 	quest.2D3AC686CE6911BB.quest_desc: ["You'll need an EV Cutter for this."]
@@ -412,8 +573,15 @@
 	]
 	quest.2D5F4D4F39DF2C43.quest_subtitle: "Your ticket to MV!"
 	quest.2D9AC6CAD38E496D.quest_desc: ["I changed the recipe to use Nickel Plates so you can't sneak into GregTech before finishing Fishbig."]
+	quest.2DA0A91A343AB7D7.title: "Energy Module"
+	quest.2DADE681E338B7AA.title: "Photosensitive Cadmium Sulfide Dust"
+	quest.2DDDCF577866D5C8.title: "Beam Steering, Splitting and Collimation"
+	quest.2DF4BD42ED8A4B2D.title: "Gaussmeter"
 	quest.2E580D5EA2686C57.title: "Twice as Fast"
 	quest.2E5A3DF3471C4D38.quest_desc: ["If you've got an Alloy Blast Smelter, I'd use it for your high-speed steel."]
+	quest.2E61F0767C94E68E.title: "Electromagnetic Shielding Glass"
+	quest.2E622FB62C4C1D10.title: "Optical Interconnect Photomask and Mask Hatch"
+	quest.2E67D371DD382E35.title: "UEV Electric Piston"
 	quest.2E71296125E3F77E.quest_desc: ["Use a List Filter to sort items at the end of a Sequenced Assembly line. Send finished products out and let a Mechanical Arm carry everything else back to the start."]
 	quest.2E71296125E3F77E.quest_subtitle: "Pick it up, put it down"
 	quest.2E856EE8B0277452.quest_desc: [
@@ -422,17 +590,27 @@
 		"A Sterile Cleanroom can't run recipes that require a regular Cleanroom. Keep a separate room for those recipes, or fit your existing multiblocks with Cleaning Maintenance Hatches."
 	]
 	quest.2E856EE8B0277452.title: "Sterile Cleanroom"
+	quest.2EA2DB864F9F0848.title: "Photoactivated Magnetarium Leachate"
+	quest.2EABD58BC15FDBA2.title: "Gadolinium Gallium Garnet Dust"
+	quest.2EC511A7D47FF393.title: "Grating Coupler"
 	quest.2EF9C3B875214551.quest_desc: [
 		"Use Hydrogen in a LuV &aFusion Reactor&f to produce molten Europium."
 		"Yes, it's slow. That's fusion for you."
 	]
 	quest.2EF9C3B875214551.quest_subtitle: "LuV &aFusion Reactor&f!"
+	quest.2F12CA2B4595068C.title: "UHV Field Generator"
+	quest.2F51452B503DF206.title: "Terephthalaldehyde"
+	quest.2F620D70934626B5.title: "Memory Controller Wafer"
+	quest.2F7D3C1C9636034B.title: "Silver-Zirconium Copper Ingot"
 	quest.2F832B5B847C996A.quest_desc: [
 		"Link nearby drawers to the controller wirelessly."
 		""
 		"Put a single ME Storage Bus on the controller to access everything in those drawers."
 	]
+	quest.2FC38F5EAAB70F42.title: "Infrared Focus Ring"
+	quest.2FE8AC1C4876621E.title: "Magnetic Control Hatch"
 	quest.30624DE52422E491.quest_desc: ["Stick it in and let it rip!"]
+	quest.30768D9C9BDF5314.title: "18-Crown-6"
 	quest.30B882502304E764.quest_desc: [
 		"Some hand tools let you configure machines and connections directly in the world. These are the three you'll reach for most often."
 		""
@@ -445,8 +623,16 @@
 	quest.30DB1841A2ED0AB0.quest_subtitle: "Still easier than Immersive Engineering"
 	quest.30DB1841A2ED0AB0.title: "Steel Ingot"
 	quest.312DD80458A4A276.quest_desc: ["Yes, I hate sandpaper too!"]
+	quest.315C635A39F73F43.title: "Photodetector Film"
+	quest.31C21B8D9D45E7CD.title: "Conductive Ink"
+	quest.31E355EF2AE0171F.title: "Bismuth Telluride Ingot"
+	quest.3254A87310C0FAD5.title: "Starweave Cermet Blend"
+	quest.329F2E14303628E9.title: "Motorized Filter Wheel"
+	quest.32A673D7CD9B62B2.title: "Laser Zone Refiner"
 	quest.32C2CF87C7C52797.quest_desc: ["Some &aHot Ingots&f can only be cooled in a &aVacuum Freezer&f."]
 	quest.32C2CF87C7C52797.quest_subtitle: "My very own walk-in freezer"
+	quest.32E4F86D19C81BF6.title: "Zirconium-Hafnium Leachate"
+	quest.3345F114C409F097.title: "Insulated Cryogenic Chamber Casing"
 	quest.3349066815B39B6D.quest_desc: ["I've added a Deployer recipe to make this easier to automate. &eThe Obsidian isn't consumed.&r"]
 	quest.3390A9AFCDCD678B.quest_desc: ["This is where you'll get your first GregTech ores. Later, you can use the Ore Replicator to make more in no time."]
 	quest.33913FF40E625A95.quest_desc: ["Handle both items and fluids through a single input or output."]
@@ -454,12 +640,20 @@
 	quest.33913FF40E625A95.title: "Dual Hatches"
 	quest.339A86FBCABDCCD8.quest_desc: ["Just as you did going from LV to MV, use two MV &aEnergy Hatches&f to make your first components that require HV power."]
 	quest.339A86FBCABDCCD8.quest_subtitle: "More power!"
+	quest.33A706B4CA975E75.title: "Laser Annealing Furnace"
+	quest.33F290BC9F101CBF.title: "Dichroic Splitter Mirror"
+	quest.340614C65209BF27.title: "Eclipse Steel Ingot"
 	quest.3422A397FA4B23FC.quest_desc: ["This upgrade gives you one perfect overclock when smelting Aluminium and Stainless Steel."]
 	quest.3422A397FA4B23FC.quest_subtitle: "Tier 3 coils"
 	quest.3422A397FA4B23FC.title: "Nichrome Coil Block"
+	quest.342EBB17C9EC8318.title: "Hafnium High-Entropy Alloy Ingot"
+	quest.343AB313D7740176.title: "Cooled Beam Dump"
 	quest.3507EA164E8604ED.quest_desc: ["Bring on the LuV recipes!"]
 	quest.350D973669D51FFB.quest_desc: ["A little slow? It's already three times as fast as it used to be! I cut the recipe time to a third of the original."]
 	quest.350D973669D51FFB.quest_subtitle: "Your first silicon boule"
+	quest.3531EA4527EFAB76.title: "Patterned Photonic Wafer"
+	quest.353D02B3FEDA5697.title: "Molecular Cleavage Module"
+	quest.3542B82F2A86698C.title: "Heat-Resistant Quartz Observation Window"
 	quest.3572CE7FB88DFD07.quest_desc: ["A second HV circuit that works in place of the original."]
 	quest.3572CE7FB88DFD07.quest_subtitle: "Your second HV circuit!"
 	quest.35C12308F0C988AD.quest_desc: [
@@ -470,55 +664,99 @@
 	quest.35C12308F0C988AD.quest_subtitle: "The speed speaks for itself"
 	quest.35C12308F0C988AD.title: "Assembler Matrix"
 	quest.35D3D3F509FFCCE9.quest_subtitle: "Free supplies! Come back for more anytime."
+	quest.360A7281220BD3B3.title: "Photochemical Reaction Module"
+	quest.361ADAACA5446A53.title: "Photoresist"
+	quest.363F838A1AB8D647.title: "UHV Energy Hatch"
 	quest.36520C3E95C8473D.quest_desc: [
 		"Make sure the Laser Amplifier is set to redstone control!"
 		"Let it charge, then release all that energy in one powerful laser pulse to ignite the reactor. A steady trickle won't do it."
 	]
 	quest.3657543ECEDCB85F.quest_desc: ["You can take a shortcut with Mekanism's Osmium."]
+	quest.366D16CFFC61511E.title: "Fluororubber Ring"
 	quest.36AA6EDFF78F09EE.quest_desc: ["A lifesaver while you're still crafting everything by hand."]
 	quest.36AA6EDFF78F09EE.quest_subtitle: "A pocket-sized ME system"
 	quest.36CBB619AAF9E602.quest_desc: ["Crafting Co-Processing Units let a CPU send ingredients to more Pattern Providers at once."]
 	quest.36CBB619AAF9E602.title: "Faster Autocrafting"
+	quest.36D0C78999B97FEF.title: "Poled Lithium Niobate Wafer"
+	quest.374A4531BBA0594A.title: "Photonic Wafer Blank"
 	quest.37689DBAFDC02560.quest_desc: ["In stock GTM, you'd have to wait until much later for this!"]
 	quest.37689DBAFDC02560.quest_subtitle: "Well, that Cleanroom had a short career"
 	quest.377CC8E30A1550F4.quest_desc: ["Don't feel like using Creative Mode and a Debug Stick to make a string farm? Fair enough. You can right-click wool, can't you?"]
+	quest.3789BEEC0670BE86.title: "Gadolinium Dust"
+	quest.37E525AFE2167812.title: "Scandium Oxide Dust"
 	quest.382DCC6ADA3C7EEE.quest_desc: [
 		"Are we sure that's an 80% chance? Come on..."
 		"I've added a more expensive recipe with a guaranteed output. Set up a belt and carry the unfinished parts back to the start by hand for your first batch."
 	]
 	quest.382DCC6ADA3C7EEE.quest_subtitle: "My one true nemesis"
+	quest.3834C6DEB86EFED1.title: "Energy Control Casing MK II"
 	quest.38DD1E4DA3C3CAEE.quest_desc: ["More powerful tools for configuring P2P tunnels."]
+	quest.3940446AA752F33E.title: "Barium Carbonate Dust"
+	quest.395BE8ACD0BD3896.title: "Fusion Magnet Casing"
+	quest.39828C6390701D85.title: "Optical Interconnect Chip"
 	quest.399F1F8958F53880.quest_desc: [
 		"Of course Create has its own logistics system."
 		"There's something magical about watching items ride down a conveyor belt, isn't there?"
 	]
 	quest.399F1F8958F53880.title: "Basic Logistics"
+	quest.39B8DF638C17ACA1.title: "Starweave Cermet Coil"
+	quest.39F7A57BB3F76F84.title: "Caesium Dust"
+	quest.39F84A7BBC772A71.title: "UEV Conveyor Module"
+	quest.3A4167F5C9B9C7D7.title: "UHV Dynamo Hatch"
 	quest.3A5709DAFAE0FF42.quest_desc: ["The highest-tier Energy Hatch in the pack."]
+	quest.3A64B7406B3B92A7.title: "Optical Breadboard"
+	quest.3ADE90C00B4936A7.title: "Memory Controller Chip"
+	quest.3B2CE288BA2B41D6.title: "Rubidium Dust"
+	quest.3B379D3EB4CB635B.title: "UHV Robot Arms and Drive Components"
+	quest.3B88E99D5CB0BFB5.title: "Superconducting Busbar MK II"
+	quest.3B9753CE9E560673.title: "Printed SMD Components"
 	quest.3BA2B51304799AB3.quest_desc: ["A bit of a pain... At this point, the Sifter is your only option."]
+	quest.3BB85070128060D5.title: "Wafer Dicing Head"
+	quest.3BBBE3FC061A9597.title: "Everburn Alloy Ingot"
+	quest.3BC31ACB575E87D6.title: "UEV Energy Hatch"
 	quest.3BC8C4F55DFDC04F.quest_subtitle: "Another little extra of my own"
+	quest.3BD45210C736394D.title: "Germanium Tetrachloride"
 	quest.3C065971109F7461.quest_desc: [
 		"Dense Cable carries 32 channels."
 		"Small parts won't attach to it directly. Branch off with a regular cable such as Smart Cable first. Dense Cable can be dyed, too."
 	]
 	quest.3C065971109F7461.title: "More Channels"
+	quest.3C8DCECB26543003.title: "Aluminium Scandium Nitride Dust"
 	quest.3C97B2BEF5077424.quest_desc: [
 		"As Stainless Steel was to HV, so &aTitanium&f is to EV."
 		"Keep the Magnesium Chloride Dust. React it with Sodium to recover Magnesium Dust, then electrolyze the resulting salt to recover Chlorine and recycle the Sodium."
 	]
 	quest.3C97B2BEF5077424.quest_subtitle: "Your ticket to EV!"
+	quest.3C9CF96D63EEB4EB.title: "Near-Ultraviolet Nonlinear Crystal"
+	quest.3CAE9B08B4DA3903.title: "UHV Electric Motor"
+	quest.3CC0BA68FDD70CF7.title: "Thiophene"
 	quest.3CD0D47FA71D3296.quest_desc: ["Install this cover on a machine to speed it up. Powerful, but expensive!"]
 	quest.3CD0D47FA71D3296.quest_subtitle: "Yet another little extra of my own"
+	quest.3CDAFBD87C849DE7.title: "Visible Nonlinear Crystal"
 	quest.3CDC3EAE65FC8187.quest_desc: [
 		"A compact layout can eliminate pipes entirely. Auto-eject, auto-eject, auto-eject!"
 		""
 		"&lImportant! Install &aChemical Upgrades&r&l in the Chemical Dissolution Chamber to save Sulfuric Acid.&r For a better yield, process Fluorite Blocks instead of individual pieces of Fluorite. An &aME Requester&r can keep a buffer of minerals in stock."
 	]
+	quest.3D1FFBE5F39983FE.title: "Rubidium Chloride Dust"
 	quest.3D3941BB7C422074.quest_subtitle: "No more recipes getting mixed up"
+	quest.3D58A296071FE810.title: "Magnetic Pole Face"
+	quest.3D809354CA4A9612.title: "Magnetarium Oxide Dust"
+	quest.3DEF2AFA0183A704.title: "Infrared Nonlinear Crystal"
 	quest.3DF052A6A53A7A38.quest_desc: ["Your first step into wireless power!"]
+	quest.3E383131FFC6813F.title: "Aluminium Scandium Nitride Plate"
+	quest.3E39887395512A81.title: "Projection Stepper"
 	quest.3E79410678FADD80.quest_desc: ["Use different lenses in an MV Laser Engraver to turn Silicon Wafers into a variety of patterned wafers."]
+	quest.3EA9775F8C8F4311.title: "ADR Stroke Signal Hatch"
+	quest.3ECC5BBD9153E5CD.title: "UEV Voltage Coil"
+	quest.3ECCD0456666F775.title: "Tellurium Dioxide Dust"
+	quest.3F31316F938564C9.title: "Optical Frame"
+	quest.3F71EDEE5D9A8B95.title: "Germanium Dust"
 	quest.3F81A5891D96CA90.quest_desc: ["Keep some of these wafers for making HPIC Wafers in IV."]
 	quest.3F81A5891D96CA90.quest_subtitle: "HV in a Cleanroom!"
 	quest.3F8975BACD11EE13.title: "Advanced Upgrades"
+	quest.3FC8FC72D213CDFE.title: "Light Rare Earth Sludge"
+	quest.3FCBAA2450D0A587.title: "Mu-Metal Ingot"
 	quest.3FE90EA2A86873A7.quest_desc: ["Use items on a spawner to change how it works. A &b&2Frontiersman's Spawner Upgrade Rune&r improves its base stats. For a fully upgraded mob farm, see the spawner setup in &3Handy Items&r."]
 	quest.3FE90EA2A86873A7.quest_subtitle: "Try a rune on your spawner"
 	quest.3FE90EA2A86873A7.title: "Upgrading Spawners"
@@ -1184,13 +1422,7 @@
 	quest.7EB1F193B7209E93.quest_subtitle: "Give your ME drives a break"
 	quest.7EF50FE86CEF16A6.quest_desc: ["This powerhouse gets perfect overclocks!"]
 	quest.7EF50FE86CEF16A6.quest_subtitle: "A must-have!"
-	quest.7F52419274BB28BC.quest_desc: [
-		"About 2.5 million days. That's nearly 7,000 years."
-		""
-		"&cCongratulations! You've completed Starter For Technology!&r"
-		"&cYou've earned your place among the best tech mod players!&r"
-	]
-	quest.7F52419274BB28BC.quest_subtitle: "Fill it up and you've beaten Minecraft"
+	quest.7F52419274BB28BC.title: "Ultimate Battery"
 	quest.7F80D9BEA0CC364B.quest_desc: [
 		"Can you really call it living if you've never used a chisel?"
 		""
