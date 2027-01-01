@@ -1,0 +1,1675 @@
+{
+	default_hide_dependency_lines: false
+	default_min_width: 300
+	default_quest_shape: "hexagon"
+	filename: "uev_age"
+	group: "61EDD3C43D8B90FF"
+	id: "3E443A8C502925C6"
+	images: [ ]
+	order_index: 10
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"24ECBF15F2844EB7"
+				"12EF2FF7A4F3D365"
+			]
+			id: "1C7BF3B3EC1F4749"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "16ABE75699452C76"
+				item: { count: 1, id: "sftcore:active_photonic_chip" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3531EA4527EFAB76"]
+			id: "24ECBF15F2844EB7"
+			tasks: [{
+				id: "31BB0780D5FD45A9"
+				item: { count: 1, id: "sftcore:annealed_photonic_wafer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"374A4531BBA0594A"
+				"16058E6725D2E310"
+			]
+			id: "3531EA4527EFAB76"
+			tasks: [{
+				id: "042CE56EC3BB30F9"
+				item: { count: 1, id: "sftcore:patterned_photonic_wafer" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3531EA4527EFAB76"]
+			id: "2A0A4065086E41A4"
+			optional: true
+			tasks: [{
+				id: "193D2ECDD5FA4A22"
+				item: { count: 1, id: "sftcore:photonic_circuit_photomask" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"2EC511A7D47FF393"
+				"0C641C7978DB924F"
+				"315C635A39F73F43"
+			]
+			id: "374A4531BBA0594A"
+			tasks: [{
+				id: "33C3771D2A019C4C"
+				item: { count: 1, id: "sftcore:photonic_wafer_blank" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"21DE9DFAF0504AAE"
+				"0A6B285AE7C2A4BF"
+				"2AE3ACB3C878D354"
+			]
+			id: "2B78421108C92DB3"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "3C26D1CB4AA89E4E"
+				item: { count: 1, id: "sftcore:hastelloy_e_20_ingot" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"21DE9DFAF0504AAE"
+				"296DCFE24A3BBC05"
+				"2AE3ACB3C878D354"
+			]
+			id: "09C99DFF358BFDB9"
+			tasks: [{
+				id: "1EF410EC74C466FC"
+				item: { count: 1, id: "sftcore:scandium_starweave_ingot" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["09C99DFF358BFDB9"]
+			id: "0BE8EC9D91096438"
+			tasks: [{
+				id: "074F4F9DB55AA85A"
+				item: { count: 1, id: "sftcore:scandium_starweave_single_cable" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2B78421108C92DB3"]
+			id: "2815A0BDCBAE3101"
+			tasks: [{
+				id: "39C106D2A2D92472"
+				item: { count: 1, id: "gtceu:uev_machine_casing" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"0BE8EC9D91096438"
+				"2815A0BDCBAE3101"
+			]
+			id: "18876C24BB258DE9"
+			tasks: [{
+				id: "05A3A9CFDE05BBC5"
+				item: { count: 1, id: "gtceu:uev_machine_hull" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"18876C24BB258DE9"
+				"363F838A1AB8D647"
+				"31E355EF2AE0171F"
+			]
+			id: "3BC31ACB575E87D6"
+			tasks: [{
+				id: "0116AC0F56C4F509"
+				item: { count: 1, id: "gtceu:uev_energy_input_hatch" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"18876C24BB258DE9"
+				"3A4167F5C9B9C7D7"
+			]
+			id: "278B89611F71F309"
+			optional: true
+			tasks: [{
+				id: "061E673DBD9B4AA8"
+				item: { count: 1, id: "gtceu:uev_energy_output_hatch" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"09C99DFF358BFDB9"
+				"3BC31ACB575E87D6"
+			]
+			id: "3ECC5BBD9153E5CD"
+			tasks: [{
+				id: "2DA6246D83687A07"
+				item: { count: 1, id: "sftcore:uev_voltage_coil" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"3ECC5BBD9153E5CD"
+				"1F64C41EA3A66B17"
+			]
+			id: "03F65A33175EA530"
+			tasks: [{
+				id: "2299FEFFB91F2109"
+				item: { count: 1, id: "gtceu:uev_electric_motor" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["03F65A33175EA530"]
+			id: "14FCF512A93EC100"
+			tasks: [{
+				id: "060755B3E0AE511F"
+				item: { count: 1, id: "gtceu:uev_electric_pump" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["14FCF512A93EC100"]
+			id: "04CDB2EF0F70AA7B"
+			optional: true
+			tasks: [{
+				id: "3EED3B097CF595C7"
+				item: { count: 1, id: "gtceu:uev_fluid_regulator" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["03F65A33175EA530"]
+			id: "39F84A7BBC772A71"
+			tasks: [{
+				id: "06C3FD6D102A5497"
+				item: { count: 1, id: "gtceu:uev_conveyor_module" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"03F65A33175EA530"
+				"3E383131FFC6813F"
+			]
+			id: "2E67D371DD382E35"
+			tasks: [{
+				id: "0B0ED232E29A4EB4"
+				item: { count: 1, id: "gtceu:uev_electric_piston" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"03F65A33175EA530"
+				"3B2CE288BA2B41D6"
+			]
+			id: "1C929D0A6A473F65"
+			tasks: [{
+				id: "3B103141FEFD13CC"
+				item: { count: 1, id: "gtceu:uev_sensor" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"39F7A57BB3F76F84"
+				"1C929D0A6A473F65"
+			]
+			id: "23F912AB902C67CB"
+			tasks: [{
+				id: "32BADE1A000712A0"
+				item: { count: 1, id: "gtceu:uev_emitter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2E67D371DD382E35"
+				"1C929D0A6A473F65"
+			]
+			id: "04D18F3CF50B3F6B"
+			tasks: [{
+				id: "1F65171D6C8385CC"
+				item: { count: 1, id: "gtceu:uev_robot_arm" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "16C59CC3D721492B"
+			tasks: [{
+				id: "378C7269289ED257"
+				item: { count: 1, id: "sftcore:blister_copper_dust" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["16C59CC3D721492B"]
+			id: "0192B63B542C9075"
+			tasks: [{
+				id: "1EDB8970AB89A502"
+				item: { count: 1, id: "sftcore:anode_slime_dust" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0192B63B542C9075"]
+			id: "261ED8D782DAA075"
+			tasks: [{
+				id: "07026EE1997E1197"
+				item: { count: 1, id: "gtceu:selenium_dust" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"261ED8D782DAA075"
+				"3BD45210C736394D"
+			]
+			id: "28D0E5F443A9897B"
+			tasks: [{
+				id: "12BFA0F34F9FD361"
+				item: { count: 1, id: "sftcore:zinc_selenide_dust" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0192B63B542C9075"]
+			id: "3ECCD0456666F775"
+			tasks: [{
+				id: "23B7AE9B9A09CB38"
+				item: { count: 1, id: "sftcore:tellurium_dioxide_dust" }
+				type: "item"
+			}]
+			x: -10.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3ECCD0456666F775"]
+			id: "24777E3EA1609F03"
+			tasks: [{
+				id: "0CCD74C60DBAAF60"
+				item: { count: 1, id: "gtceu:tellurium_dust" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["24777E3EA1609F03"]
+			id: "31E355EF2AE0171F"
+			tasks: [{
+				id: "1CD119BEC8D6199F"
+				item: { count: 1, id: "sftcore:bismuth_telluride_ingot" }
+				type: "item"
+			}]
+			x: -8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"24777E3EA1609F03"
+				"3F71EDEE5D9A8B95"
+			]
+			id: "14A4EC44B711BFB5"
+			tasks: [{
+				id: "2805FF25CC4FD12D"
+				item: { count: 1, id: "sftcore:germanium_antimony_tellurium_ingot" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "0A936FEA3FE431FD"
+			tasks: [{
+				id: "2D4008DF086457B9"
+				item: { count: 1, id: "sftcore:alkali_chloride_brine_bucket" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"0A936FEA3FE431FD"
+				"30768D9C9BDF5314"
+			]
+			id: "3D1FFBE5F39983FE"
+			tasks: [{
+				id: "19CE3509FCAD5086"
+				item: { count: 1, id: "sftcore:rubidium_chloride_dust" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"0A936FEA3FE431FD"
+				"30768D9C9BDF5314"
+			]
+			id: "1F81082CADF0D603"
+			tasks: [{
+				id: "0D0B2D90DAE1793D"
+				item: { count: 1, id: "sftcore:caesium_chloride_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3D1FFBE5F39983FE"]
+			id: "3B2CE288BA2B41D6"
+			tasks: [{
+				id: "3E22E63B5BFE65BD"
+				item: { count: 1, id: "gtceu:rubidium_dust" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1F81082CADF0D603"]
+			id: "39F7A57BB3F76F84"
+			tasks: [{
+				id: "19F643ED015392EE"
+				item: { count: 1, id: "gtceu:caesium_dust" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "2B776864704255D5"
+			tasks: [{
+				id: "1A87259ECBF14112"
+				item: { count: 1, id: "gtceu:heavy_rare_earth_sludge_dust" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2B776864704255D5"]
+			id: "0158C9C8CB582EA0"
+			tasks: [{
+				id: "3169F9FF973B8BD1"
+				item: { count: 1, id: "sftcore:gadolinium_chloride_dust" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0158C9C8CB582EA0"]
+			id: "3789BEEC0670BE86"
+			tasks: [{
+				id: "1EA8DBC8772D9BEF"
+				item: { count: 1, id: "gtceu:gadolinium_dust" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3789BEEC0670BE86"]
+			id: "2EABD58BC15FDBA2"
+			tasks: [{
+				id: "21D74D6527109744"
+				item: { count: 1, id: "sftcore:gadolinium_gallium_garnet_dust" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			icon: {
+				id: "sftcore:optical_quartz_glass"
+			}
+			id: "19F9C07533EA0CCC"
+			tasks: [
+				{
+					id: "2AF69C28FF100216"
+					item: { count: 1, id: "sftcore:optical_quartz_glass" }
+					type: "item"
+				}
+				{
+					id: "01F7A8E90ED01950"
+					item: { count: 1, id: "sftcore:optical_isolation_casing" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["19F9C07533EA0CCC"]
+			id: "2231D564921CDE4C"
+			tasks: [{
+				id: "1D370848B48E1631"
+				item: { count: 1, id: "sftcore:cleanroom_lithography_casing" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["19F9C07533EA0CCC"]
+			id: "0D386F4D13AC068D"
+			tasks: [{
+				id: "3B3C117E54B6B649"
+				item: { count: 1, id: "sftcore:laser_cavity_casing" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0D386F4D13AC068D"]
+			id: "2B033B4B9C22AF36"
+			tasks: [{
+				id: "3916F1B8FD956C04"
+				item: { count: 1, id: "sftcore:laser_pump_ring" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2B033B4B9C22AF36"]
+			id: "2FC38F5EAAB70F42"
+			tasks: [{
+				id: "0667F46BC53ADA75"
+				item: { count: 1, id: "sftcore:infrared_focus_ring" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["0D386F4D13AC068D"]
+			id: "26B5176E193AD015"
+			tasks: [{
+				id: "248449C6DE6A5F26"
+				item: { count: 1, id: "sftcore:annealing_hearth_block" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["26B5176E193AD015"]
+			id: "2BC07730BA81046A"
+			tasks: [{
+				id: "2DF68BF6CFAC8984"
+				item: { count: 1, id: "sftcore:crystal_oven_mount" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["19F9C07533EA0CCC"]
+			icon: {
+				id: "sftcore:optical_fiber_pipe"
+			}
+			id: "004F9642D389B37F"
+			tasks: [
+				{
+					id: "0C77C161406F52F0"
+					item: { count: 1, id: "sftcore:optical_fiber_pipe" }
+					type: "item"
+				}
+				{
+					id: "022DB7DE74C58959"
+					item: { count: 1, id: "sftcore:optical_monitor" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["004F9642D389B37F"]
+			icon: {
+				id: "sftcore:optical_output_port"
+			}
+			id: "0345C6D9177173BC"
+			tasks: [
+				{
+					id: "14700EF3C549AD5B"
+					item: { count: 1, id: "sftcore:optical_output_port" }
+					type: "item"
+				}
+				{
+					id: "079F715F655A62B9"
+					item: { count: 1, id: "sftcore:optical_input_port" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["004F9642D389B37F"]
+			id: "19A6FA2EB44F4F18"
+			tasks: [{
+				id: "0CD0AB1E10DB4024"
+				item: { count: 1, id: "sftcore:laser_gain_rod" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"0345C6D9177173BC"
+				"19A6FA2EB44F4F18"
+				"23F912AB902C67CB"
+			]
+			id: "1441EC5440BBA9D2"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2C424B0EC7BC97F4"
+				item: { count: 1, id: "sftcore:master_oscillator_laser" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["26B5176E193AD015"]
+			id: "343AB313D7740176"
+			optional: true
+			tasks: [{
+				id: "2052358539C3AB5E"
+				item: { count: 1, id: "sftcore:cooled_beam_dump" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "3F31316F938564C9"
+			tasks: [{
+				id: "3CF9ECF134A53A89"
+				item: { count: 1, id: "sftcore:optical_frame" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3F31316F938564C9"]
+			id: "024CD0AA147ABB81"
+			tasks: [{
+				id: "0AE3C83FF40CCFD5"
+				item: { count: 1, id: "sftcore:optical_rail_base" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"024CD0AA147ABB81"
+				"155D4712501C877A"
+			]
+			id: "0A0642D3FE91ADE0"
+			tasks: [{
+				id: "3389FE3334FA7715"
+				item: { count: 1, id: "sftcore:piezo_flexure_stage" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "3A64B7406B3B92A7"
+			tasks: [{
+				id: "02D553F081A09AA7"
+				item: { count: 1, id: "sftcore:optical_breadboard" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"3A64B7406B3B92A7"
+				"0A0642D3FE91ADE0"
+			]
+			id: "0ED92D581A92EF9F"
+			tasks: [{
+				id: "299E9CCF7F54F059"
+				item: { count: 1, id: "sftcore:wafer_stage" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0A0642D3FE91ADE0"]
+			id: "3BB85070128060D5"
+			optional: true
+			tasks: [{
+				id: "0AD8016E50E25EB1"
+				item: { count: 1, id: "sftcore:wafer_dicing_head" }
+				type: "item"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["3F31316F938564C9"]
+			id: "23632FA0D698702E"
+			tasks: [{
+				id: "1948B1DFE483F033"
+				item: { count: 1, id: "sftcore:iris_diaphragm" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["23632FA0D698702E"]
+			id: "1424013DAD98584E"
+			tasks: [{
+				id: "0A409F56B7F9F2F1"
+				item: { count: 1, id: "sftcore:collimating_lens_block" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1424013DAD98584E"]
+			id: "13D512DBD5D23EED"
+			tasks: [{
+				id: "3A067B90FD22C984"
+				item: { count: 1, id: "sftcore:objective_barrel" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1424013DAD98584E"]
+			id: "08EBE0C57D50D382"
+			tasks: [{
+				id: "091D84EF1836A257"
+				item: { count: 1, id: "sftcore:beam_homogenizer" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "1950DBB9CBCFC5B9"
+			tasks: [{
+				id: "29982231A998CF35"
+				item: { count: 1, id: "sftcore:optical_ceria_dust" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["1950DBB9CBCFC5B9"]
+			id: "03F506D7B687A088"
+			tasks: [{
+				id: "1EE9E470D13FA69E"
+				item: { count: 1, id: "sftcore:high_reflectivity_mirror" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["03F506D7B687A088"]
+			id: "33F290BC9F101CBF"
+			tasks: [{
+				id: "05AF9F7AE71DA220"
+				item: { count: 1, id: "sftcore:dichroic_splitter_mirror" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["33F290BC9F101CBF"]
+			id: "329F2E14303628E9"
+			optional: true
+			tasks: [{
+				id: "2B4916AAC0ED2FCE"
+				item: { count: 1, id: "sftcore:motorized_filter_wheel" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["03F506D7B687A088"]
+			id: "2A03C128CF73F07E"
+			tasks: [{
+				id: "19FA6948B54002BE"
+				item: { count: 1, id: "sftcore:kinematic_mirror_mount" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"33F290BC9F101CBF"
+				"2A03C128CF73F07E"
+			]
+			icon: {
+				id: "sftcore:turning_mirror"
+			}
+			id: "2DDDCF577866D5C8"
+			optional: true
+			tasks: [
+				{
+					id: "276BD5D1073F1308"
+					item: { count: 1, id: "sftcore:turning_mirror" }
+					type: "item"
+				}
+				{
+					id: "123C9706A1578C04"
+					item: { count: 1, id: "sftcore:active_beam_splitter" }
+					type: "item"
+				}
+				{
+					id: "3F1395B659DC7939"
+					item: { count: 1, id: "sftcore:collimating_station" }
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1441EC5440BBA9D2"]
+			id: "33A706B4CA975E75"
+			tasks: [{
+				id: "2239E174F720E10E"
+				item: { count: 1, id: "sftcore:laser_annealing_furnace" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1441EC5440BBA9D2"]
+			id: "32A673D7CD9B62B2"
+			tasks: [{
+				id: "2EA9FC637DC4AFB4"
+				item: { count: 1, id: "sftcore:laser_zone_refiner" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "127596037B19B702"
+			tasks: [{
+				id: "3B9713329C34330A"
+				item: { count: 1, id: "sftcore:nonlinear_crystal_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["127596037B19B702"]
+			id: "3DEF2AFA0183A704"
+			tasks: [{
+				id: "3D6030252ED2C656"
+				item: { count: 1, id: "sftcore:ir_nonlinear_crystal_block" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"127596037B19B702"
+				"33A706B4CA975E75"
+			]
+			id: "36D0C78999B97FEF"
+			tasks: [{
+				id: "0027273F14B1CE53"
+				item: { count: 1, id: "sftcore:poled_lithium_niobate_wafer" }
+				type: "item"
+			}]
+			x: 0.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"3DEF2AFA0183A704"
+				"36D0C78999B97FEF"
+			]
+			id: "3CDAFBD87C849DE7"
+			tasks: [{
+				id: "353D9D9EEF450EAD"
+				item: { count: 1, id: "sftcore:vis_nonlinear_crystal_block" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3CDAFBD87C849DE7"
+				"1441EC5440BBA9D2"
+			]
+			id: "1C6D7019AF9F2CF4"
+			tasks: [{
+				id: "05C63C6647714699"
+				item: { count: 1, id: "sftcore:frequency_conversion_tower" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1C6D7019AF9F2CF4"]
+			id: "152CFDCFBF6E9B35"
+			tasks: [{
+				id: "395549AF8FB1366D"
+				item: { count: 1, id: "sftcore:interference_writer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["152CFDCFBF6E9B35"]
+			id: "005C4FC709B8657D"
+			tasks: [{
+				id: "36F2484699AAE28F"
+				item: { count: 1, id: "sftcore:phase_matching_grating" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"005C4FC709B8657D"
+				"3E383131FFC6813F"
+			]
+			id: "3C9CF96D63EEB4EB"
+			tasks: [{
+				id: "05DAD6816299FD40"
+				item: { count: 1, id: "sftcore:nuv_nonlinear_crystal_block" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C9CF96D63EEB4EB"]
+			id: "360A7281220BD3B3"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "0B77D6FF8E21DC10"
+				item: { count: 1, id: "sftcore:photochemical_reaction_module" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["360A7281220BD3B3"]
+			id: "16058E6725D2E310"
+			tasks: [{
+				id: "2FB3B2B5D29DA240"
+				item: { count: 1, id: "sftcore:laser_direct_writer" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"21DE9DFAF0504AAE"
+				"1D79D13A08998581"
+			]
+			icon: {
+				id: "sftcore:optical_interconnect_photomask"
+			}
+			id: "2E622FB62C4C1D10"
+			tasks: [
+				{
+					id: "1F3AC40E8A76792C"
+					item: { count: 1, id: "sftcore:optical_interconnect_photomask" }
+					type: "item"
+				}
+				{
+					id: "3D6D86DE83E34B16"
+					item: { count: 1, id: "sftcore:optical_mask_hatch" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"2E622FB62C4C1D10"
+				"13D512DBD5D23EED"
+			]
+			id: "3E39887395512A81"
+			optional: true
+			tasks: [{
+				id: "10035377873D2445"
+				item: { count: 1, id: "sftcore:projection_stepper" }
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"360A7281220BD3B3"
+				"28DEEF8A9228AB6E"
+			]
+			id: "0178C9120EBB0303"
+			tasks: [{
+				id: "16724A1AD5E28699"
+				item: { count: 1, id: "sftcore:activated_extractant_bucket" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "3FC8FC72D213CDFE"
+			tasks: [{
+				id: "294063E3CCBB8967"
+				item: { count: 1, id: "gtceu:light_rare_earth_sludge_dust" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"3FC8FC72D213CDFE"
+				"0178C9120EBB0303"
+				"0D181F3A01796396"
+			]
+			id: "2693447E058F2E6B"
+			tasks: [{
+				id: "2D92EB431FB07E7F"
+				item: { count: 1, id: "sftcore:polished_lanthanum_glass" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2693447E058F2E6B"]
+			id: "1E0F0C460E707D02"
+			optional: true
+			tasks: [{
+				id: "1EADC78928721FFC"
+				item: { count: 1, id: "sftcore:ceria_filter_cake" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2693447E058F2E6B"]
+			id: "2EC511A7D47FF393"
+			tasks: [{
+				id: "2BC6AB204549FF88"
+				item: { count: 1, id: "sftcore:grating_coupler" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3FC8FC72D213CDFE"
+				"0178C9120EBB0303"
+			]
+			id: "2367FD5099EB2AEE"
+			tasks: [{
+				id: "203318DA5367A6AB"
+				item: { count: 1, id: "sftcore:nd_yag_feedstock" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2367FD5099EB2AEE"]
+			id: "0C641C7978DB924F"
+			tasks: [{
+				id: "296F8C1BCB87FEE9"
+				item: { count: 1, id: "sftcore:gain_chip" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "2DADE681E338B7AA"
+			tasks: [{
+				id: "30E1D19FB1FF93A7"
+				item: { count: 1, id: "sftcore:photosensitive_cadmium_sulfide_dust" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0178C9120EBB0303"
+				"2DADE681E338B7AA"
+				"143612B1770A7CE3"
+			]
+			id: "0C7B79DB88F98D22"
+			tasks: [{
+				id: "1BAF61CA8E35EA0D"
+				item: { count: 1, id: "sftcore:photosensitive_ink_bucket" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"0C7B79DB88F98D22"
+				"068BB24B91E22218"
+			]
+			id: "315C635A39F73F43"
+			tasks: [{
+				id: "1BDCBCADEE076716"
+				item: { count: 1, id: "sftcore:detector_film" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0A6B285AE7C2A4BF"
+				"21DE9DFAF0504AAE"
+			]
+			id: "09521B09B5BCA388"
+			tasks: [{
+				id: "15ACB82DAEC8F08E"
+				item: { count: 1, id: "sftcore:hafnium_diboride_ingot" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["09521B09B5BCA388"]
+			id: "3254A87310C0FAD5"
+			tasks: [{
+				id: "04DE1ABFD36D8467"
+				item: { count: 1, id: "sftcore:starweave_cermet_blend_dust" }
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"3254A87310C0FAD5"
+				"1C6D7019AF9F2CF4"
+			]
+			id: "281980DEDF28E454"
+			tasks: [{
+				id: "3BDF24D9BECBF1E1"
+				item: { count: 1, id: "sftcore:starweave_cermet_ingot" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["281980DEDF28E454"]
+			id: "39B8DF638C17ACA1"
+			tasks: [{
+				id: "10892D3D77F55339"
+				item: { count: 1, id: "sftcore:hafnium_diboride_coil_block" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "1EB069942F7B48B0"
+			tasks: [{
+				id: "0DA57A971E93CE0C"
+				item: { count: 1, id: "sftcore:desilicated_residue_dust" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1EB069942F7B48B0"]
+			id: "1102B68A3A6B9F23"
+			tasks: [{
+				id: "2370EA2E775B3A0A"
+				item: { count: 1, id: "sftcore:magnetic_residue_dust" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1102B68A3A6B9F23"]
+			id: "23582B86E61257BA"
+			tasks: [{
+				id: "09E991116833F5D0"
+				item: { count: 1, id: "sftcore:magnetarium_concentrate_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"23582B86E61257BA"
+				"360A7281220BD3B3"
+			]
+			id: "2EA2DB864F9F0848"
+			tasks: [{
+				id: "0B59F75209AAB575"
+				item: { count: 1, id: "sftcore:activated_magnetarium_leachate_bucket" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"2EA2DB864F9F0848"
+				"28DEEF8A9228AB6E"
+			]
+			id: "225B6B0C65C57192"
+			tasks: [{
+				id: "1BA28EF0F38CC0FF"
+				item: { count: 1, id: "sftcore:magnetarium_hydroxide_dust" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["225B6B0C65C57192"]
+			id: "3D809354CA4A9612"
+			tasks: [{
+				id: "0AC72B86A13631FB"
+				item: { count: 1, id: "sftcore:magnetarium_oxide_dust" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3D809354CA4A9612"]
+			id: "0D6F8FE37C1F256E"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "24552EE089D1C8A5"
+				item: { count: 1, id: "sftcore:magnetarium_ingot" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"0D6F8FE37C1F256E"
+				"207924709541E88E"
+			]
+			id: "034EAA2C0D422E10"
+			tasks: [{
+				id: "22EC6A7315993A66"
+				item: { count: 1, id: "sftcore:high_purity_magnetarium_gem" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "3FCBAA2450D0A587"
+			tasks: [{
+				id: "3631D915384B7B23"
+				item: { count: 1, id: "sftcore:mu_metal_ingot" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3FCBAA2450D0A587"]
+			id: "2DF4BD42ED8A4B2D"
+			tasks: [{
+				id: "213848567DE529E2"
+				item: { count: 1, id: "sftcore:gaussmeter" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3FCBAA2450D0A587"]
+			id: "158604B6F36AE968"
+			tasks: [{
+				id: "12E806B9E6D9817E"
+				item: { count: 1, id: "sftcore:superconducting_pole_casing" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"158604B6F36AE968"
+				"2DF4BD42ED8A4B2D"
+			]
+			id: "2FE8AC1C4876621E"
+			tasks: [{
+				id: "2C93587D64845E5A"
+				item: { count: 1, id: "sftcore:magnetic_control_hatch" }
+				type: "item"
+			}]
+			x: -11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"2FE8AC1C4876621E"
+				"122FAB7081BB2EE7"
+				"10768D54B90A12DC"
+			]
+			id: "207924709541E88E"
+			shape: "gear"
+			size: 1.5d
+			tasks: [{
+				id: "2E1BB68244A46101"
+				item: { count: 1, id: "sftcore:superconducting_magnetic_hall" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FE8AC1C4876621E"]
+			id: "3D58A296071FE810"
+			tasks: [{
+				id: "0082A91A2D44A8E1"
+				item: { count: 1, id: "sftcore:magnetic_pole_face" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3FCBAA2450D0A587"]
+			id: "0B442F2517BCE2A8"
+			tasks: [{
+				id: "24BFF0F8D1DE19A0"
+				item: { count: 1, id: "sftcore:field_display_block" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3FCBAA2450D0A587"]
+			id: "144E4C0FCB74CCF8"
+			tasks: [{
+				id: "2A2BE2389D6FCE65"
+				item: { count: 1, id: "sftcore:mu_metal_shielding_casing" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["144E4C0FCB74CCF8"]
+			id: "2E61F0767C94E68E"
+			tasks: [{
+				id: "354C0FE502D7E2C3"
+				item: { count: 1, id: "sftcore:electromagnetic_shielding_glass" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["004F9642D389B37F"]
+			id: "1C2829A2906506AA"
+			tasks: [{
+				id: "3CAC88328C0C46F7"
+				item: { count: 1, id: "sftcore:optical_passthrough_hatch" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "10768D54B90A12DC"
+			tasks: [{
+				id: "25FE17DB2433685E"
+				item: { count: 1, id: "sftcore:energy_control_casing_mk1" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["158604B6F36AE968"]
+			id: "122FAB7081BB2EE7"
+			tasks: [{
+				id: "2E197F061A1421B2"
+				item: { count: 1, id: "sftcore:magnetic_constraint_coil_uv" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["034EAA2C0D422E10"]
+			id: "3834C6DEB86EFED1"
+			optional: true
+			tasks: [{
+				id: "1A254C07D4125466"
+				item: { count: 1, id: "sftcore:energy_control_casing_mk2" }
+				type: "item"
+			}]
+			x: -9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["14FCF512A93EC100"]
+			id: "3345F114C409F097"
+			tasks: [{
+				id: "131D5DE2D6E4C8B1"
+				item: { count: 1, id: "sftcore:cryogenic_chamber_casing" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3345F114C409F097"]
+			id: "095766A4F23B9FFE"
+			tasks: [{
+				id: "14D019F0F67A95CB"
+				item: { count: 1, id: "sftcore:paramagnetic_salt_core" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3345F114C409F097"]
+			id: "3EA9775F8C8F4311"
+			tasks: [{
+				id: "2DFBC373FD8636D7"
+				item: { count: 1, id: "sftcore:adr_stroke_signal_hatch" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"095766A4F23B9FFE"
+				"3EA9775F8C8F4311"
+			]
+			id: "0817AF97B0D45FFF"
+			tasks: [{
+				id: "24D506AB75413ECB"
+				item: { count: 1, id: "sftcore:adiabatic_demagnetization_refrigerator" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0817AF97B0D45FFF"]
+			id: "02FAAB9E166C40D2"
+			tasks: [{
+				id: "2F17053E03D60AD8"
+				item: { count: 1, id: "sftcore:sub_kelvin_coolant_bucket" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0D6F8FE37C1F256E"]
+			id: "099526CEE5A48D27"
+			tasks: [{
+				id: "18BD61C4783237F0"
+				item: { count: 1, id: "sftcore:levitation_coil_casing" }
+				type: "item"
+			}]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "3542B82F2A86698C"
+			tasks: [{
+				id: "0945CF589DB919BD"
+				item: { count: 1, id: "sftcore:levitation_window_glass" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"099526CEE5A48D27"
+				"034EAA2C0D422E10"
+				"3542B82F2A86698C"
+			]
+			id: "0DE1171EC42D9F13"
+			tasks: [{
+				id: "0033B25BBA8ADE58"
+				item: { count: 1, id: "sftcore:containerless_levitation_smelter" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["21DE9DFAF0504AAE"]
+			id: "2794331D0B20D840"
+			tasks: [{
+				id: "38D062729735AEB7"
+				item: { count: 1, id: "gtceu:barium_sulfide_dust" }
+				type: "item"
+			}]
+			x: -12.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2794331D0B20D840"]
+			id: "3940446AA752F33E"
+			tasks: [{
+				id: "3AF8DF70EF9D54D1"
+				item: { count: 1, id: "sftcore:barium_carbonate_dust" }
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3940446AA752F33E"]
+			id: "1A19D532ACB6AA57"
+			tasks: [{
+				id: "0DE70B0D8EDC3A60"
+				item: { count: 1, id: "sftcore:barium_cuprate_dust" }
+				type: "item"
+			}]
+			x: -11.5d
+			y: 5.5d
+		}
+		{
+			dependencies: [
+				"1A19D532ACB6AA57"
+				"3789BEEC0670BE86"
+			]
+			id: "2A568DD34E81F477"
+			tasks: [{
+				id: "1C0C3C727C00148D"
+				item: { count: 1, id: "sftcore:gadolinium_211_precursor_dust" }
+				type: "item"
+			}]
+			x: -10.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"2A568DD34E81F477"
+				"0DE1171EC42D9F13"
+			]
+			id: "279522720181EF81"
+			tasks: [{
+				id: "38F69262757CB061"
+				item: { count: 1, id: "sftcore:gadolinium_211_dust" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["279522720181EF81"]
+			id: "0004905ED533A778"
+			tasks: [{
+				id: "35F9AA9A20AF2C1F"
+				item: { count: 1, id: "sftcore:asterium_gadolinium_cuprate_ingot" }
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0004905ED533A778"]
+			id: "1A4AA92FBE922640"
+			optional: true
+			tasks: [{
+				id: "201312C666B36D4C"
+				item: { count: 1, id: "sftcore:magnetic_constraint_coil_uhv" }
+				type: "item"
+			}]
+			x: -9.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0004905ED533A778"]
+			id: "186A3C850C2C8AAA"
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "217511B17A007159"
+				item: { count: 1, id: "gtceu:uev_field_generator" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.5d
+		}
+	]
+}
